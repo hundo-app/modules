@@ -15,6 +15,17 @@ what is done. This repository holds everything to write one, free and open:
 A module never touches the disk or the network: Hundo gives it the save's
 files and runs it in a sandbox.
 
+## The official modules
+
+| Module | Version | What it reads | Map | Achievement guides | Status |
+|---|---|---|:---:|:---:|---|
+| [`hollow-knight`](drivers/hollow-knight) | 0.1.0 | Official 112 %, charms, equipment, spells, bosses, warrior dreams, Grimm, pantheons, Hunter's Journal | ✓ | 48 | ✅ Checked on real saves (game 1.5.12620) |
+| [`silksong`](drivers/silksong) | 0.1.0 | 100 % completion, fleas, mementos, keys, Hunter's Journal | ✓ | 31 | ✅ Exact to the percent on two real saves (game 1.0.30000) |
+| [`hades`](drivers/hades) | 0.1.0 | Infernal arms and Aspects, keepsakes, realms, Fated List, relationships, resources | ✓ | 43 | ✅ Checked on a real save (game 38290) |
+| [`nine-sols`](drivers/nine-sols) | 0.1.0 | Seals, key items, root nodes, map chips, jades, skills, arrows, tools, collectibles, the database | ✓ | 22 | ✅ Checked on a real save |
+| [`schedule-one`](drivers/schedule-one) | 0.1.0 | Rank, quests, regions, products, properties, businesses, customers | | 9 | ✅ Checked on a real save (game 0.4.7f12) |
+| [`expedition-33`](drivers/expedition-33) | 0.1.0 | Weapons, pictos, outfits and haircuts, expedition journals | | 32 | 🟡 Not yet checked on a real save |
+
 ## Write a module
 
 ```sh
@@ -46,13 +57,6 @@ Open a pull request that adds it to `catalog/catalog.json` (see the guide):
 its id, version, where its signed package is, and your public key. Hundo
 then offers it to every reader, and updates it when you publish a new
 version — without reinstalling the app.
-
-## En français
-
-Ce dépôt contient tout ce qu'il faut pour écrire un module de jeu pour
-Hundo : le contrat, le SDK Rust, les modules officiels comme exemples et le
-catalogue. Tout y est libre : MIT OR Apache-2.0, sauf Silksong (GPL-3.0-or-later, sa liste de complétion venant d'un projet GPL). Le guide d'auteur est dans
-`docs/AUTHORING.md`.
 
 ## License
 
