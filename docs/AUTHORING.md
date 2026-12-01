@@ -148,6 +148,20 @@ Rules every module follows:
    report in `tests/expected.json`.
 5. Return `incomplete` when the save is being written: Hundo tries again.
 
+**Achievement guides** (optional): with a `steam-app-id`, Hundo shows the
+game's Steam achievements. For those whose description is not enough, put the
+way to get each in `assets/achievements.json`, by its Steam id and language;
+Hundo shows it in the reader's language, else in English.
+
+```json
+{
+  "DREAM_FK": {
+    "en": "Dream Nail the False Knight's body in his arena, Forgotten Crossroads.",
+    "fr": "Frappez de l'Aiguillon des rêves le corps du Faux Chevalier, dans son arène."
+  }
+}
+```
+
 ## 4. Sign and publish
 
 Hundo installs a module from the catalog only if its package is signed, and

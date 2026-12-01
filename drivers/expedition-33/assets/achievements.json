@@ -1,0 +1,130 @@
+{
+  "THE_END": {
+    "en": "Any of the endings counts.",
+    "fr": "N'importe quelle fin compte."
+  },
+  "ESQUIE_UPGRADES": {
+    "en": "Swimming and flying come with the story; diving comes at Esquie relationship level 6, in Act 3.",
+    "fr": "La nage et le vol viennent avec l'histoire ; la plongée vient au niveau de relation 6 avec Esquie, à l'acte 3."
+  },
+  "NEVRON_QUESTS": {
+    "en": "The white, peaceful Nevrons give small side quests: Spring Meadows, Flying Waters, Small Bourgeon, Stone Wave Cliffs, Red Woods, Stone Quarry, Esoteric Ruins, Frozen Hearts, Floating Cemetery and by the Fountain.",
+    "fr": "Les Nevrons blancs et pacifiques donnent de petites quêtes : Vallons fleuris, Océan suspendu, Small Bourgeon, Falaises de Rochevague, Red Woods, Stone Quarry, Esoteric Ruins, Frozen Hearts, Floating Cemetery et près de la Fountain."
+  },
+  "SIMON": {
+    "en": "The game's strongest optional boss, at the end of Renoir's Drafts, an underwater area between two Axons.",
+    "fr": "Le boss facultatif le plus fort du jeu, au bout des Renoir's Drafts, une zone sous-marine entre deux Axons."
+  },
+  "GESTRAL_BEACH": {
+    "en": "Find and win the games of all five Gestral beaches (mini-games and parkour).",
+    "fr": "Trouvez et gagnez les jeux des cinq plages gestrales (mini-jeux et parcours)."
+  },
+  "CLEA": {
+    "en": "Optional boss at the end of the Flying Manor, an optional Act 3 area.",
+    "fr": "Boss facultatif au bout du Flying Manor, une zone facultative de l'acte 3."
+  },
+  "ENDLESS_TOWER": {
+    "en": "Optional Act 3 area: win its 33 battles in a row to reach the top.",
+    "fr": "Zone facultative de l'acte 3 : gagnez ses 33 combats d'affilée pour atteindre le sommet."
+  },
+  "LOST_GESTRALS": {
+    "en": "Nine Lost Gestrals hide in the areas; bring each back to the Gestral Village.",
+    "fr": "Neuf Gestrals perdus se cachent dans les zones ; ramenez-les au Village de Gestrals."
+  },
+  "SERPENPHARE": {
+    "en": "Optional flying boss in Act 3, near the Forgotten Battlefield; needs Esquie's flight.",
+    "fr": "Boss volant facultatif de l'acte 3, près des Terres oubliées ; demande le vol d'Esquie."
+  },
+  "SPRONG": {
+    "en": "Optional boss standing in the sea near Stone Wave Cliffs; possible in Act 2, easier in Act 3.",
+    "fr": "Boss facultatif debout dans la mer près des Falaises de Rochevague ; possible à l'acte 2, plus simple à l'acte 3."
+  },
+  "PAINTING_WORKSHOP": {
+    "en": "Three Painting Workshops are on the world map, doors shaped like big paintings: finish all three.",
+    "fr": "Trois ateliers de peinture sont sur la carte du monde, aux portes en forme de grands tableaux : terminez les trois."
+  },
+  "SCIEL_RELATIONSHIP": {
+    "en": "Talk to Sciel at camp and do her side quests until level 7.",
+    "fr": "Parlez à Sciel au camp et faites ses quêtes jusqu'au niveau 7."
+  },
+  "MONOCO_RELATIONSHIP": {
+    "en": "Talk to Monoco at camp and do his side quests until level 7.",
+    "fr": "Parlez à Monoco au camp et faites ses quêtes jusqu'au niveau 7."
+  },
+  "MAELLE_RELATIONSHIP": {
+    "en": "Talk to Maelle at camp until level 7. In the last talk, tell her the truth: lying blocks it.",
+    "fr": "Parlez à Maelle au camp jusqu'au niveau 7. Dans la dernière discussion, dites-lui la vérité : mentir bloque le succès."
+  },
+  "LUNE_RELATIONSHIP": {
+    "en": "Talk to Lune at camp and do her side quests until level 7.",
+    "fr": "Parlez à Lune au camp et faites ses quêtes jusqu'au niveau 7."
+  },
+  "ESQUIE_RELATIONSHIP": {
+    "en": "Talk to Esquie at camp until level 7.",
+    "fr": "Parlez à Esquie au camp jusqu'au niveau 7."
+  },
+  "WEAPON_FULL_UPGRADE": {
+    "en": "A weapon at level 33: mostly a post-game goal, the story needs around 17.",
+    "fr": "Une arme au niveau 33 : surtout un objectif d'après-jeu, l'histoire en demande environ 17."
+  },
+  "FIRST_LUMINA_POINT": {
+    "en": "Spend a Lumina point on a Picto's Lumina in the character menu; the Curator at camp gives more.",
+    "fr": "Dépensez un point de Lumina sur la Lumina d'un Picto dans le menu du personnage ; le Curator au camp en donne d'autres."
+  },
+  "GUSTAVE_OVERCHARGE": {
+    "en": "Charge Gustave's Overcharge fully and use it on an enemy whose Break bar is nearly full.",
+    "fr": "Chargez entièrement l'Overcharge de Gustave et utilisez-la sur un ennemi dont la jauge de rupture est presque pleine."
+  },
+  "LUNE_STAINS": {
+    "en": "Build Stains first and keep enough AP so Lune can use a Stain-consuming skill four turns running.",
+    "fr": "Accumulez des Stains d'abord et gardez assez de PA pour que Lune utilise une compétence qui les consomme quatre tours de suite."
+  },
+  "MAELLE_STANCES": {
+    "en": "Mark the enemy (Gustave's Marking Shot), put Maelle in Virtuose Stance (Swift Stride helps), then use Percée on it.",
+    "fr": "Marquez l'ennemi (Marking Shot de Gustave), mettez Maelle en posture Virtuose (Swift Stride aide), puis utilisez Percée dessus."
+  },
+  "SCIEL_FORETELL": {
+    "en": "In Twilight Foretell doubles: a Gradient Attack there puts 20 on one target, then use a skill that consumes all Foretell.",
+    "fr": "En Twilight, les Foretell doublent : une attaque Gradient y en pose 20 sur une cible, puis utilisez une compétence qui consomme tous les Foretell."
+  },
+  "VERSO_PERFECTION": {
+    "en": "Raise Verso's rank in battle by parrying and using skills that raise Perfection, up to S.",
+    "fr": "Montez le rang de Verso en combat en parant et avec les compétences qui augmentent la Perfection, jusqu'à S."
+  },
+  "MONOCO_WHEEL": {
+    "en": "Equip one skill per mask and follow the wheel so an upgraded skill fires four turns running; other characters can give him AP.",
+    "fr": "Équipez une compétence par masque et suivez la roue pour lancer une compétence améliorée quatre tours de suite ; les autres peuvent lui donner des PA."
+  },
+  "PETANK_ALPHA": {
+    "en": "Act 3: the Chromatic Pétank is in the eastern valley behind the mountains, reached by flying with Esquie.",
+    "fr": "Acte 3 : la Pétank chromatique est dans la vallée est derrière les montagnes, atteinte en volant avec Esquie."
+  },
+  "ALL_MONOCO_SKILLS": {
+    "en": "Monoco learns a skill the first time he defeats each Nevron type while in the party: revisit areas for those you missed.",
+    "fr": "Monoco apprend une compétence la première fois qu'il vainc chaque type de Nevron dans l'équipe : revisitez les zones pour ceux manqués."
+  },
+  "LVL3_GRADIENT_ATTACK": {
+    "en": "Each character gets a level 3 Gradient Attack at relationship level 7.",
+    "fr": "Chaque personnage obtient son attaque Gradient de niveau 3 au niveau de relation 7."
+  },
+  "ALL_SONGS": {
+    "en": "33 music records scattered over the areas and the world map.",
+    "fr": "33 disques répartis dans les zones et sur la carte du monde."
+  },
+  "PAINT_CAGE": {
+    "en": "Destroy the three locks hidden around the area to open a Paint Cage.",
+    "fr": "Détruisez les trois verrous cachés autour de la zone pour ouvrir une cage de peinture."
+  },
+  "NO_DAMAGE_BOSS": {
+    "en": "Pick an early boss with simple patterns and dodge or parry everything.",
+    "fr": "Choisissez un boss du début aux attaques simples et esquivez ou parez tout."
+  },
+  "OPTIONAL_CAMP": {
+    "en": "At camp, once the Curator is there, use the campfire, choose to check on the team and watch any scene.",
+    "fr": "Au camp, une fois le Curator arrivé, utilisez le feu, choisissez d'aller voir l'équipe et regardez une scène."
+  },
+  "LUMIERE_MIME": {
+    "en": "During the prologue in Lumière, find the Mime near the harbour and beat him: once the prologue is over he is gone.",
+    "fr": "Pendant le prologue à Lumière, trouvez le Mime près du port et battez-le : une fois le prologue fini, il n'y est plus."
+  }
+}

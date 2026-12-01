@@ -3,7 +3,7 @@ api = 3
 [driver]
 id = "nine-sols"
 name = "Nine Sols"
-version = "0.1.0-alpha"
+version = "0.1.0"
 authors = ["Arnaud Michel"]
 license = "MIT OR Apache-2.0"
 description = "Jades, seals, skills, arrows, root nodes, items and the database, named as the game names them."

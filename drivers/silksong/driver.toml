@@ -3,7 +3,7 @@ api = 3
 [driver]
 id = "silksong"
 name = "Hollow Knight: Silksong"
-version = "0.1.0-alpha"
+version = "0.1.0"
 authors = ["Arnaud Michel"]
 license = "GPL-3.0-or-later"
 description = "Complétion 100 % : emblèmes, outils, compétences, fragments, améliorations ; puces, médaillons et clés."

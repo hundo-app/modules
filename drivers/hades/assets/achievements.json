@@ -1,0 +1,174 @@
+{
+  "AchClearElysiumEM": {
+    "en": "Pact of Punishment: Extreme Measures at rank 3 at least (Theseus and Asterius get new moves), then clear Elysium.",
+    "fr": "Pacte : Extreme Measures au rang 3 au moins (Thésée et Astérion ont de nouvelles attaques), puis franchissez l'Élysée."
+  },
+  "AchClearHeatGate": {
+    "en": "Erebus Gates come with the House Contractor's \"Gateways, Erebus\" (after an escape) and need Heat 5 in Tartarus, 10 in Asphodel or 15 in Elysium. Clear the room without a hit: a hit gives only a Red Onion.",
+    "fr": "Les portails de l'Érèbe s'achètent chez le Contremaître (« Portails, Érèbe », après une évasion) et demandent une Chaleur de 5 au Tartare, 10 en Asphodèle ou 15 à l'Élysée. Finissez la salle sans être touché : sinon, on ne gagne qu'un oignon rouge."
+  },
+  "AchClearRun4thAspect": {
+    "en": "Each weapon's hidden aspect is revealed by a phrase: the Spear's by Achilles, the Sword's by Nyx, the Bow's by Artemis, the Shield's by Chaos, the Rail's by Zeus, the Fists' by Asterius. Unlock one with Titan Blood and escape with it.",
+    "fr": "L'aspect caché de chaque arme se révèle par une phrase : celui de la Lance Éternelle par Achille, de la Lame du Styx par Nyx, de l'Arc Traque-Cœur par Artémis, du Bouclier par Chaos, du Canon Adamantin par Zeus, des Poings Jumeaux par Astérion. Débloquez-en un avec du Sang de Titan et évadez-vous avec."
+  },
+  "AchBeatCharon": {
+    "en": "After one escape, a sack of 300 obols may sit near Charon's shop mid-region. Take it: Charon fights you, and beating him gives a Loyalty Card.",
+    "fr": "Après une évasion, un sac de 300 oboles peut se trouver près de la boutique de Charon en milieu de région. Prenez-le : Charon vous combat, et le vaincre donne une carte de fidélité."
+  },
+  "AchBronzeSkellyTrophy": {
+    "en": "Escape at Heat 8 or more, then collect the first of Skelly's statues in the courtyard.",
+    "fr": "Évadez-vous avec une Chaleur de 8 ou plus, puis récupérez la première statue de Thados dans la cour."
+  },
+  "AchSilverSkellyTrophy": {
+    "en": "Escape at Heat 16 or more, then collect Skelly's second statue.",
+    "fr": "Évadez-vous avec une Chaleur de 16 ou plus, puis récupérez la deuxième statue de Thados."
+  },
+  "AchFoundKeepsakes": {
+    "en": "Give a first bottle of Nectar to every character. Hades' keepsake comes after the story (10 escapes); Olympians, Charon, Chaos, Sisyphus, Eurydice and Patroclus get theirs during escapes.",
+    "fr": "Offrez une première bouteille de nectar à chaque personnage. Le souvenir d'Hadès vient après l'histoire (10 évasions) ; Olympiens, Charon, Chaos, Sisyphe, Eurydice et Patrocle reçoivent le leur pendant les évasions."
+  },
+  "AchLeveledKeepsakes": {
+    "en": "Each of the 25 keepsakes reaches rank 3 after 75 cleared encounters while equipped: swap them as they max out. Styx rooms count.",
+    "fr": "Chacun des 25 souvenirs atteint le rang 3 après 75 rencontres réussies en étant équipé : changez-les dès qu'ils sont au maximum. Les salles du Styx comptent."
+  },
+  "AchFoundAllSummons": {
+    "en": "Six companions, each from a favour then Ambrosia: Achilles (Divided by Death), Dusa (A Place of Revelry: redecorate the Lounge), Megaera (6 Nectar, fight the Furies often), Sisyphus (End to Torment), Skelly (kill him with the Sword's Aspect of Zagreus at rank 5, after 4 other aspects), Thanatos (beat his score in an escape).",
+    "fr": "Six compagnons, chacun après une faveur puis de l'ambroisie : Achille (Séparés par la Mort), Dusa (Un Lieu de Réjouissances : redécorez le salon), Mégère (6 nectars, combattez souvent les Furies), Sisyphe (Fin du Supplice), Thados (tuez-le avec l'Aspect de Zagreus de la Lame du Styx au rang 5, après 4 autres aspects), Thanatos (battez son score en évasion)."
+  },
+  "AchMaxedAnyAspect": {
+    "en": "The cheapest: the Aspect of Zagreus, 5 Titan Blood in all.",
+    "fr": "Le moins cher : l'aspect de Zagreus, 5 Sangs de Titan en tout."
+  },
+  "ActUnlockedAllAspects": {
+    "en": "Every aspect, the six hidden ones included. The Spear's comes first: unlock 5 other aspects, own the Fated List, reach Hades, then hear Achilles' phrase and say it to the Spear.",
+    "fr": "Tous les aspects, les six cachés compris. Celui de la Lance Éternelle vient d'abord : débloquez 5 autres aspects, ayez la Liste Destinée, atteignez Hadès, puis écoutez la phrase d'Achille et dites-la à la Lance."
+  },
+  "AchUnlockedAllWeapons": {
+    "en": "Chthonic Keys at the weapon rack: Bow 1, Shield 3, Spear 4, Fists 8, Rail 8.",
+    "fr": "Clés chthoniennes au râtelier : Arc 1, Bouclier 3, Lance 4, Poings 8, Rail 8."
+  },
+  "AchPickedManyBoons": {
+    "en": "100 different boons over all escapes. Give each god a Nectar to unlock their boon prophecies, which track progress.",
+    "fr": "100 bienfaits différents au fil des évasions. Offrez un nectar à chaque dieu pour débloquer ses prophéties de bienfaits, qui suivent la progression."
+  },
+  "AchPurgedLegendBoon": {
+    "en": "Use a red Pool of Purging: it offers three of your boons at random, so try another pool if your Legendary isn't among them.",
+    "fr": "Utilisez un bassin de purge rouge : il propose trois de vos bienfaits au hasard, essayez-en un autre si votre légendaire n'y est pas."
+  },
+  "AchPickedManyHammers": {
+    "en": "50 different Daedalus Hammer upgrades; the weapon prophecies track them.",
+    "fr": "50 améliorations différentes du Marteau de Dédale ; les prophéties d'armes les suivent."
+  },
+  "AchForgedBond": {
+    "en": "Charon is the easiest: spend 10,000 obols in his shops over time, then give him Ambrosia.",
+    "fr": "Charon est le plus simple : dépensez 10 000 oboles dans ses boutiques au fil du temps, puis offrez-lui de l'ambroisie."
+  },
+  "AchOlympiansCodex": {
+    "en": "Take boons from each of the nine Olympians until their Codex entries are complete.",
+    "fr": "Prenez des bienfaits auprès des neuf Olympiens jusqu'à compléter leurs entrées du Codex."
+  },
+  "AchManyBrokerTrades": {
+    "en": "The Wretched Broker is in the Lounge; its bottom offer changes each time you come home.",
+    "fr": "Le Wretched Broker est au salon ; son offre du bas change à chaque retour à la maison."
+  },
+  "AchManyCosmetics": {
+    "en": "50 House Contractor jobs; the \"A Simple Job\" prophecy keeps count.",
+    "fr": "50 travaux du Contremaître ; la prophétie « Une Tâche Simple » tient le compte."
+  },
+  "AchManyQuests": {
+    "en": "The Fated List of Minor Prophecies is sold by the House Contractor (20 Gems, after \"Fountain Chamber, Tartarus\").",
+    "fr": "La Liste Destinée des Prophéties Mineures est vendue par le Contremaître (20 gemmes, après « Fontaine, Tartare »)."
+  },
+  "AchFishFromEachBiome": {
+    "en": "Buy the Rod of Fishing from the House Contractor (1 Diamond, after reaching the Temple of Styx), then fish in Tartarus, Asphodel, Elysium, the Styx and Greece. Press when the float dips hard.",
+    "fr": "Achetez la Canne à Pêche chez le Contremaître (1 diamant, après avoir atteint le Temple du Styx), puis pêchez au Tartare, en Asphodèle, à l'Élysée, au Styx et en Grèce. Appuyez quand le bouchon plonge fort."
+  },
+  "AchOrpheusSingsAgain": {
+    "en": "Buy \"Court Musician's Sentence\" (1 Diamond), give Orpheus a Nectar, and come home until he sings; listen, then talk to him.",
+    "fr": "Achetez « Sentence du Musicien de la Cour » (1 diamant), offrez un nectar à Orphée, et rentrez jusqu'à ce qu'il chante ; écoutez, puis parlez-lui."
+  },
+  "AchMirrorAllUnlocked": {
+    "en": "One rank in every talent of the Mirror of Night, red and green. Each pair is switched after a talk with Nyx; a reset costs a Chthonic Key.",
+    "fr": "Un rang dans chaque talent du Miroir de la Nuit, rouges et verts. Chaque paire s'alterne après une discussion avec Nyx ; une réinitialisation coûte une clé chthonienne."
+  },
+  "AchNyxChaosReunion": {
+    "en": "Give Nyx and Chaos 6 Nectar each and open the Administrative Chamber; buy \"Eldest Sigil Restoration\" when Nyx asks.",
+    "fr": "Offrez 6 nectars à Nyx et à Chaos et ouvrez la Chambre administrative ; achetez « Restauration du Sceau Ancestral » quand Nyx le demande."
+  },
+  "AchMeetChthonicGods": {
+    "en": "Meet all nine: Hades, Nyx and Hypnos at home, Charon in his shop, Megaera (Tartarus), Alecto and Tisiphone (replace her after a few fights), Chaos (Chaos Gates), Thanatos (random encounters, from Elysium).",
+    "fr": "Rencontrez les neuf : Hadès, Nyx et Hypnos à la maison, Charon dans sa boutique, Mégère (Tartare), Alecto et Tisiphone (la remplacent après quelques combats), Chaos (portails du Chaos), Thanatos (rencontres au hasard, dès l'Élysée)."
+  },
+  "AchAresKills": {
+    "en": "Kill 2,000 foes, then take a boon from Ares to receive the prophecy; reach 10,000 kills and take another Ares boon.",
+    "fr": "Tuez 2 000 ennemis, puis prenez un bienfait d'Arès pour recevoir la prophétie ; atteignez 10 000 victimes et prenez un autre bienfait d'Arès."
+  },
+  "AchSisyphusLiberation": {
+    "en": "Give Sisyphus 6 Nectar, meet Bouldy, open the Administrative Chamber, find Sisyphus' contract and buy \"Knave-King's Sentence\" (4 Diamonds).",
+    "fr": "Offrez 6 nectars à Sisyphe, rencontrez Pierrot, ouvrez la Chambre administrative, trouvez le contrat de Sisyphe et achetez « Sentence du Roi Déchu » (4 diamants)."
+  },
+  "AchSingersReunion": {
+    "en": "Bring Orpheus home, buy the Court Music Stand, give Orpheus and Eurydice 5 Nectar each, then find Orpheus' contract and buy \"Singer's Gamble\" (3 Diamonds).",
+    "fr": "Faites venir Orphée, achetez le Pupitre de Musicien, offrez 5 nectars à Orphée et à Eurydice, puis trouvez le contrat d'Orphée et achetez « Pari du Chanteur » (3 diamants)."
+  },
+  "AchMyrmidonReunion": {
+    "en": "Give Achilles and Patroclus 6 Nectar each, finish End to Torment or Musician and Muse, then buy \"Hero's Sacrifice\" (5 Diamonds).",
+    "fr": "Offrez 6 nectars à Achille et à Patrocle, terminez Fin du Supplice ou La Muse et le Musicien, puis achetez « Sacrifice du Héros » (5 diamants)."
+  },
+  "AchMirrorUpgradeClears": {
+    "en": "Escape once with each Mirror talent, red and green: a Chthonic Key reset lets you spend only on those left.",
+    "fr": "Évadez-vous une fois avec chaque talent du Miroir, rouge et vert : une réinitialisation par clé chthonienne permet de ne payer que ceux qui restent."
+  },
+  "AchPactUpgradesClears": {
+    "en": "Escape at least once with each of the 15 Pact conditions, over as many runs as you like.",
+    "fr": "Évadez-vous au moins une fois avec chacune des 15 conditions du Pacte, en autant de parties que vous voulez."
+  },
+  "AchWeaponClears": {
+    "en": "Escape once with each of the six weapons, any aspect.",
+    "fr": "Évadez-vous une fois avec chacune des six armes, n'importe quel aspect."
+  },
+  "AchEliteAttributeKills": {
+    "en": "Escape once with Heat 1 or more to reveal it, then kill foes carrying each Benefits Package perk.",
+    "fr": "Évadez-vous une fois avec une Chaleur de 1 ou plus pour la révéler, puis tuez des ennemis portant chaque avantage du Pacte « Benefits Package »."
+  },
+  "AchAccessAdminChamber": {
+    "en": "After a flashback that follows a failed escape, buy \"Administrative Privilege\" (2 Diamonds), then enter the chamber off the upper hallway.",
+    "fr": "Après un souvenir qui suit une évasion ratée, achetez « Privilèges Administratifs » (2 diamants), puis entrez dans la chambre du couloir du haut."
+  },
+  "AchReachedEnding": {
+    "en": "10 successful escapes.",
+    "fr": "10 évasions réussies."
+  },
+  "AchReachedEpilogue": {
+    "en": "After the story, finish \"The Queen's Plan\" (bond with 6 of the 9 Olympians), then \"Family Reunion\" (invite all 9 to the House during escapes), and talk to Persephone and Hades.",
+    "fr": "Après l'histoire, terminez « Le Plan de la Reine » (lien avec 6 des 9 Olympiens), puis « Réunion de Famille » (invitez les 9 à la maison pendant les évasions), et parlez à Perséphone et à Hadès."
+  },
+  "AchBuffedButterfly": {
+    "en": "Pierced Butterfly (Thanatos' keepsake) at rank 3 gives +2 % per encounter cleared without a hit: 15 clean encounters.",
+    "fr": "Papillon Percé (souvenir de Thanatos) au rang 3 : +2 % par rencontre finie sans être touché, soit 15 rencontres sans dégât."
+  },
+  "AchBuffedPlume": {
+    "en": "Lambent Plume (Hermes' keepsake) at rank 3 gives +1.2 % per room cleared quickly: about 17 fast rooms.",
+    "fr": "Plume Étincelante (souvenir d'Hermès) au rang 3 : +1,2 % par salle finie vite, soit environ 17 salles rapides."
+  },
+  "AchCrushedThanatos": {
+    "en": "Thanatos joins encounters from Elysium on. Pick rooms with many weak foes and a ranged weapon such as the Bow.",
+    "fr": "Thanatos se joint aux rencontres dès l'Élysée. Choisissez des salles pleines d'ennemis faibles et une arme à distance comme l'Arc."
+  },
+  "AchGreaterCall": {
+    "en": "Fill the God Gauge completely and use the Call: it becomes the Greater Call.",
+    "fr": "Remplissez entièrement la jauge divine et utilisez l'Appel : il devient le Greater Call."
+  },
+  "AchGreaterCallSpurned": {
+    "en": "In a Trial of the Gods, take the other god's boon, so the spurned one attacks you, then use that god's Greater Call before the room ends.",
+    "fr": "Dans un Trial of the Gods, prenez le bienfait de l'autre dieu, pour que le dieu éconduit vous attaque, puis utilisez le Greater Call de ce dieu avant la fin de la salle."
+  },
+  "AchSkellyKills": {
+    "en": "15 kills in total; leave the courtyard for it to count.",
+    "fr": "15 victoires au total ; quittez la cour pour qu'elles comptent."
+  },
+  "AchCerberusPets": {
+    "en": "Cerberus sits by Hades' desk in the great hall.",
+    "fr": "Cerbère se tient près du bureau d'Hadès, dans le grand hall."
+  }
+}

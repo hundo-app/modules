@@ -1,0 +1,194 @@
+{
+  "BLESSED": {
+    "en": "Collect every charm, then buy Salubra's Blessing (800 Geo) from Salubra, in the Forgotten Crossroads.",
+    "fr": "Obtenez tous les charmes, puis achetez la Bénédiction de Salubra (800 Géo) à Salubra, dans les Routes Oubliées."
+  },
+  "MASKED": {
+    "en": "16 shards: 4 sold by Sly in Dirtmouth (the last two once you bring him the Shopkeeper's Key from Crystal Peak), Bretta's house after rescuing her, the Grubfather (5 grubs), Brooding Mawlek, No Eyes, Enraged Guardian, the Seer (1500 Essence), the Grey Mourner (Delicate Flower), the Hive (bait the Hive Guardian into the honey wall), and hidden rooms in the Crossroads, Queen's Station, Royal Waterways and above Deepnest.",
+    "fr": "16 fragments : 4 vendus par Sly à Dirtmouth (les deux derniers après lui avoir rapporté la Clé du marchand du Mont Cristal), la maison de Bretta une fois sauvée, le Père des larves (5 larves), le Mawlek Maussade, Sans-yeux, l'Enraged Guardian, la Voyante (1500 Essence), la Grey Mourner (Delicate Flower), la Hive (attirez le Hive Guardian contre le mur de miel), et des salles cachées des Routes Oubliées, de la Queen's Station, des Voies d'Eau Royales et au-dessus du Nid-profond."
+  },
+  "WORLDSOUL": {
+    "en": "9 fragments: 2 sold by Sly (the second after the Shopkeeper's Key), the Seer (700 Essence), 3000 Geo thrown into the Pale King's fountain in the Ancient Basin, the Stag Nest (once every other Stag Station is open), and hidden spots in the City Storerooms, Greenpath, above King's Station and right of Deepnest's hot spring bench.",
+    "fr": "9 fragments : 2 vendus par Sly (le second après la Clé du marchand), la Voyante (700 Essence), 3000 Géo jetés dans la fontaine du Pale King du Bassin Ancestral, le Stag Nest (une fois toutes les autres stations ouvertes), et des cachettes dans les City Storerooms, le Vertchemin, au-dessus de la King's Station et à droite du banc des sources du Nid-profond."
+  },
+  "DREAM_FK": {
+    "en": "After beating the False Knight, strike his body in his arena (Forgotten Crossroads) with the Dream Nail.",
+    "fr": "Après avoir battu le Faux Chevalier, frappez son corps dans son arène (Routes Oubliées) avec l'Aiguillon des rêves."
+  },
+  "DREAM_BROKEN_VESSEL": {
+    "en": "After beating the Broken Vessel, strike its body in its arena (Ancient Basin) with the Dream Nail.",
+    "fr": "Après avoir battu le Vaisseau Corrompu, frappez son corps dans son arène (Bassin Ancestral) avec l'Aiguillon des rêves."
+  },
+  "DREAM_SOUL_MASTER_DEFEAT": {
+    "en": "After beating the Soul Master, strike his body in the Soul Sanctum with the Dream Nail.",
+    "fr": "Après avoir battu le Maître d'Âme, frappez son corps dans le Soul Sanctum avec l'Aiguillon des rêves."
+  },
+  "COLLECTOR": {
+    "en": "The Collector waits at the top of the Tower of Love, in the City of Tears.",
+    "fr": "Le Collectionneur attend en haut de la Tower of Love, dans la Cité des Larmes."
+  },
+  "ZOTE": {
+    "en": "Save Zote twice — from the Vengefly King in Greenpath, then in Deepnest — and he turns up in the Colosseum of Fools. Not possible in a run where you got Neglect.",
+    "fr": "Sauvez Zote deux fois — de la Mouche Vengeresse Royale au Vertchemin, puis au Nid-profond — et il apparaît au Colisée des fous. Impossible dans une partie où vous avez obtenu « Négligence »."
+  },
+  "NEGLECT": {
+    "en": "Do not save Zote from the Vengefly King in Greenpath: leave him. Rules out Rivalry and Dark Romance in the same save.",
+    "fr": "Ne sauvez pas Zote de la Mouche Vengeresse Royale au Vertchemin : laissez-le. Exclut « Rivalité » et « Sombre Romance » dans la même partie."
+  },
+  "ATTUNEMENT": {
+    "en": "Essence comes from Dream Nailing dream trees (Whispering Roots), ghosts and dream bosses; hand it in to the Seer in the Resting Grounds.",
+    "fr": "L'Essence vient des arbres rêveurs (Racines murmurantes), des fantômes et des boss oniriques frappés à l'Aiguillon des rêves ; rapportez-la à la Voyante, au Repos Éternel."
+  },
+  "AWAKENING": {
+    "en": "At 1800 Essence, talk to the Seer in the Resting Grounds: she awakens the Dream Nail.",
+    "fr": "À 1800 Essence, parlez à la Voyante au Repos Éternel : elle éveille l'Aiguillon des rêves."
+  },
+  "ASCENSION": {
+    "en": "At 2400 Essence, talk to the Seer in the Resting Grounds for her final words.",
+    "fr": "À 2400 Essence, parlez à la Voyante au Repos Éternel pour ses dernières paroles."
+  },
+  "GRUBFRIEND": {
+    "en": "23 of the 46 grubs; free them by breaking their jars, then see the Grubfather in the Forgotten Crossroads.",
+    "fr": "23 des 46 larves : libérez-les en brisant leurs bocaux, puis voyez le Père des larves dans les Routes Oubliées."
+  },
+  "METAMORPHOSIS": {
+    "en": "All 46 grubs, then the Grubfather's last reward (Grubberfly's Elegy).",
+    "fr": "Les 46 larves, puis la dernière récompense du Père des larves (Larve-mouche élégie)."
+  },
+  "NAILSMITH_KILL": {
+    "en": "Fully upgrade the nail at the Nailsmith in the City of Tears (the Pure Nail: 4000 Geo and 3 Pale Ore), accept when he asks you to strike him. Rules out Happy Couple.",
+    "fr": "Améliorez l'aiguillon au maximum chez le Forgeron d'aiguillon de la Cité des Larmes (l'Aiguillon pur : 4000 Géo et 3 Minerais pâles), et acceptez quand il vous demande de le frapper. Exclut « Couple heureux »."
+  },
+  "NAILSMITH_SPARE": {
+    "en": "After the Pure Nail, refuse to strike the Nailsmith and leave. Later, find him at Paintmaster Sheo's hut in Greenpath and talk to him. Rules out Purity.",
+    "fr": "Après l'Aiguillon pur, refusez de frapper le Forgeron et partez. Plus tard, retrouvez-le chez Maître Peintre Sheo au Vertchemin et parlez-lui. Exclut « Pureté »."
+  },
+  "QUIRREL_EPILOGUE": {
+    "en": "Follow Quirrel through the game, then find him at the Blue Lake, below the Resting Grounds, and sit with him before his story ends.",
+    "fr": "Suivez Quirrel au fil du jeu, puis retrouvez-le au Blue Lake, sous le Repos Éternel, et asseyez-vous avec lui avant la fin de son histoire."
+  },
+  "MOURNER": {
+    "en": "Take the Delicate Flower from the Grey Mourner in the Resting Grounds and carry it to the grave in Queen's Gardens without being hit. The Mourner gives a Mask Shard too.",
+    "fr": "Prenez la Delicate Flower auprès de la Grey Mourner au Repos Éternel et portez-la jusqu'à la tombe des Queen's Gardens sans être touché. La Grey Mourner donne aussi un fragment de masque."
+  },
+  "TRAITOR_LORD": {
+    "en": "The Traitor Lord is at the far end of Queen's Gardens, on the way to the White Lady.",
+    "fr": "Le Seigneur Traitre est au fond des Queen's Gardens, sur le chemin de la White Lady."
+  },
+  "STAG_STATION_ALL": {
+    "en": "Open every Stag Station: the Stag Nest, in the Howling Cliffs, opens once all the others are.",
+    "fr": "Ouvrez toutes les stations de cerf : le Stag Nest, dans les Falaises Hurlantes, s'ouvre une fois toutes les autres ouvertes."
+  },
+  "TEACHER": {
+    "en": "Monomon sleeps in the Teacher's Archives, Fog Canyon, behind Uumuu. Use the Dream Nail on her.",
+    "fr": "Monomon dort aux Teacher's Archives, Brumes Canyon, derrière Uumuu. Utilisez l'Aiguillon des rêves sur elle."
+  },
+  "WATCHER": {
+    "en": "Lurien sleeps atop the Watcher's Spire in the City of Tears, behind the Watcher Knights. Use the Dream Nail on him.",
+    "fr": "Lurien dort au sommet de la Watcher's Spire, dans la Cité des Larmes, derrière les Veilleurs. Utilisez l'Aiguillon des rêves sur lui."
+  },
+  "BEAST": {
+    "en": "Herrah sleeps in the Beast's Den, Deepnest, unguarded. Use the Dream Nail on her.",
+    "fr": "Herrah dort dans le Beast's Den, au Nid-profond, sans gardien. Utilisez l'Aiguillon des rêves sur elle."
+  },
+  "MAP": {
+    "en": "Buy each area's map from Cornifer, who sits somewhere in each area (hum audible near him), or later from Iselda in Dirtmouth.",
+    "fr": "Achetez la carte de chaque zone à Cornifer, installé quelque part dans chaque zone (on l'entend fredonner), ou plus tard à Iselda à Dirtmouth."
+  },
+  "COLOSSEUM_1": {
+    "en": "In the Colosseum of Fools (Kingdom's Edge), enter the Trial of the Warrior (100 Geo) and win every wave.",
+    "fr": "Au Colisée des fous (Kingdom's Edge), lancez le Trial of the Warrior (100 Géo) et remportez toutes les vagues."
+  },
+  "COLOSSEUM_2": {
+    "en": "Colosseum of Fools, Trial of the Conqueror (100 Geo): the second, harder trial.",
+    "fr": "Colisée des fous, Trial of the Conqueror (100 Géo) : la deuxième épreuve, plus dure."
+  },
+  "COLOSSEUM_3": {
+    "en": "Colosseum of Fools, Trial of the Fool (100 Geo): the hardest trial, ending with God Tamer.",
+    "fr": "Colisée des fous, Trial of the Fool (100 Géo) : la plus dure, qui finit par le Dompteur de dieux."
+  },
+  "ENDING_A": {
+    "en": "Free the three Dreamers and beat the Hollow Knight in the Black Egg Temple before getting the Void Heart.",
+    "fr": "Libérez les trois Rêveurs et battez le Hollow Knight au Temple de l'Oeuf Noir avant d'avoir le Void Heart."
+  },
+  "ENDING_B": {
+    "en": "Get the Kingsoul (one half from the White Lady, the other from the White Palace), turn it into the Void Heart at the Birthplace, deep in the Abyss, then beat the Hollow Knight: Hornet comes to help. Do not Dream Nail it.",
+    "fr": "Obtenez le Kingsoul (une moitié auprès de la White Lady, l'autre au White Palace), changez-le en Void Heart au Birthplace, au fond de l'Abyss, puis battez le Hollow Knight : Hornet vient aider. Ne le frappez pas à l'Aiguillon des rêves."
+  },
+  "ENDING_C": {
+    "en": "With the Void Heart and the Awakened Dream Nail, fight the Hollow Knight; when Hornet holds it, strike it with the Dream Nail, then beat the Radiance.",
+    "fr": "Avec le Void Heart et l'Aiguillon éveillé des rêves, combattez le Hollow Knight ; quand Hornet le retient, frappez-le à l'Aiguillon des rêves, puis battez la Radiance."
+  },
+  "VOID": {
+    "en": "With both halves of the Kingsoul, go down to the Birthplace at the bottom of the Abyss: the charm becomes the Void Heart.",
+    "fr": "Avec les deux moitiés du Kingsoul, descendez au Birthplace, au fond de l'Abyss : le charme devient le Void Heart."
+  },
+  "SPEEDRUN_2": {
+    "en": "Easiest in a dedicated run that goes straight to the ending; the in-game timer counts, not menus. Can be done together with Steel Soul.",
+    "fr": "Plus simple dans une partie dédiée qui va droit à la fin ; c'est le chrono du jeu qui compte. Faisable en même temps que l'Âme d'acier."
+  },
+  "COMPLETION": {
+    "en": "100 % of the base game (charms, masks, vessels, nail and spells, notches, Colosseum…), then any ending.",
+    "fr": "100 % du jeu de base (charmes, masques, réceptacles, aiguillon et sorts, encoches, Colisée…), puis n'importe quelle fin."
+  },
+  "STEELSOUL": {
+    "en": "Steel Soul mode opens once the game is finished; in it, dying once ends the save. Fragile charms bought from Leg Eater in the Fungal Wastes stay safe.",
+    "fr": "Le mode Âme d'acier s'ouvre une fois le jeu fini ; une seule mort y efface la partie. Les charmes fragiles achetés au Mange-Jambes de la Caverne nocive n'y risquent rien."
+  },
+  "HUNTER_1": {
+    "en": "Kill at least one of every creature for the Hunter's Journal, which the Hunter gives you in Greenpath.",
+    "fr": "Tuez au moins un exemplaire de chaque créature pour le Journal du chasseur, que le Chasseur vous donne au Vertchemin."
+  },
+  "HUNTER_2": {
+    "en": "Complete every entry's kill count in the Hunter's Journal, then talk to the Hunter in Greenpath.",
+    "fr": "Remplissez le nombre de victimes de chaque entrée du Journal du chasseur, puis parlez au Chasseur au Vertchemin."
+  },
+  "MR_MUSHROOM": {
+    "en": "Find Mister Mushroom at each of his spots in turn and talk to him at the last one; the game's ending can be any.",
+    "fr": "Retrouvez Mister Mushroom à chacune de ses étapes tour à tour et parlez-lui à la dernière ; n'importe quelle fin convient."
+  },
+  "GREY_PRINCE": {
+    "en": "Save Zote in Greenpath and in Deepnest, beat him in the Colosseum, then Dream Nail his statue in Bretta's house in Dirtmouth.",
+    "fr": "Sauvez Zote au Vertchemin et au Nid-profond, battez-le au Colisée, puis frappez à l'Aiguillon des rêves sa statue dans la maison de Bretta à Dirtmouth."
+  },
+  "WHITE_DEFENDER": {
+    "en": "After the Dung Defender, Dream Nail his body in the Royal Waterways: the White Defender is his dream.",
+    "fr": "Après le Défenseur Bousier, frappez son corps à l'Aiguillon des rêves dans les Voies d'Eau Royales : le Protecteur Blanc est son rêve."
+  },
+  "GRIMM": {
+    "en": "Light the Nightmare Lantern in the Howling Cliffs: the Grimm Troupe settles in Dirtmouth. Collect the flames he shows on your map with the Grimmchild, then fight him.",
+    "fr": "Allumez la Nightmare Lantern dans les Falaises Hurlantes : la Troupe Grimm s'installe à Dirtmouth. Ramassez avec l'Héritier de Grimm les flammes qu'il indique sur la carte, puis combattez-le."
+  },
+  "NIGHTMARE_GRIMM": {
+    "en": "After Troupe Master Grimm, gather the second round of flames, then Dream Nail the sleeping Grimm in his tent. Rules out Banishment.",
+    "fr": "Après le Troupe Master Grimm, récupérez la seconde série de flammes, puis frappez à l'Aiguillon des rêves Grimm endormi dans sa tente. Exclut « Bannissement »."
+  },
+  "BANISHMENT": {
+    "en": "After Troupe Master Grimm, visit the flame in the Distant Village (Deepnest) and talk to Brumm; then destroy the Nightmare Lantern with him in the Howling Cliffs. Rules out Ritual.",
+    "fr": "Après le Troupe Master Grimm, rejoignez la flamme du Distant Village (Nid-profond) et parlez à Brumm ; détruisez ensuite avec lui la Nightmare Lantern dans les Falaises Hurlantes. Exclut « Rituel »."
+  },
+  "PANTHEON1": {
+    "en": "Get the Godtuner in Godhome (reached from the Junk Pit in the Royal Waterways) and clear the Pantheon of the Master in one go.",
+    "fr": "Obtenez le Godtuner dans le Godhome (par la Junk Pit des Voies d'Eau Royales) et terminez le Panthéon du Maître d'une traite."
+  },
+  "PANTHEON2": {
+    "en": "Godhome: clear the Pantheon of the Artist in one go.",
+    "fr": "Godhome : terminez le Panthéon du Peintre d'une traite."
+  },
+  "PANTHEON3": {
+    "en": "Godhome: clear the Pantheon of the Sage in one go.",
+    "fr": "Godhome : terminez le Panthéon du Grand Maître d'une traite."
+  },
+  "PANTHEON4": {
+    "en": "Godhome: clear the Pantheon of the Knight in one go.",
+    "fr": "Godhome : terminez le Panthéon du Chevalier d'une traite."
+  },
+  "ENDINGD": {
+    "en": "Godhome: clear the Pantheon of Hallownest, every boss in a row, in one go.",
+    "fr": "Godhome : terminez le Panthéon d'Hallownest, tous les boss d'affilée, d'une traite."
+  },
+  "COMPLETIONGG": {
+    "en": "112 %: the base 100 % plus the Grimm Troupe (6 %), Lifeblood (1 %) and Godmaster (5 %) items, then any ending.",
+    "fr": "112 % : le 100 % de base plus les objets de la Troupe Grimm (6 %), de Lifeblood (1 %) et de Godmaster (5 %), puis n'importe quelle fin."
+  }
+}

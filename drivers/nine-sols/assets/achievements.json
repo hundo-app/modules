@@ -1,0 +1,90 @@
+{
+  "Ach_Main_Good_End": {
+    "en": "True ending: finish Shennong's quest, give Shuanshuan most gifts, take the Rhizomatic Bomb from Lear's Tomb (Grotto of Scriptures West) to Kuafu, then beat Eigong.",
+    "fr": "Vraie fin : terminez la quête de Shennong, offrez la plupart des cadeaux à Shuanshuan, apportez la Bombe rhizomatique de la tombe de Lear (Grotte des Saintes Écritures ouest) à Kuafu, puis battez Eigong."
+  },
+  "Ach_Main_Bad_End": {
+    "en": "Beat Eigong without meeting the true ending's conditions. Loading the finished save brings you back before the point of no return.",
+    "fr": "Battez Eigong sans remplir les conditions de la vraie fin. Recharger la sauvegarde finie ramène avant le point de non-retour."
+  },
+  "Ach_Main_NormalMode_Finished": {
+    "en": "Play the whole game on Standard mode: switching to Story mode even once rules it out.",
+    "fr": "Jouez tout le jeu en mode Standard : passer en mode Histoire une seule fois l'empêche."
+  },
+  "Ach_Op_Poison_Jie": {
+    "en": "The Gene Eradicator is in the Factory (Production Area), behind a door opened by two parry statues. Put it in Jiequan's machine before the fight; after a death it cannot be used again.",
+    "fr": "L'Éradicateur de gènes est à l'Usine (zone de production), derrière une porte ouverte par deux statues de parade. Insérez-le dans la machine de Jiequan avant le combat ; après une mort, il ne resert plus."
+  },
+  "Ach_Op_Save_Village": {
+    "en": "Give Shennong 15 poisons; he hands over the Abandoned Mines Access Token. Go through the mines' door and beat Red Tiger Elite: Lieguan.",
+    "fr": "Donnez 15 poisons à Shennong ; il remet le jeton d'accès des Mines Abandonnées. Passez la porte des mines et battez Red Tiger Elite: Lieguan."
+  },
+  "Ach_Op_Shennong_Finished": {
+    "en": "After saving the village, give Shuanshuan the Fusang Amulet (Apeman Depths), kill the yellow snake when Shennong asks, then find him at the Galactic Dock once he leaves the Pavilion.",
+    "fr": "Après avoir sauvé le village, offrez à Shuanshuan l'Amulette Fusang (Installations des Hommes-singes, profondeurs), tuez le serpent jaune quand Shennong le demande, puis retrouvez-le au Quai Galactique une fois qu'il a quitté le Pavillon."
+  },
+  "Ach_Op_ChiYou_Finished": {
+    "en": "Buy everything Chiyou sells and beat the two bosses he names; at the end, after meeting Eigong, fight Xingtian again in the top-left room of the Tiandao Research Center.",
+    "fr": "Achetez tout ce que vend Chiyou et battez les deux boss qu'il cite ; à la fin, après avoir croisé Eigong, recombattez Xingtian dans la salle en haut à gauche du Centre de Recherche Tiandao."
+  },
+  "Ach_Op_9000_Finished": {
+    "en": "Give every map chip to Shanhai 9000; after Eigong steals your Sols, explore the bottom of the Tiandao Research Center, find the room on the left and beat the enemy there.",
+    "fr": "Donnez toutes les puces de carte à Shanhai 9000 ; après qu'Eigong vous a pris vos Sols, explorez le bas du Centre de Recherche Tiandao, trouvez la salle à gauche et battez l'ennemi qui s'y trouve."
+  },
+  "Ach_Op_Cat_Founded": {
+    "en": "In the Tiandao Research Institute, a secret passage in the left wall of the room below the Root Node leads to a wall puzzle.",
+    "fr": "Au Tiandao Research Institute, un passage secret dans le mur gauche de la salle sous le Nœud racine mène à une énigme murale."
+  },
+  "Ach_Op_MagicalBean_Finished": {
+    "en": "Give Shuanshuan the Unknown Seed, then find GM Fertilizer 1 and 2 for the beanstalk to grow at the Pavilion.",
+    "fr": "Offrez à Shuanshuan la Graine inconnue, puis trouvez les Engrais OGM 1 et 2 pour que le haricot pousse au Pavillon des Quatre Saisons."
+  },
+  "Ach_Op_AllFish_Saved": {
+    "en": "Collect every map chip WITHOUT taking one by force, give them to the robot at the Pavilion, and give Shuanshuan every gift you can; then use his Fortune Teller. Excludes \"You Bastard...\" in the same save.",
+    "fr": "Récupérez toutes les puces de carte SANS en arracher une seule, donnez-les au robot du Pavillon, et offrez à Shuanshuan tous les cadeaux possibles ; utilisez ensuite sa diseuse de bonne aventure. Exclut « Fumier… » dans la même partie."
+  },
+  "Ach_Op_Lear_Finished": {
+    "en": "Solve the three murals behind doors in the Grotto of Scriptures (two East, one West), then inspect Lear's Tomb left of the West lift and talk to Lear. Also gives the Rhizomatic Bomb.",
+    "fr": "Résolvez les trois fresques derrière des portes de la Grotte des Saintes Écritures (deux à l'est, une à l'ouest), puis examinez la tombe de Lear à gauche de l'ascenseur ouest et parlez à Lear. Donne aussi la Bombe rhizomatique."
+  },
+  "Ach_Op_A9MusicBell_Finished": {
+    "en": "Empyrean District, Living Area: ring the bells in the order the dotted painting shows (2-5-4-1-2), go through the door and read the entry.",
+    "fr": "Quartier Empyréen (zone habitée) : faites sonner les cloches dans l'ordre du tableau à points (2-5-4-1-2), passez la porte et lisez l'entrée."
+  },
+  "Ach_Op_A3MusicBell_Finished": {
+    "en": "Give Shuanshuan the Ancient Sheet Music found at Daybreak Tower (Lake Yaochi Ruins); later the Solarian gives the right order: ring the tower's bells in it.",
+    "fr": "Offrez à Shuanshuan la Partition ancienne trouvée à la Daybreak Tower (Ruines du lac Yaochi) ; plus tard, le Solarien donne le bon ordre : faites sonner les cloches de la tour ainsi."
+  },
+  "Ach_Col_All_Item": {
+    "en": "Each map chip tells how many things are left to find in its area.",
+    "fr": "Chaque puce de carte indique combien de choses restent à trouver dans sa zone."
+  },
+  "Ach_Col_All_Arrow": {
+    "en": "The three arrows drop from main bosses; then buy every upgrade from Kuafu, which takes all 6 Dark Steel.",
+    "fr": "Les trois flèches tombent des boss principaux ; achetez ensuite toutes les améliorations à Kuafu, ce qui demande les 6 aciers sombres."
+  },
+  "Ach_Col_All_Health": {
+    "en": "Bring Shennong all 15 poisons: he brews each into wine.",
+    "fr": "Apportez les 15 poisons à Shennong : il en fait du vin."
+  },
+  "Ach_Misc_Pot_Breaked": {
+    "en": "Give Shuanshuan the Guifang Red Clay (bottom right of the Grotto of Scriptures East), then strike the red pot while he is making it at the Pavilion; once it is finished it is gone.",
+    "fr": "Offrez à Shuanshuan l'argile rouge de Guifang (en bas à droite de la Grotte des Saintes Écritures est), puis frappez le pot rouge pendant qu'il le fabrique au Pavillon des Quatre Saisons ; une fois fini, il disparaît."
+  },
+  "Ach_Misc_RoboFight": {
+    "en": "During the Great Miner: Tianshou fight (Empyrean District, Passages), climb into the mech at the right end of the long room and win in it.",
+    "fr": "Pendant le combat contre le Great Miner: Tianshou (Quartier Empyréen, passages), montez dans le robot au bout droit de la longue salle et gagnez avec."
+  },
+  "Ach_Misc_Coin_Sold": {
+    "en": "Give Shuanshuan the Tiandao Academy Periodical; once he has the blueprint, make the copper coin and recycle it at once.",
+    "fr": "Offrez à Shuanshuan la Revue de l'Académie Tiandao ; une fois qu'il a le plan, fabriquez la pièce de cuivre et recyclez-la aussitôt."
+  },
+  "Ach_Misc_Fish_Killed": {
+    "en": "Destroy one map robot and pull its chip by force. Rules out \"Repurposed\" in the same save: keep a copy of the save first.",
+    "fr": "Détruisez un robot de carte et arrachez sa puce. Exclut « Assistant robot reconverti » dans la même partie : copiez la sauvegarde avant."
+  },
+  "Ach_Op_XuanXuan_Finished": {
+    "en": "Give Shuanshuan most of the gifts found around New Kunlun.",
+    "fr": "Offrez à Shuanshuan la plupart des cadeaux trouvés dans La Nouvelle-Kunlun."
+  }
+}

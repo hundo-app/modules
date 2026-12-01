@@ -3,7 +3,7 @@ api = 3
 [driver]
 id = "hollow-knight"
 name = "Hollow Knight"
-version = "0.1.0-alpha"
+version = "0.1.0"
 authors = ["Arnaud Michel"]
 license = "MIT OR Apache-2.0"
 description = "Complétion 112 %, charmes, boss, rêves de guerriers et panthéons."

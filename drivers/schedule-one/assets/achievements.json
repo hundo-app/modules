@@ -1,0 +1,38 @@
+{
+  "COMPLETE_PROLOGUE": {
+    "en": "The prologue can be skipped when starting a game: play it to get this.",
+    "fr": "Le prologue peut être passé en lançant une partie : jouez-le pour l'obtenir."
+  },
+  "RV_DESTROYED": {
+    "en": "Comes with the first missions, when the RV is blown up.",
+    "fr": "Arrive avec les premières missions, quand le camping-car explose."
+  },
+  "DEALER_RECRUITED": {
+    "en": "Keep selling until Uncle Nelson calls about Benji Coleman (Motel room 2); recruiting him costs $500.",
+    "fr": "Continuez à vendre jusqu'à ce que l'oncle Nelson appelle au sujet de Benji Coleman (chambre 2 du motel) ; le recruter coûte 500 $."
+  },
+  "BUSINESSMAN": {
+    "en": "Net worth counts cash and the value of your stock and property.",
+    "fr": "La valeur nette compte l'argent liquide et la valeur du stock et des biens."
+  },
+  "UPSTANDING_CITIZEN": {
+    "en": "Throw trash into the Cash for Trash machines, not dumpsters; the trash grabber helps.",
+    "fr": "Jetez les déchets dans les machines Cash for Trash, pas dans les bennes ; la pince à déchets aide."
+  },
+  "ROLLING_IN_STYLE": {
+    "en": "The Golden Skateboard costs $1,500 at the Shred Shack.",
+    "fr": "Le skateboard doré coûte 1 500 $ au Shred Shack."
+  },
+  "LONG_ARM_OF_THE_LAW": {
+    "en": "Be out past curfew or get caught dealing, and let the police catch you.",
+    "fr": "Sortez après le couvre-feu ou faites-vous prendre en plein deal, et laissez la police vous attraper."
+  },
+  "INDIAN_DEALER": {
+    "en": "Sell anything to a customer, wait until they walk off, crouch behind them and pickpocket the product back. Its green zone is small; if you fail, leave before they call the police.",
+    "fr": "Vendez n'importe quoi à un client, attendez qu'il s'éloigne, accroupissez-vous derrière lui et volez le produit. Sa zone verte est petite ; en cas d'échec, partez avant qu'il appelle la police."
+  },
+  "FINISHING_THE_JOB": {
+    "en": "Unlock every region; once Uptown is open, sleep and answer Uncle Nelson's call, then destroy the Benzies' base, Hyland Manor, with a bomb made with RDX.",
+    "fr": "Débloquez toutes les régions ; une fois Uptown ouvert, dormez et répondez à l'appel de l'oncle Nelson, puis détruisez la base des Benzies, le manoir Hyland, avec une bombe à base de RDX."
+  }
+}

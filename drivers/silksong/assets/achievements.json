@@ -1,0 +1,126 @@
+{
+  "ALL_TOOLS": {
+    "en": "All 52 tools. Several are sold by vendors, some need Craftmetals, a few are only sold in Act 3 (Grindle among them).",
+    "fr": "Les 52 outils. Plusieurs sont vendus par des marchands, certains demandent des métaux artisanaux, quelques-uns ne sont vendus qu'à l'acte 3 (Grindle notamment)."
+  },
+  "ALL_SILK_SKILLS": {
+    "en": "6 skills: Silkspear (Mosshome), Thread Storm (Greymoor, after the Craw gauntlet), Cross Stitch (beat Phantom, Exhaust Organ), Sharpdart (Weavenest Karn, Wormways), Rune Rage (beat First Sinner, The Slab), Pale Nails (The Cradle, Act 3, needs Silk Soar).",
+    "fr": "6 techniques : Lance soyeuse (Mosshome), Tisse-tempête (Sombrevale, après l'épreuve des Corbotères), Point de croix (battre le Fantôme, Exhaust Organ), Dard aiguisé (Weavenest Karn, Vermiterres), Furie runique (battre le Péché Originel, le Bloc), Griffes pâles (le Berceau, acte 3, avec l'Élan de soie)."
+  },
+  "FIRST_CREST": {
+    "en": "The Crest of the Beast is at the Chapel of the Beast in Hunter's March; the Wanderer's is in Bone Bottom's chapel (needs Cling Grip).",
+    "fr": "L'Emblème de la Bête est à la chapelle de la Bête, dans Hunter's March ; celui du Vagabond est à la chapelle du Gouffre d'os (avec la Prise ferme)."
+  },
+  "ALL_CRESTS": {
+    "en": "Wanderer (Bone Bottom), Beast (Hunter's March), Reaper (Greymoor), Architect (Underworks, needs 25 tools and 110 Rosaries), Witch (cure the Greyroot infection in Shellwood), Shaman (Bone Bottom ruined chapel, Act 3, Silk Soar). Take the Greyroot curse late: cure it only after Grand Mother Silk.",
+    "fr": "Vagabond (Gouffre d'os), Bête (Hunter's March), Faucheur (Sombrevale), Architecte (Fonderie, demande 25 outils et 110 chapelets), Sorcière (guérir l'infection de Greyroot à Coquibois), Chaman (chapelle en ruine de Gouffre d'os, acte 3, Élan de soie). Prenez la malédiction de Greyroot tard : ne la guérissez qu'après la Mère Supérieure Soie."
+  },
+  "ALL_MASKS": {
+    "en": "20 shards; four of them: bought in Bone Bottom (300 Rosaries), Wormways behind the southern breakable wall, Weavenest Atla east of the lift shaft (Needolin), Deep Docks above the westernmost bench (Cling Grip). Others come from quests in Bellhart, Far Fields and Songclave (750 Rosaries).",
+    "fr": "20 fragments ; quatre d'entre eux : acheté au Gouffre d'os (300 chapelets), Vermiterres derrière le mur cassable du sud, Tisse-nid d'Alta à l'est du puits d'ascenseur (Aiguilline), Quais Profonds au-dessus du banc le plus à l'ouest (Prise ferme). D'autres viennent de quêtes à Clochelle, Terres Lointaines et Songclave (750 chapelets)."
+  },
+  "FIRST_SILK_SPOOL": {
+    "en": "Two easy ones: Bone Bottom, in the trap room east of the lift; Weavenest Atla, west of the lift shaft (Cling Grip).",
+    "fr": "Deux faciles : Gouffre d'os, dans la salle piégée à l'est de l'ascenseur ; Tisse-nid d'Alta, à l'ouest du puits d'ascenseur (Prise ferme)."
+  },
+  "ALL_SILK_SPOOLS": {
+    "en": "18 fragments, among them: sold by Grindle in the Blasted Steps (680 Rosaries), given by Mooshka after 14 fleas, the First Courier quest in Bellhart, Sherma's quest in the Choral Chambers, and parkour rooms in Deep Docks, Memorium and High Halls.",
+    "fr": "18 fragments, dont : vendu par Grindle aux Marches Érodées (680 chapelets), offert par Mooshka après 14 puces, la quête du Premier coursier à Clochelle, la quête de Sherma aux Choral Chambers, et des salles de parkour aux Quais Profonds, Mémorium et Grandes Galeries."
+  },
+  "ALL_SILK_HEARTS": {
+    "en": "3 hearts, from three bosses: the Bell Beast (The Marrow), The Unravelled (Whiteward) and Lace in The Cradle.",
+    "fr": "3 cœurs, sur trois boss : la Bête des Cloches (L'Antre), Les Tissés (Aile Blanche) et Lace au Berceau."
+  },
+  "ALL_MAPS": {
+    "en": "Buy each area's map from Shakra; her compass is sold in Bellhart (70 Rosaries).",
+    "fr": "Achetez la carte de chaque zone à Shakra ; sa boussole est vendue à Clochelle (70 chapelets)."
+  },
+  "JOURNAL_HALF": {
+    "en": "Nuu, in Halfway Home (Greymoor), gives the Hunter's Journal and the wish \"Bugs of Pharloom\": record about 100 different creatures, then go back to her.",
+    "fr": "Nuu, à Halfway Home (Sombrevale), donne le Journal de chasse et le vœu « Bugs of Pharloom » : consignez environ 100 créatures différentes, puis retournez la voir."
+  },
+  "JOURNAL_FULL": {
+    "en": "Fill the Hunter's Journal (230 entries; a few are optional), then see Nuu again.",
+    "fr": "Remplissez le Journal de chasse (230 entrées ; quelques-unes sont facultatives), puis revoyez Nuu."
+  },
+  "FLEAS_HALF": {
+    "en": "15 of the 30 lost fleas. Fleamaster Mooshka's caravan starts in The Marrow and moves to Greymoor after 5. From Act 2, Vog in the Putrified Ducts sells where the missing ones are.",
+    "fr": "15 des 30 puces perdues. La caravane de Mooshka part de L'Antre et passe à Sombrevale après 5. À partir de l'acte 2, Vog, dans les Conduits Putrides, vend l'emplacement de celles qui manquent."
+  },
+  "FLEAS_ALL": {
+    "en": "All 30 fleas, then finish the flea festival at Fleatopia and collect Mooshka's last gift.",
+    "fr": "Les 30 puces, puis terminez la fête des puces à Fleatopia et recevez le dernier cadeau de Mooshka."
+  },
+  "DEFEATED_WIDOW": {
+    "en": "Widow is in Bellhart. Guides advise having 6 masks first.",
+    "fr": "La Veuve est à Clochelle. Les guides conseillent d'avoir 6 masques d'abord."
+  },
+  "DEFEATED_COGWORK_DANCERS": {
+    "en": "Act 2: ring the bell in Songclave, then go straight to their arena.",
+    "fr": "Acte 2 : faites sonner la cloche de Songclave, puis allez droit à leur arène."
+  },
+  "DEFEATED_TROBBIO": {
+    "en": "His arena is in the Underworks, up the lift.",
+    "fr": "Son arène est dans la Fonderie, par l'ascenseur."
+  },
+  "DEFEATED_PHANTOM_1": {
+    "en": "Phantom waits at the end of The Mist, by the Exhaust Organ (Bilewater).",
+    "fr": "Le Fantôme attend au bout de The Mist, près de l'Exhaust Organ (Bilesac)."
+  },
+  "DEFEATED_FIRST_SINNER": {
+    "en": "First Sinner is in The Slab.",
+    "fr": "Le Péché Originel est dans le Bloc."
+  },
+  "DEFEATED_HUNTER_QUEEN": {
+    "en": "Act 3, Far Fields: Karmelita is behind the entrance to her memory, near the Sprintmaster Swift quest. A very hard fight.",
+    "fr": "Acte 3, Terres Lointaines : la Chanteuse Skarr Karmelita est derrière l'entrée de son souvenir, près de la quête de Sprintmaster Swift. Combat très difficile."
+  },
+  "DEFEATED_GREEN_PRINCE": {
+    "en": "Talk to the Green Prince near the Cogwork Dancers' arena: he takes you to Verdania, where the Clover Dancers are.",
+    "fr": "Parlez au Green Prince près de l'arène du Duo-mécanique : il vous mène à Tréfloria, où est le Duo-trèfleur."
+  },
+  "FIRST_WISH": {
+    "en": "Wishes are the quests taken at a Wishwall; an early one is \"Berry Picking\": bring three Mossberries to the Moss Druid in Mosshome.",
+    "fr": "Les vœux sont les quêtes prises sur un mur des vœux ; l'un des premiers est « Berry Picking » : apportez trois Mossberries au Moss Druid de Mosshome."
+  },
+  "SHAKRA_FINAL_QUEST": {
+    "en": "Finish Shakra's quest in Bilewater, then her wish \"Trail's End\".",
+    "fr": "Terminez la quête de Shakra à Bilesac, puis son vœu « Trail's End »."
+  },
+  "GARMOND_FINAL_QUEST": {
+    "en": "Act 3: take the Bellhart Wishwall wish \"Hero's Call\" and seek the bug in distress near the Blasted Steps Bellway. It can be skipped entirely, so take it on purpose.",
+    "fr": "Acte 3 : prenez le vœu « Hero's Call » sur le mur des vœux de Clochelle et cherchez l'insecte en détresse près de la Clochevoie des Marches Érodées. On peut l'éviter complètement : prenez-le exprès."
+  },
+  "PINSTRESS_WISH": {
+    "en": "Act 3: take the Bellhart Wishwall wish and find Pinstress on the stormward side of Mount Fay, then beat her.",
+    "fr": "Acte 3 : prenez le vœu sur le mur des vœux de Clochelle, trouvez la Maîtresse de la Pique côté tempête du Mont Fay, puis battez-la."
+  },
+  "EVA_FINAL_QUEST": {
+    "en": "Eva, in Weavenest Atla, binds once you have unlocked 32 Crest slots with Memory Lockets (the 18 of Acts 1-2 are enough).",
+    "fr": "Eva, à Tisse-nid d'Alta, se lie une fois 32 emplacements d'emblème débloqués avec des Médaillons de mémoire (les 18 des actes 1 et 2 suffisent)."
+  },
+  "BELLHOME": {
+    "en": "After Widow, save Bellhart, complete \"Restoration of Bellhart\" (250 Rosaries) and \"Bellhart's Glory\" (400), then get the key from Pavo and open the Bellhome hanging above Scrounge.",
+    "fr": "Après la Veuve, sauvez Clochelle, terminez « Restoration of Bellhart » (250 chapelets) et « Bellhart's Glory » (400), puis obtenez la clé auprès de Pavo et ouvrez la Bellhome suspendue au-dessus de Scrounge."
+  },
+  "WHITE_FLOWER_GAINED": {
+    "en": "Act 3 wish \"The Old Hearts\": win the three Old Heart fights, held in memories where you cannot die (the Clover Dancers' Conjoined Heart counts as one), then claim the Everbloom in Bone Bottom.",
+    "fr": "Vœu de l'acte 3 « The Old Hearts » : gagnez les trois combats des vieux cœurs, livrés dans des souvenirs où l'on ne meurt pas (le Cœur conjoint du Duo-trèfleur compte pour un), puis réclamez la Flore éternelle au Gouffre d'os."
+  },
+  "ENDING_E": {
+    "en": "Act 3's final boss, in The Abyss, reached with Silk Soar. Check your 100 % first if you are after Completion.",
+    "fr": "Boss final de l'acte 3, dans Les Abysses, atteint avec l'Élan de soie. Vérifiez votre 100 % avant si vous visez « Achèvement »."
+  },
+  "COMPLETION": {
+    "en": "125 items: 20 Mask Shards, 18 Spool Fragments, 52 Tools, 6 Silk Skills, 6 abilities, 6 Crests, 12 needle, crafting and pouch upgrades, 3 Silk Hearts, the Everbloom and Sylphsong (Eva). Mooshka's Pale Oil (all fleas) is needed.",
+    "fr": "125 éléments : 20 fragments de masque, 18 fragments de bobine, 52 outils, 6 techniques de soie, 6 capacités, 6 emblèmes, 12 améliorations d'aiguille, d'artisanat et de besace, 3 cœurs de soie, la Flore éternelle et la Sylphonie (Eva). L'Huile Pâle de Mooshka (toutes les puces) est nécessaire."
+  },
+  "SPEEDRUN_1": {
+    "en": "Under 5 hours to Grand Mother Silk: a dedicated, direct run, possibly the Steel Soul one.",
+    "fr": "Moins de 5 heures jusqu'à la Mère Supérieure Soie : une partie dédiée et directe, éventuellement celle en Âme d'acier."
+  },
+  "STEEL_SOUL": {
+    "en": "Steel Soul mode opens once the game is finished; a single death ends the save.",
+    "fr": "Le mode Âme d'acier s'ouvre une fois le jeu fini ; une seule mort efface la partie."
+  }
+}
