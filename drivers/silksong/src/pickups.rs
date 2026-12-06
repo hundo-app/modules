@@ -532,8 +532,9 @@ pub const KEY_FLAGS: [(&str, &str); 4] = [
 ];
 
 /// Every pickup of one kind as an item, named after what it gives. `has`
-/// reads a flag of the save.
-pub fn items(kind: Kind, scenes: Option<&Value>, has: &dyn Fn(&str) -> bool, words: &crate::Words, fr: bool, area_of_scene: &dyn Fn(&str) -> Option<String>) -> Vec<Item> {
+/// reads a flag of the save; `held`, whether a one-of-a-kind thing it gives
+/// is in the inventory however it came (a heart's pickup can stay untaken).
+pub fn items(kind: Kind, scenes: Option<&Value>, has: &dyn Fn(&str) -> bool, held: &dyn Fn(&str) -> bool, words: &crate::Words, fr: bool, area_of_scene: &dyn Fn(&str) -> Option<String>) -> Vec<Item> {
     PICKUPS
         .iter()
         .filter(|p| p.kind == kind)
@@ -544,7 +545,7 @@ pub fn items(kind: Kind, scenes: Option<&Value>, has: &dyn Fn(&str) -> bool, wor
                 Some(a) => format!("{what} · {a}"),
                 None => what,
             };
-            let had = KEY_FLAGS.iter().any(|(gives, flag)| *gives == p.gives && has(flag));
+            let had = KEY_FLAGS.iter().any(|(gives, flag)| *gives == p.gives && has(flag)) || (!p.gives.is_empty() && held(p.gives));
             let mut item = Item::new(item_id(p), title, if had || taken(scenes, p) { Status::Done } else { Status::Todo });
             // The inventory's own picture of what it gives.
             let picture = match kind {

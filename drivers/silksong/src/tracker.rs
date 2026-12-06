@@ -108,6 +108,14 @@ pub fn load() -> Tracker {
     serde_json::from_str(DATA).expect("data/tracker.json is checked by the tests")
 }
 
+impl Tracker {
+    /// Whether the list has this collectable as a memento: one of a kind,
+    /// wherever it was got.
+    pub fn is_memento(&self, name: &str) -> bool {
+        self.sections.iter().flat_map(|s| &s.items).any(|e| matches!(&e.check, Check::Relic { name: n } if n == name))
+    }
+}
+
 /// A room or object's name as the save's flags are compared: spaces and
 /// signs as underscores, as the tracker does.
 fn norm(s: &str) -> String {
@@ -199,6 +207,11 @@ impl<'a> Save<'a> {
         self.visited.contains(scene)
     }
 
+    /// Whether the inventory holds some of a collectable.
+    pub fn holds(&self, name: &str) -> bool {
+        self.collectables.get(name).is_some_and(|n| *n > 0)
+    }
+
     fn scene_flag(&self, scene: &str, id: &str) -> Option<bool> {
         self.flags.get(&(norm(scene), norm(id))).copied()
     }
@@ -220,12 +233,15 @@ impl<'a> Save<'a> {
             Check::GeoRock { scene, id } => done(self.scene_flag(scene, id) == Some(false)),
             Check::Scene { scene } => done(self.visited(scene)),
             Check::Tool { names } => done(names.iter().any(|n| self.tools.contains(&n.to_lowercase()))),
-            Check::Collectable { name } => done(self.collectables.get(name.as_str()).is_some_and(|n| *n > 0)),
+            Check::Collectable { name } => done(self.holds(name)),
             Check::Quest { name } => two(self.quests.get(&name.to_lowercase()).copied().unwrap_or_default()),
             Check::Journal { name, required } => {
                 let k = self.kills.get(name.as_str()).copied().unwrap_or(0);
                 two((k > 0, k >= *required))
             }
+            // A memento in hand is a collectable until it is put on the shelf:
+            // having it is what counts. Relics never are collectables.
+            Check::Relic { name } if self.holds(name) => Status::Done,
             Check::Relic { name } => two(self.relics.get(name.as_str()).copied().unwrap_or_default()),
             Check::Materium { name } => two(self.materium.get(name.as_str()).copied().unwrap_or_default()),
             Check::Device { scene, id, related } => two((self.scene_flag(scene, id) == Some(true), self.flag(related))),

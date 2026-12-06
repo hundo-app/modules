@@ -350,7 +350,7 @@ pub fn analyze(input: &Input) -> Result<Report, DriverError> {
             ("rocks", pickups::Kind::Rock, t("Rochers de chapelets", "Rosary rocks")),
             ("fossils", pickups::Kind::Fossil, t("Fossiles d'éclats", "Shell shard fossils")),
         ] {
-            let items = pickups::items(kind, scene_data, &|flag| s.passes(&Check::Flag { keys: vec![flag.to_string()] }), &words, fr, &area_of_scene);
+            let items = pickups::items(kind, scene_data, &|flag| s.passes(&Check::Flag { keys: vec![flag.to_string()] }), &|g| tracked.is_memento(g) && index.holds(g), &words, fr, &area_of_scene);
             spots.extend(pickups::PICKUPS.iter().filter(|p| p.kind == kind).map(|p| (pickups::item_id(p), p.scene, p.x, p.y)));
             // Rosaries and shell shards: needed for nothing, shown on demand.
             let section = Section::new(id, title, items).group(finds);

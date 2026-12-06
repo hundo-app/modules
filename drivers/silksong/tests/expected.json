@@ -6448,7 +6448,7 @@
         {
           "id": "flower-heart",
           "title": "Pollen Heart",
-          "status": "todo",
+          "status": "done",
           "progress": null,
           "hint": "Acte III",
           "location": null,
@@ -6462,7 +6462,7 @@
         {
           "id": "coral-heart",
           "title": "Encrusted Heart",
-          "status": "todo",
+          "status": "done",
           "progress": null,
           "hint": "Acte III",
           "location": null,
@@ -6503,7 +6503,7 @@
         }
       ],
       "tally": {
-        "done": 0,
+        "done": 2,
         "total": 11
       }
     },
@@ -30863,7 +30863,7 @@
   "maps": [],
   "warnings": [],
   "tally": {
-    "done": 605,
+    "done": 607,
     "total": 948
   }
 }
