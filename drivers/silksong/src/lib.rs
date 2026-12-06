@@ -595,8 +595,10 @@ fn pharloom(
     }
     // A scene's whole box: some rooms are drawn in several pieces.
     let scene_box = |scene: &str| -> Option<(f32, f32, f32, f32)> {
-        // A variant of a room (`_Festival`, `_boss`) is drawn as the room itself.
-        let mut scene = scene;
+        // A room the map does not draw (Voltnest) stands in the one it is
+        // entered from; a variant of a room (`_Festival`, `_boss`) is drawn
+        // as the room itself.
+        let mut scene = spawns::ENTRANCES.iter().find(|(from, _)| scene.to_ascii_lowercase().starts_with(&from.to_ascii_lowercase())).map_or(scene, |e| e.1);
         let rooms: Vec<&Room> = loop {
             let rooms: Vec<&Room> = w.rooms.iter().filter(|r| r.scene.eq_ignore_ascii_case(scene)).collect();
             if !rooms.is_empty() {

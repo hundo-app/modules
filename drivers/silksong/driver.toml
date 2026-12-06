@@ -3,7 +3,7 @@ api = 3
 [driver]
 id = "silksong"
 name = "Hollow Knight: Silksong"
-version = "0.2.0"
+version = "0.2.1"
 authors = ["Arnaud Michel"]
 license = "GPL-3.0-or-later"
 description = "Complétion 100 %, boss, vœux, reliques, matérium, cartes, bancs, salles visitées, carte de Pharloom ; filtre par acte."
