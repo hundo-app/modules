@@ -3,10 +3,10 @@ api = 3
 [driver]
 id = "silksong"
 name = "Hollow Knight: Silksong"
-version = "0.1.0"
+version = "0.2.0"
 authors = ["Arnaud Michel"]
 license = "GPL-3.0-or-later"
-description = "Complétion 100 % : emblèmes, outils, compétences, fragments, améliorations ; puces, médaillons et clés."
+description = "Complétion 100 %, boss, vœux, reliques, matérium, cartes, bancs, salles visitées, carte de Pharloom ; filtre par acte."
 
 [game]
 steam-app-id = 1030300
@@ -35,8 +35,8 @@ label = "Slot {slot} · account {account}"
 [[maps]]
 id = "pharloom"
 kind = "unity-sprite-map"
-file = "Hollow Knight Silksong_Data/StreamingAssets/aa/StandaloneLinux64/maps_assets_all.bundle"
-bundles = "Hollow Knight Silksong_Data/StreamingAssets/aa/StandaloneLinux64"
+file = "Hollow Knight Silksong_Data/StreamingAssets/aa/Standalone*/maps_assets_all.bundle"
+bundles = "Hollow Knight Silksong_Data/StreamingAssets/aa/Standalone*"
 root = "Game_Map_Hornet"
 skip = ["Main Quest Pins", "Map Markers", "Shade Pos"]
 skip-prefixes = ["Map_Arrow", "Map Arrow", "Compass", "Shade", "Map_Title", "Drop_Shadow"]
@@ -47,19 +47,31 @@ pin-sprites = ["pin_", "Pin_", "quest_map_icon"]
 # installed game in the reader's language; the driver decrypts them.
 [texts]
 file = "Hollow Knight Silksong_Data/resources.assets"
-names = ["{lang}_Journal", "{lang}_Map Zones", "{lang}_Tools", "{lang}_UI", "{lang}_Quests", "{lang}_Belltown", "{lang}_Inspect", "{lang}_Titles"]
+names = ["{lang}_Journal", "{lang}_Map Zones", "{lang}_Tools", "{lang}_UI", "{lang}_Quests", "{lang}_Belltown", "{lang}_Inspect", "{lang}_Titles", "{lang}_Wanderers", "{lang}_Prompts", "{lang}_Fast Travel"]
 
 # Pictures (the hunting journal, tools, crests), drawn by the host from the
 # installed game.
 [images]
 files = [
-    "Hollow Knight Silksong_Data/StreamingAssets/aa/StandaloneLinux64/atlases_assets_assets/sprites/_atlases/journal_enemy_images.spriteatlas.bundle",
-    "Hollow Knight Silksong_Data/StreamingAssets/aa/StandaloneLinux64/atlases_assets_assets/sprites/_atlases/inventory.spriteatlas.bundle",
-    "Hollow Knight Silksong_Data/StreamingAssets/aa/StandaloneLinux64/atlases_assets_assets/sprites/_atlases/crest.spriteatlas.bundle",
-    "Hollow Knight Silksong_Data/StreamingAssets/aa/StandaloneLinux64/atlases_assets_assets/sprites/_atlases/hornet_map.spriteatlas.bundle",
-    "Hollow Knight Silksong_Data/StreamingAssets/aa/StandaloneLinux64/atlases_assets_assets/sprites/_atlases/inventory_furniture_items.spriteatlas.bundle",
-    "Hollow Knight Silksong_Data/StreamingAssets/aa/StandaloneLinux64/atlases_assets_assets/sprites/_atlases/inventory_patch.spriteatlas.bundle",
-    "Hollow Knight Silksong_Data/StreamingAssets/aa/StandaloneLinux64/atlases_assets_assets/sprites/_atlases/inventory_needles.spriteatlas.bundle",
-    "Hollow Knight Silksong_Data/StreamingAssets/aa/StandaloneLinux64/dataassets_assets_assets/dataassets/collectables/collectableitems.bundle",
-    "Hollow Knight Silksong_Data/StreamingAssets/aa/StandaloneLinux64/dataassets_assets_assets/dataassets/tools/toolitems.bundle",
+    "Hollow Knight Silksong_Data/StreamingAssets/aa/Standalone*/atlases_assets_assets/sprites/_atlases/journal_enemy_images.spriteatlas.bundle",
+    "Hollow Knight Silksong_Data/StreamingAssets/aa/Standalone*/atlases_assets_assets/sprites/_atlases/inventory.spriteatlas.bundle",
+    "Hollow Knight Silksong_Data/StreamingAssets/aa/Standalone*/atlases_assets_assets/sprites/_atlases/crest.spriteatlas.bundle",
+    "Hollow Knight Silksong_Data/StreamingAssets/aa/Standalone*/atlases_assets_assets/sprites/_atlases/hornet_map.spriteatlas.bundle",
+    "Hollow Knight Silksong_Data/StreamingAssets/aa/Standalone*/atlases_assets_assets/sprites/_atlases/inventory_furniture_items.spriteatlas.bundle",
+    "Hollow Knight Silksong_Data/StreamingAssets/aa/Standalone*/atlases_assets_assets/sprites/_atlases/inventory_patch.spriteatlas.bundle",
+    "Hollow Knight Silksong_Data/StreamingAssets/aa/Standalone*/atlases_assets_assets/sprites/_atlases/inventory_needles.spriteatlas.bundle",
+    "Hollow Knight Silksong_Data/StreamingAssets/aa/Standalone*/dataassets_assets_assets/dataassets/collectables/collectableitems.bundle",
+    "Hollow Knight Silksong_Data/StreamingAssets/aa/Standalone*/dataassets_assets_assets/dataassets/tools/toolitems.bundle",
+    "Hollow Knight Silksong_Data/StreamingAssets/aa/Standalone*/atlases_assets_assets/sprites/_atlases/journal_enemy_icons.spriteatlas.bundle",
+    "Hollow Knight Silksong_Data/StreamingAssets/aa/Standalone*/dataassets_assets_assets/dataassets/questsystem/mainquests.bundle",
+    "Hollow Knight Silksong_Data/StreamingAssets/aa/Standalone*/dataassets_assets_assets/dataassets/questsystem/types.bundle",
 ]
+
+# Choices offered to the reader, in the menu of the page's list.
+[[options]]
+id = "acts"
+label = "Actes affichés"
+description = "Laisse de côté ce qui vient dans les actes suivants, partout : la liste, la carte et les comptes. Ce qui vient après l'acte de ta sauvegarde reste un spoiler dans tous les cas."
+panel = "list"
+default = "all"
+choices = [{ id = "all", label = "Actes I à III" }, { id = "2", label = "Actes I et II" }, { id = "1", label = "Acte I seulement" }]

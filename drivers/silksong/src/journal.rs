@@ -341,6 +341,13 @@ pub fn items(pd: &Map<String, Value>, words: &crate::Words, fr: bool) -> (Vec<It
         })
 }
 
+/// A creature's portrait by its journal name's key (`NAME_BONE_BEAST`), for
+/// the bosses listed apart from the journal.
+pub fn portrait(name_key: &str) -> Option<&'static str> {
+    let text = name_key.strip_prefix("NAME_")?;
+    ENTRIES.iter().find(|e| e.text == text).map(|e| e.image)
+}
+
 /// Whether Act 3 has begun: Pharloom is then the black thread's.
 pub fn act3(pd: &Map<String, Value>) -> bool {
     pd.get("blackThreadWorld").and_then(Value::as_bool) == Some(true)

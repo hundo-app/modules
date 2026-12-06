@@ -594,6 +594,25 @@ pub const DOORS: &[(&str, &str)] = &[
     ("Room_Fungus_Shaman", "Fungus3_44"),
     ("Room_Mansion", "RestingGrounds_12"),
     ("Room_Mender_House", "Crossroads_04"),
+    // Read from the doors of the game's scenes (tools/places.py).
+    ("Room_ruinhouse", "Crossroads_04"),
+    ("Room_nailmaster", "Cliffs_02"),
+    ("Room_nailmaster_02", "Fungus1_15"),
+    ("Room_nailmaster_03", "Deepnest_East_06"),
+    ("Room_shop", "Town"),
+    ("Room_Sly_Storeroom", "Town"),
+    ("Room_mapper", "Town"),
+    ("Room_Bretta_Basement", "Town"),
+    ("Room_Queen", "Fungus3_48"),
+    ("Ruins_House_03", "Ruins2_04"),
+    ("RestingGrounds_07", "RestingGrounds_05"),
+    ("Fungus1_36", "Fungus1_34"),
+    ("Abyss_15", "Abyss_06_Core"),
+    ("Room_GG_Shortcut", "GG_Waterways"),
+    ("Room_Colosseum_Spectate", "Deepnest_East_09"),
+    ("Room_Final_Boss_Atrium", "Crossroads_02"),
+    ("Mines_35", "Mines_28"),
+    ("Room_Colosseum_02", "Deepnest_East_09"),
 ];
 
 /// The item a pickup stands for, by id.

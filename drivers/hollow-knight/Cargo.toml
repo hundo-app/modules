@@ -2,7 +2,8 @@
 name = "driver-hollow-knight"
 edition.workspace = true
 version.workspace = true
-license = "MIT OR Apache-2.0"
+# data/extras.json comes from a GPL-3.0 project, so this driver is GPL too.
+license = "GPL-3.0-or-later"
 
 [lib]
 crate-type = ["cdylib", "rlib"]

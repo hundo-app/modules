@@ -3,7 +3,7 @@ api = 3
 [driver]
 id = "nine-sols"
 name = "Nine Sols"
-version = "0.1.0"
+version = "0.1.1"
 authors = ["Arnaud Michel"]
 license = "MIT OR Apache-2.0"
 description = "Jades, seals, skills, arrows, root nodes, items and the database, named as the game names them."
@@ -31,7 +31,7 @@ label = "Slot {slot}"
 [images]
 files = [
     "NineSols_Data/data.unity3d#resources.assets",
-    "NineSols_Data/StreamingAssets/aa/StandaloneWindows64/defaultlocalgroup_assets_all_*.bundle",
+    "NineSols_Data/StreamingAssets/aa/Standalone*/defaultlocalgroup_assets_all_*.bundle",
 ]
 
 # The map: the game's own world map, a block per area tinted by its zone, drawn

@@ -3,8 +3,10 @@
 //! The "112 %" group holds exactly what the game counts, so its gaps are the
 //! reader's missing percents; everything else sits in "Beyond 112 %".
 
+mod extras;
 mod journal;
 mod pickups;
+mod places;
 mod save;
 mod shops;
 mod spawns;
@@ -12,7 +14,7 @@ mod spawns;
 use hundo_sdk::{Completion, DriverError, GameMap, Input, Item, MapMarker, Report, Section, Spoiler, Stat, Status};
 use serde::Deserialize;
 use serde_json::{Map, Value};
-use std::collections::HashMap;
+use std::collections::{HashMap, HashSet};
 
 const WIKI: &str = "https://hollowknight.wiki/w/";
 /// Essence the Seer asks for before her final words.
@@ -243,6 +245,20 @@ impl Analysis<'_> {
                     .optional(),
             );
         }
+        // What the save records beyond the lists above, from the completion
+        // check's database: shards and notches place by place, stations,
+        // maps, secret rooms, encounters, other bosses, the Hall of Gods.
+        let scene_area = |scene: &str| -> Option<String> {
+            let w = world?;
+            let scene = pickups::DOORS.iter().find(|d| d.0 == scene).map_or(scene, |d| d.1);
+            w.rooms.iter().find(|r| r.scene == scene).map(|r| game_area(&r.area).unwrap_or(&r.area).to_string())
+        };
+        let areas: Vec<&str> = GAME_AREAS.iter().map(|(_, a)| *a).collect();
+        let text = |k: &str| self.text(k);
+        let zone = |a: &str| self.zone(a);
+        let cx = extras::Ctx { pd: self.pd, scenes: self.scenes, fr: self.fr, text: &text, zone: &zone, areas: &areas, scene_area: &scene_area };
+        let extra = extras::sections(&cx);
+        let extra_ids: HashSet<String> = extra.iter().flat_map(|(_, s)| &s.items).map(|i| i.id.clone()).collect();
         // With the game's map, each grub is its own item, at its pin, and
         // everything lying in the rooms is listed where it lies.
         if let Some(w) = world {
@@ -251,14 +267,19 @@ impl Analysis<'_> {
                 let scene = pickups::DOORS.iter().find(|d| d.0 == scene).map_or(scene, |d| d.1);
                 w.rooms.iter().find(|r| r.scene == scene).map(|r| game_area(&r.area).unwrap_or(&r.area).to_string())
             };
+            // The shards are listed place by place below; what that list lacks stays here.
             let mut shards = self.pickups(pickups::Kind::Mask, &area_of_scene);
             shards.extend(self.pickups(pickups::Kind::Vessel, &area_of_scene));
-            report.sections.push(Section::new("shards", self.t("Fragments au sol", "Shards on the ground"), shards).group(more));
+            shards.retain(|i| !extra_ids.contains(&i.id));
+            if !shards.is_empty() {
+                report.sections.push(Section::new("shards", self.t("Fragments au sol", "Shards on the ground"), shards).group(more));
+            }
             let finds = self.t("Trouvailles", "Finds");
             // Geo: needed for nothing, shown on demand.
             report.sections.push(Section::new("chests", self.t("Coffres de géo", "Geo chests"), self.pickups(pickups::Kind::Chest, &area_of_scene)).group(finds).optional());
             report.sections.push(Section::new("rocks", self.t("Rochers de géo", "Geo rocks"), self.pickups(pickups::Kind::Rock, &area_of_scene)).group(finds).optional());
             let mut shinies = self.pickups(pickups::Kind::Shiny, &area_of_scene);
+            shinies.retain(|i| !extra_ids.contains(&i.id));
             // The Seer's area, from her pin: her room is not drawn under its own name.
             let seer = w.pins.iter().find(|p| p.sprite == "pin_shop_dream_moth").map(|p| game_area(&p.area).unwrap_or(&p.area).to_string());
             shinies.push(self.seer_ore(seer));
@@ -272,6 +293,25 @@ impl Analysis<'_> {
                 report.sections.push(Section::new("roots", self.t("Racines murmurantes", "Whispering roots"), roots).group(more));
             }
         }
+        let exploration = self.t("Exploration", "Exploration");
+        let encounters = self.t("Rencontres et monde", "Encounters and world");
+        let listed: HashSet<String> = report.sections.iter().flat_map(|s| &s.items).map(|i| i.id.clone()).collect();
+        for (group, mut section) in extra {
+            // The same save key listed twice: its second line under its own id.
+            for item in &mut section.items {
+                if listed.contains(&item.id) {
+                    item.id = format!("{}-{}", section.id, item.id);
+                }
+            }
+            let group = match group.as_str() {
+                "pct" => pct,
+                "exploration" => exploration,
+                "interactions" => encounters,
+                "godhome" => "Godhome",
+                _ => more,
+            };
+            report.sections.push(section.group(group));
+        }
         // What the merchants sell that is not listed elsewhere.
         let listed: Vec<String> = report.sections.iter().flat_map(|s| &s.items).map(|i| i.id.clone()).collect();
         let wares: Vec<Item> = self.wares().into_iter().filter(|i| !listed.contains(&i.id)).collect();
@@ -281,6 +321,12 @@ impl Analysis<'_> {
         for item in report.sections.iter_mut().flat_map(|s| s.items.iter_mut()) {
             if let Some(area) = area_of(&item.id) {
                 item.location = Some(area.into());
+            }
+            // A stag station: the area of its pin.
+            if let Some(p) = world.and_then(|w| stag_pin(w, &item.id)) {
+                item.location = Some(game_area(&p.area).unwrap_or(&p.area).to_string());
+            } else if let Some(area) = extras::scene(&item.id).and_then(scene_area) {
+                item.location = Some(area);
             }
             // Bought: from whom, for how much, and where the merchant is.
             if let Some(w) = shops::ware(&item.id) {
@@ -337,6 +383,9 @@ impl Analysis<'_> {
         for region in report.maps.iter_mut().flat_map(|m| m.regions.iter_mut()) {
             region.label = self.zone(&region.label);
         }
+        // Groups in a reading order: what completion needs, then the rest.
+        let order = [pct, more, exploration, encounters, "Godhome", self.t("Bestiaire", "Bestiary"), self.t("Trouvailles", "Finds")];
+        report.sections.sort_by_key(|s| s.group.as_deref().and_then(|g| order.iter().position(|o| *o == g)).unwrap_or(order.len()));
         report
     }
 
@@ -802,6 +851,19 @@ fn scene_of(id: &str) -> Option<&'static str> {
         "killedTraitorLord" => "Fungus3_23",
         "hornetOutskirtsDefeated" => "Deepnest_East_Hornet",
         "killedHiveKnight" => "Hive_05",
+        // Other bosses, from the completion check's lists.
+        "killedMegaMossCharger" => "Fungus1_29",
+        "killedBigBuzzer" => "Fungus1_20_v02",
+        "killedFlukeMother" => "Waterways_12",
+        "godseekerUnlocked" | "hasGodfinder" | "givenGodseekerFlower" => "GG_Waterways",
+        // The nailmasters' huts, by the rooms one enters them from.
+        "killedNailBros" => "Deepnest_East_06",
+        "killedPaintmaster" => "Fungus1_15",
+        "killedNailsage" => "Town",
+        "killedHollowKnightPrime" => "GG_Waterways",
+        "falseKnightDreamDefeated" => "Crossroads_10",
+        "mageLordDreamDefeated" => "Ruins1_24",
+        "infectedKnightDreamDefeated" => "Abyss_19",
         "killedWhiteDefender" => "Waterways_15",
         "lurienDefeated" => "Ruins2_Watcher_Room",
         "monomonDefeated" => "Fungus3_archive_02",
@@ -858,6 +920,30 @@ const FRENCH_NAMES: &[(&str, &str)] = &[
 const PIN_OF: &[(&str, &str, Option<&str>)] = &[
     ("mothDeparted", "pin_shop_dream_moth", None),
     ("dreamReward2", "pin_shop_dream_moth", None),
+    ("dreamReward5", "pin_shop_dream_moth", None),
+    // Sold by Iselda, in Dirtmouth.
+    ("hasQuill", "pin_shop_mapper", None),
+    ("hasPinBench", "pin_shop_mapper", None),
+    ("hasPinShop", "pin_shop_mapper", None),
+    ("hasPinCocoon", "pin_shop_mapper", None),
+    ("hasPinSpa", "pin_shop_mapper", None),
+    ("hasPinStag", "pin_shop_mapper", None),
+    ("hasPinGhost", "pin_shop_mapper", None),
+    ("hasPinDreamPlant", "pin_shop_mapper", None),
+    ("hasPinTram", "pin_shop_mapper", None),
+    ("hasMarker_r", "pin_shop_mapper", None),
+    ("hasMarker_b", "pin_shop_mapper", None),
+    ("hasMarker_y", "pin_shop_mapper", None),
+    ("hasMarker_w", "pin_shop_mapper", None),
+    ("mapRestingGrounds", "pin_shop_mapper", None),
+    // The Leg Eater, who mends the fragile charms.
+    ("fragileGreed_unbreakable", "pin_shop_leg_eater", None),
+    ("fragileHealth_unbreakable", "pin_shop_leg_eater", None),
+    ("fragileStrength_unbreakable", "pin_shop_leg_eater", None),
+    ("dreamReward7", "pin_shop_dream_moth", None),
+    ("killedOblobble", "pin_colosseum", None),
+    ("killedLobsterLancer", "pin_colosseum", None),
+    ("charmNotches-colosseumBronzeCompleted", "pin_colosseum", None),
     // The trials' rewards, handed out in arenas the map does not draw: at
     // the Colosseum's own pin rather than somewhere in the room before it.
     ("pick-Room_Colosseum_Bronze-Shiny Item", "pin_colosseum", None),
@@ -876,14 +962,34 @@ const PIN_OF: &[(&str, &str, Option<&str>)] = &[
     ("xeroDefeated", "pin_backer_ghost", Some("RestingGrounds_02")),
 ];
 
+/// Each stag station's save key and the room of its pin on the game's map.
+const STAGS: &[(&str, &str)] = &[
+    ("openedTownBuilding", "Town"),
+    ("openedCrossroads", "Crossroads_47"),
+    ("openedGreenpath", "Fungus1_16_alt"),
+    ("openedFungalWastes", "Fungus2_02"),
+    ("openedRuins1", "Ruins1_29"),
+    ("openedRestingGrounds", "RestingGrounds_09"),
+    ("openedRuins2", "Ruins2_08"),
+    ("openedRoyalGardens", "Fungus3_40"),
+    ("openedDeepnest", "Deepnest_09"),
+    ("openedHiddenStation", "Abyss_22"),
+    ("openedStagNest", "Cliffs_02_b"),
+];
+
+fn stag_pin<'w>(w: &'w World, id: &str) -> Option<&'w Pin> {
+    let room = STAGS.iter().find(|s| s.0 == id)?.1;
+    w.pins.iter().find(|p| p.sprite.starts_with("pin_stag_station") && p.room == room)
+}
+
 /// Where a few things are, as fractions of a drawn room (from its left, from
 /// its bottom), read off the game's map: for rooms the map does not draw, the
-/// place one enters them, approximate.
-const SPOTS: &[(&str, &str, f32, f32, bool)] = &[
+/// place one enters them.
+const SPOTS: &[(&str, &str, f32, f32)] = &[
     // Uumuu, in the Teacher's Archives, entered by the dome of Fog Canyon's east room.
-    ("defeatedMegaJelly", "Fungus3_47", 0.54, 0.44, true),
+    ("defeatedMegaJelly", "Fungus3_47", 0.54, 0.44),
     // The Cast-Off Shell, through the shell drawn beside Hornet's arena.
-    ("hasKingsBrand", "Deepnest_East_Hornet", 0.37, 0.1, false),
+    ("hasKingsBrand", "Deepnest_East_Hornet", 0.37, 0.1),
 ];
 
 /// The map from the game's files: its areas named, the rooms that hold
@@ -923,14 +1029,6 @@ fn game_map(w: &World, sections: &[Section], fr: bool, infected: bool, text: &dy
     };
     // A place in a scene, as fractions from its left and its bottom.
     let at = |scene: &str, fx: f32, fy: f32| scene_box(scene).map(|(x, y, bw, bh)| (x + fx * bw, y + (1.0 - fy) * bh));
-    // The game's drawing of a room is not to scale: where a smaller room is
-    // drawn over the spot, the spot shows in that room, not in its own.
-    let covered = |scene: &str, (x, y): (f32, f32)| {
-        let Some((_, _, bw, bh)) = scene_box(scene) else { return false };
-        w.rooms.iter().any(|r| {
-            !r.scene.starts_with(scene) && r.w * r.h < bw * bh && (r.x..=r.x + r.w).contains(&x) && (r.y..=r.y + r.h).contains(&y)
-        })
-    };
     // The room the map draws for a scene: the scene itself or the room it is
     // a variant of (`_boss`), or the one it is entered from.
     let drawn = |scene: &'static str| -> Option<&'static str> {
@@ -948,30 +1046,32 @@ fn game_map(w: &World, sections: &[Section], fr: bool, infected: bool, text: &dy
         }
     };
     let minor: Vec<&str> = ["chests", "rocks", "shinies", "journal", "journal-optional"].to_vec();
-    let mut per_area: Vec<(&str, usize)> = Vec::new();
     let grub_pins: Vec<&Pin> = w.pins.iter().filter(|p| p.sprite == "pin_grub_location").collect();
     for section in sections {
         for item in &section.items {
             let category = section.title.clone();
-            let marker = |x: f32, y: f32, approx: bool| {
-                let mut m = MapMarker::at(format!("m-{}", item.id), item.title.clone(), x, y).item(item.id.clone()).category(category.clone());
-                m.approximate = approx;
-                m
+            let marker = |x: f32, y: f32| {
+                MapMarker::at(format!("m-{}", item.id), item.title.clone(), x, y).item(item.id.clone()).category(category.clone())
             };
             // A grub: its own pin.
             if let Some(rest) = item.id.strip_prefix("grub-") {
                 let (scene, nth) = rest.rsplit_once('-').unwrap_or((rest, "0"));
                 let nth: usize = nth.parse().unwrap_or(0);
                 if let Some(p) = grub_pins.iter().filter(|p| p.scene == scene).nth(nth) {
-                    map = map.marker(marker(p.x, p.y, false));
+                    map = map.marker(marker(p.x, p.y));
                 }
                 continue;
             }
             // A whispering root: its pin.
             if let Some(room) = item.id.strip_prefix("root-") {
                 if let Some(p) = w.pins.iter().find(|p| p.sprite.starts_with("pin_dream_tree") && p.room == room) {
-                    map = map.marker(marker(p.x, p.y, false));
+                    map = map.marker(marker(p.x, p.y));
                 }
+                continue;
+            }
+            // A stag station: its pin.
+            if let Some(p) = stag_pin(w, &item.id) {
+                map = map.marker(marker(p.x, p.y));
                 continue;
             }
             // Its own pin on the game's map: the Seer, the Dreamers, the warriors' graves.
@@ -980,19 +1080,19 @@ fn game_map(w: &World, sections: &[Section], fr: bool, infected: bool, text: &dy
                 .find(|(id, ..)| *id == item.id)
                 .and_then(|(_, sprite, room)| w.pins.iter().find(|p| p.sprite == *sprite && room.is_none_or(|r| p.room == r)))
             {
-                map = map.marker(marker(p.x, p.y, false));
+                map = map.marker(marker(p.x, p.y));
                 continue;
             }
             // A known spot in a room the map draws.
-            if let Some(&(_, scene, fx, fy, approx)) = SPOTS.iter().find(|s| s.0 == item.id)
+            if let Some(&(_, scene, fx, fy)) = SPOTS.iter().find(|s| s.0 == item.id)
                 && let Some((x, y)) = at(scene, fx, fy)
             {
-                map = map.marker(marker(x, y, approx));
+                map = map.marker(marker(x, y));
                 continue;
             }
             // Bought: at the merchant's pin.
             if let Some(p) = shops::ware(&item.id).and_then(|ware| w.pins.iter().find(|p| p.sprite == ware.pin)) {
-                map = map.marker(marker(p.x, p.y, false));
+                map = map.marker(marker(p.x, p.y));
                 continue;
             }
             // Something lying in a room, or a charm on the ground: its very spot.
@@ -1001,8 +1101,8 @@ fn game_map(w: &World, sections: &[Section], fr: bool, infected: bool, text: &dy
                 .find(|p| pickups::item_id(p) == item.id)
                 .map(|p| (p.scene, p.x, p.y))
                 .or_else(|| pickups::item_spot(&item.id));
-            if let Some((scene, x, y)) = spot.and_then(|(scene, fx, fy)| at(scene, fx, fy).map(|(x, y)| (scene, x, y))) {
-                map = map.marker(marker(x, y, covered(scene, (x, y))));
+            if let Some((x, y)) = spot.and_then(|(scene, fx, fy)| at(scene, fx, fy)) {
+                map = map.marker(marker(x, y));
                 continue;
             }
             // A room the map does not draw: at the door that leads to it.
@@ -1010,45 +1110,57 @@ fn game_map(w: &World, sections: &[Section], fr: bool, infected: bool, text: &dy
                 .and_then(|(scene, _, _)| pickups::DOORS.iter().find(|d| d.0 == scene))
                 .and_then(|(_, door)| scene_box(door))
             {
-                map = map.marker(marker(x + bw / 2.0, y + bh / 2.0, true));
+                map = map.marker(marker(x + bw / 2.0, y + bh / 2.0));
                 continue;
             }
-            // A creature: the room that holds the most of it, as the
-            // Crossroads are now; or where it was, or will be, met.
+            // A creature: where one of it stands in the room that holds the
+            // most of it, as the Crossroads are now; or where it was, or
+            // will be, met.
             if section.id.starts_with("journal") {
                 let key = item.id.strip_prefix("journal-").unwrap_or(&item.id);
+                // The busiest drawn room, and its busiest scene of that creature.
                 let busiest = |now: bool| {
-                    let mut rooms: Vec<(&str, u32)> = Vec::new();
+                    let mut rooms: Vec<(&str, u32, &'static str, u8)> = Vec::new();
                     for s in spawns::of(key).filter(|s| !now || spawns::present(s.3, infected)) {
                         let Some(room) = drawn(s.1) else { continue };
-                        match rooms.iter_mut().find(|(r, _)| *r == room) {
-                            Some((_, n)) => *n += u32::from(s.2),
-                            None => rooms.push((room, u32::from(s.2))),
+                        match rooms.iter_mut().find(|r| r.0 == room) {
+                            Some(r) => {
+                                r.1 += u32::from(s.2);
+                                if s.2 > r.3 {
+                                    (r.2, r.3) = (s.1, s.2);
+                                }
+                            }
+                            None => rooms.push((room, u32::from(s.2), s.1, s.2)),
                         }
                     }
                     // The first of the busiest: the table lists them busiest first.
-                    rooms.iter().fold(None, |best: Option<(&str, u32)>, &(r, n)| match best {
-                        Some((_, m)) if m >= n => best,
-                        _ => Some((r, n)),
+                    rooms.iter().fold(None, |best: Option<(&str, u32, &'static str, u8)>, r| match best {
+                        Some(b) if b.1 >= r.1 => best,
+                        _ => Some(*r),
                     })
                 };
-                if let Some((x, y, bw, bh)) = busiest(true).or_else(|| busiest(false)).and_then(|(room, _)| scene_box(room)) {
-                    map = map.marker(marker(x + bw / 2.0, y + bh / 2.0, true));
-                    continue;
-                }
-                let Some(area) = item.areas.first() else { continue };
-                let Some((game, _)) = GAME_AREAS.iter().find(|(_, a)| a == area) else { continue };
-                let rooms: Vec<&Room> = w.rooms.iter().filter(|r| r.area == *game).collect();
-                // Spread over the area's rooms, the same room for the same creature.
-                let n = item.id.bytes().fold(0usize, |h, b| h.wrapping_mul(31).wrapping_add(b as usize));
-                if let Some(room) = rooms.get(n % rooms.len().max(1)) {
-                    map = map.marker(marker(room.x + room.w / 2.0, room.y + room.h / 2.0, true));
+                if let Some((room, _, scene, _)) = busiest(true).or_else(|| busiest(false)) {
+                    // Its very spot when the room is drawn as itself; else the
+                    // room one enters it from.
+                    let spot = places::creature(key, scene).filter(|_| room == scene).and_then(|(fx, fy)| at(scene, fx, fy));
+                    if let Some((x, y)) = spot.or_else(|| scene_box(room).map(|(x, y, bw, bh)| (x + bw / 2.0, y + bh / 2.0))) {
+                        map = map.marker(marker(x, y));
+                    }
                 }
                 continue;
             }
-            // A known room: its centre.
-            if let Some(room) = scene_of(&item.id).and_then(room_of) {
-                map = map.marker(marker(room.x + room.w / 2.0, room.y + room.h / 2.0, false));
+            // Its spot in its room, read from the game's scenes.
+            if let Some((scene, spot)) = places::thing(&item.id) {
+                let spot = spot.filter(|_| room_of(scene).is_some()).and_then(|(fx, fy)| at(scene, fx, fy));
+                let entrance = || drawn(scene).and_then(scene_box).map(|(x, y, bw, bh)| (x + bw / 2.0, y + bh / 2.0));
+                if let Some((x, y)) = spot.or_else(entrance) {
+                    map = map.marker(marker(x, y));
+                    continue;
+                }
+            }
+            // A known room: its centre, or the room one enters it from.
+            if let Some((x, y, bw, bh)) = scene_of(&item.id).or_else(|| extras::scene(&item.id)).and_then(drawn).and_then(scene_box) {
+                map = map.marker(marker(x + bw / 2.0, y + bh / 2.0));
                 continue;
             }
             // Godhome and the White Palace are not on the game's map: their
@@ -1058,29 +1170,10 @@ fn game_map(w: &World, sections: &[Section], fr: bool, infected: bool, text: &dy
                 "White Palace" => Some("Abyss_05"),
                 _ => None,
             }).and_then(room_of) {
-                map = map.marker(marker(room.x + room.w / 2.0, room.y + room.h / 2.0, true));
+                map = map.marker(marker(room.x + room.w / 2.0, room.y + room.h / 2.0));
                 continue;
             }
-            // Only the area: one of its rooms in turn, so they spread over it.
-            let Some(area) = item.location.as_deref() else { continue };
-            let Some((game, _)) = GAME_AREAS.iter().find(|(_, a)| *a == area) else { continue };
-            let rooms: Vec<&Room> = w.rooms.iter().filter(|r| r.area == *game && !r.scene.contains('(')).collect();
-            if rooms.is_empty() {
-                continue;
-            }
-            let n = match per_area.iter_mut().find(|(a, _)| *a == *game) {
-                Some((_, n)) => {
-                    *n += 1;
-                    *n
-                }
-                None => {
-                    per_area.push((game, 0));
-                    0
-                }
-            };
-            // A prime stride walks the rooms out of order, so neighbours differ.
-            let room = rooms[(n * 7) % rooms.len()];
-            map = map.marker(marker(room.x + room.w / 2.0, room.y + room.h / 2.0, true));
+            // Nothing says where it is in its area: no marker rather than a guess.
         }
     }
     // On the map for completeness, shown on demand.

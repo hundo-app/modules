@@ -3,10 +3,10 @@ api = 3
 [driver]
 id = "hollow-knight"
 name = "Hollow Knight"
-version = "0.1.0"
+version = "0.2.0"
 authors = ["Arnaud Michel"]
-license = "MIT OR Apache-2.0"
-description = "Complétion 112 %, charmes, boss, rêves de guerriers et panthéons."
+license = "GPL-3.0-or-later"
+description = "Complétion 112 % lieu par lieu, boss, stations, cartes, salles secrètes, rencontres, Panthéon des dieux et carte d'Hallownest."
 
 [game]
 steam-app-id = 367520

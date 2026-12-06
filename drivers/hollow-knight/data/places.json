@@ -1,0 +1,3339 @@
+{
+"source": "the game's scenes",
+"spawns": {
+"AbyssCrawler": {
+"Abyss_04": [
+0.079,
+0.333
+],
+"Abyss_06_Core": [
+0.441,
+0.27
+],
+"Abyss_12": [
+0.698,
+0.468
+],
+"Abyss_19": [
+0.864,
+0.585
+],
+"Abyss_20": [
+0.039,
+0.644
+]
+},
+"AcidFlyer": {
+"Fungus1_09": [
+0.28,
+0.26
+]
+},
+"AcidWalker": {
+"Fungus1_11": [
+0.362,
+0.189
+],
+"Fungus1_12": [
+0.531,
+0.06
+],
+"Fungus1_13": [
+0.91,
+0.11
+],
+"Fungus3_39": [
+0.217,
+0.071
+]
+},
+"AngryBuzzer": {
+"Crossroads_01": [
+0.279,
+0.35
+],
+"Crossroads_03": [
+0.352,
+0.285
+],
+"Crossroads_04": [
+0.066,
+0.665
+],
+"Crossroads_11_alt": [
+0.704,
+0.484
+],
+"Crossroads_12": [
+0.374,
+0.508
+],
+"Crossroads_13": [
+0.665,
+0.271
+],
+"Crossroads_14": [
+0.386,
+0.393
+],
+"Crossroads_16": [
+0.822,
+0.722
+],
+"Crossroads_21": [
+0.672,
+0.489
+],
+"Crossroads_42": [
+0.364,
+0.237
+]
+},
+"BabyCentipede": {
+"Deepnest_01b": [
+0.495,
+0.286
+],
+"Deepnest_02": [
+0.529,
+0.916
+],
+"Deepnest_16": [
+0.579,
+0.119
+],
+"Deepnest_17": [
+0.118,
+0.827
+],
+"Deepnest_30": [
+0.317,
+0.824
+],
+"Deepnest_38": [
+0.406,
+0.263
+]
+},
+"BeamMiner": {
+"Mines_23": [
+0.213,
+0.536
+],
+"Mines_24": [
+0.424,
+0.327
+],
+"Mines_25": [
+0.272,
+0.165
+]
+},
+"BeeHatchling": {
+"Abyss_03_c": [
+0.824,
+0.292
+],
+"Deepnest_East_01": [
+0.526,
+0.275
+],
+"Deepnest_East_02": [
+0.509,
+0.656
+],
+"Hive_01": [
+0.238,
+0.712
+],
+"Hive_02": [
+0.551,
+0.515
+],
+"Hive_03": [
+0.247,
+0.895
+],
+"Hive_03_c": [
+0.225,
+0.771
+],
+"Hive_04": [
+0.891,
+0.7
+]
+},
+"BeeStinger": {
+"Hive_01": [
+0.724,
+0.246
+],
+"Hive_02": [
+0.867,
+0.415
+],
+"Hive_03": [
+0.565,
+0.899
+],
+"Hive_03_c": [
+0.558,
+0.7
+],
+"Hive_04": [
+0.582,
+0.863
+]
+},
+"BigBee": {
+"Hive_03": [
+0.623,
+0.845
+],
+"Hive_03_c": [
+0.494,
+0.852
+],
+"Hive_04": [
+0.915,
+0.618
+]
+},
+"BigBuzzer": {
+"Fungus1_20_v02": [
+0.267,
+0.804
+],
+"Room_Colosseum_Bronze": [
+0.755,
+0.51
+]
+},
+"BigFly": {
+"Crossroads_04": [
+0.624,
+0.53
+]
+},
+"BlobFlyer": {
+"Fungus1_19": [
+0.383,
+0.467
+],
+"Fungus1_31": [
+0.765,
+0.817
+]
+},
+"Blocker": {
+"Crossroads_11_alt": [
+0.0,
+0.0
+],
+"Crossroads_ShamanTemple": [
+0.0,
+0.0
+],
+"Fungus1_28": [
+0.446,
+0.062
+]
+},
+"BlowFly": {
+"Deepnest_East_01": [
+0.407,
+0.723
+],
+"Deepnest_East_03": [
+0.246,
+0.723
+],
+"Deepnest_East_04": [
+0.344,
+0.57
+],
+"Deepnest_East_07": [
+0.625,
+0.372
+]
+},
+"Bouncer": {
+"Crossroads_07": [
+0.421,
+0.518
+],
+"Crossroads_25": [
+0.487,
+0.265
+],
+"Crossroads_40": [
+0.25,
+0.364
+]
+},
+"BurstingBouncer": {
+"Crossroads_07": [
+0.463,
+0.765
+],
+"Crossroads_25": [
+0.755,
+0.496
+]
+},
+"BurstingZombie": {
+"Crossroads_01": [
+0.881,
+0.133
+],
+"Crossroads_04": [
+0.297,
+0.553
+],
+"Crossroads_08": [
+0.292,
+0.129
+],
+"Crossroads_13": [
+0.265,
+0.075
+],
+"Crossroads_21": [
+0.275,
+0.119
+],
+"Crossroads_39": [
+0.541,
+0.264
+],
+"Crossroads_40": [
+0.278,
+0.141
+]
+},
+"Buzzer": {
+"Cliffs_01": [
+0.384,
+0.418
+],
+"Cliffs_02": [
+0.351,
+0.301
+],
+"Cliffs_04": [
+0.053,
+0.23
+],
+"Crossroads_03": [
+0.396,
+0.781
+],
+"Crossroads_13": [
+0.656,
+0.226
+],
+"Crossroads_16": [
+0.717,
+0.66
+],
+"Crossroads_42": [
+0.09,
+0.653
+],
+"Crossroads_50": [
+0.409,
+0.743
+],
+"Crossroads_ShamanTemple": [
+0.616,
+0.665
+],
+"Fungus1_20_v02": [
+0.237,
+0.482
+],
+"Fungus1_28": [
+0.431,
+0.867
+],
+"Ruins1_03": [
+0.292,
+0.221
+],
+"Ruins1_04": [
+0.182,
+0.357
+],
+"Ruins1_05c": [
+0.811,
+0.511
+],
+"Ruins1_17": [
+0.851,
+0.419
+],
+"Ruins2_07": [
+0.274,
+0.563
+],
+"Ruins2_11": [
+0.603,
+0.589
+],
+"Tutorial_01": [
+0.299,
+0.493
+]
+},
+"CeilingDropper": {
+"Abyss_17": [
+0.597,
+0.353
+],
+"Deepnest_East_07": [
+0.119,
+0.379
+],
+"Deepnest_East_08": [
+0.408,
+0.691
+],
+"Deepnest_East_09": [
+0.642,
+0.414
+],
+"RestingGrounds_10": [
+0.446,
+0.758
+],
+"Ruins1_01": [
+0.812,
+0.742
+],
+"Ruins1_05": [
+0.257,
+0.776
+],
+"Ruins1_05c": [
+0.431,
+0.482
+],
+"Ruins2_07": [
+0.675,
+0.764
+],
+"Waterways_01": [
+0.573,
+0.375
+],
+"Waterways_02": [
+0.593,
+0.59
+],
+"Waterways_04": [
+0.761,
+0.583
+],
+"Waterways_04b": [
+0.49,
+0.892
+],
+"Waterways_08": [
+0.443,
+0.827
+],
+"Waterways_13": [
+0.364,
+0.51
+]
+},
+"CentipedeHatcher": {
+"Deepnest_26": [
+0.892,
+0.34
+],
+"Deepnest_26b": [
+0.424,
+0.385
+]
+},
+"Climber": {
+"Cliffs_01": [
+0.472,
+0.6
+],
+"Cliffs_02": [
+0.126,
+0.235
+],
+"Crossroads_01": [
+0.105,
+0.24
+],
+"Crossroads_03": [
+0.435,
+0.333
+],
+"Crossroads_07": [
+0.598,
+0.133
+],
+"Crossroads_50": [
+0.366,
+0.674
+],
+"Crossroads_ShamanTemple": [
+0.927,
+0.483
+],
+"Fungus1_20_v02": [
+0.895,
+0.481
+],
+"Fungus1_28": [
+0.305,
+0.108
+]
+},
+"ColMiner": {
+"Room_Colosseum_Silver": [
+0.681,
+0.177
+],
+"Room_Colosseum_Spectate": [
+0.56,
+0.177
+]
+},
+"Crawler": {
+"Cliffs_01": [
+0.542,
+0.813
+],
+"Cliffs_02": [
+0.602,
+0.226
+],
+"Crossroads_01": [
+0.117,
+0.098
+],
+"Crossroads_03": [
+0.385,
+0.653
+],
+"Crossroads_07": [
+0.506,
+0.678
+],
+"Crossroads_50": [
+0.292,
+0.636
+],
+"Fungus1_20_v02": [
+0.677,
+0.646
+],
+"Fungus1_28": [
+0.092,
+0.431
+],
+"Tutorial_01": [
+0.407,
+0.751
+]
+},
+"CrystalCrawler": {
+"Mines_02": [
+0.159,
+0.115
+],
+"Mines_03": [
+0.362,
+0.151
+],
+"Mines_07": [
+0.876,
+0.586
+],
+"Mines_11": [
+0.706,
+0.752
+],
+"Mines_20": [
+0.314,
+0.318
+],
+"Mines_34": [
+0.512,
+0.289
+]
+},
+"CrystalFlyer": {
+"Mines_04": [
+0.428,
+0.306
+],
+"Mines_07": [
+0.772,
+0.672
+],
+"Mines_16": [
+0.486,
+0.591
+],
+"Mines_20": [
+0.245,
+0.459
+],
+"Mines_23": [
+0.506,
+0.729
+],
+"Mines_25": [
+0.169,
+0.52
+],
+"Mines_34": [
+0.761,
+0.285
+],
+"Mines_35": [
+0.407,
+0.21
+]
+},
+"EggSac": {
+"Crossroads_50": [
+0.453,
+0.722
+],
+"Deepnest_39": [
+0.199,
+0.077
+],
+"Deepnest_Spider_Town": [
+0.936,
+0.473
+],
+"Fungus3_34": [
+0.304,
+0.681
+],
+"Mines_01": [
+0.88,
+0.588
+],
+"Mines_20": [
+0.412,
+0.743
+],
+"Waterways_02": [
+0.272,
+0.404
+],
+"Waterways_04": [
+0.205,
+0.382
+]
+},
+"ElectricMage": {
+"Room_Colosseum_Gold": [
+0.737,
+0.327
+]
+},
+"FlipHopper": {
+"Waterways_01": [
+0.268,
+0.58
+],
+"Waterways_02": [
+0.511,
+0.075
+],
+"Waterways_06": [
+0.276,
+0.792
+]
+},
+"Flukefly": {
+"Waterways_02": [
+0.336,
+0.253
+],
+"Waterways_04b": [
+0.512,
+0.172
+],
+"Waterways_06": [
+0.074,
+0.735
+],
+"Waterways_08": [
+0.212,
+0.614
+]
+},
+"Flukeman": {
+"Waterways_02": [
+0.193,
+0.11
+],
+"Waterways_04": [
+0.07,
+0.513
+],
+"Waterways_04b": [
+0.338,
+0.701
+],
+"Waterways_08": [
+0.533,
+0.1
+]
+},
+"FlyingSentryJavelin": {
+"Abyss_02": [
+0.552,
+0.46
+],
+"Ruins1_05": [
+0.295,
+0.837
+],
+"Ruins1_05c": [
+0.315,
+0.479
+],
+"Ruins1_17": [
+0.482,
+0.248
+],
+"Ruins2_01": [
+0.605,
+0.749
+],
+"Ruins2_03": [
+0.458,
+0.482
+],
+"Ruins2_06": [
+0.032,
+0.402
+],
+"Waterways_13": [
+0.46,
+0.729
+]
+},
+"FlyingSentrySword": {
+"Abyss_01": [
+0.206,
+0.93
+],
+"Abyss_02": [
+0.454,
+0.473
+],
+"RestingGrounds_06": [
+0.654,
+0.433
+],
+"Ruins1_03": [
+0.524,
+0.918
+],
+"Ruins1_05": [
+0.944,
+0.818
+],
+"Ruins1_17": [
+0.506,
+0.791
+],
+"Ruins1_28": [
+0.664,
+0.759
+],
+"Ruins2_01": [
+0.433,
+0.715
+],
+"Ruins2_03b": [
+0.296,
+0.131
+],
+"Ruins2_05": [
+0.442,
+0.436
+],
+"Waterways_13": [
+0.14,
+0.78
+]
+},
+"FungCrawler": {
+"Fungus2_04": [
+0.538,
+0.804
+],
+"Fungus2_06": [
+0.873,
+0.757
+],
+"Fungus2_11": [
+0.466,
+0.888
+],
+"Fungus2_17": [
+0.188,
+0.404
+],
+"Fungus2_18": [
+0.432,
+0.438
+],
+"Fungus2_21": [
+0.213,
+0.392
+],
+"Fungus2_28": [
+0.764,
+0.389
+],
+"Fungus2_30": [
+0.575,
+0.708
+]
+},
+"FungifiedZombie": {
+"Fungus2_03": [
+0.892,
+0.083
+],
+"Fungus2_10": [
+0.156,
+0.195
+],
+"Fungus2_18": [
+0.29,
+0.094
+]
+},
+"FungoonBaby": {
+"Fungus2_03": [
+0.722,
+0.332
+],
+"Fungus2_17": [
+0.853,
+0.46
+],
+"Fungus2_18": [
+0.072,
+0.208
+],
+"Fungus2_19": [
+0.649,
+0.624
+],
+"Fungus2_29": [
+0.252,
+0.879
+],
+"Fungus2_30": [
+0.29,
+0.862
+],
+"Fungus2_33": [
+0.478,
+0.346
+],
+"Room_GG_Shortcut": [
+0.338,
+0.69
+]
+},
+"FungusFlyer": {
+"Fungus2_03": [
+0.198,
+0.253
+],
+"Fungus2_06": [
+0.755,
+0.974
+],
+"Fungus2_08": [
+0.483,
+0.892
+],
+"Fungus2_11": [
+0.405,
+0.604
+],
+"Fungus2_18": [
+0.108,
+0.212
+],
+"Fungus2_29": [
+0.605,
+0.431
+],
+"Fungus2_30": [
+0.353,
+0.293
+],
+"Fungus2_33": [
+0.536,
+0.782
+]
+},
+"GardenZombie": {
+"Deepnest_43": [
+0.332,
+0.734
+],
+"Fungus3_10": [
+0.422,
+0.238
+],
+"Fungus3_22": [
+0.436,
+0.458
+],
+"Fungus3_34": [
+0.65,
+0.206
+]
+},
+"GhostGalien": {
+"Deepnest_40": [
+0.346,
+0.352
+]
+},
+"GiantHopper": {
+"Deepnest_East_06": [
+0.567,
+0.465
+],
+"Deepnest_East_08": [
+0.068,
+0.183
+]
+},
+"GorgeousHusk": {
+"Ruins_House_02": [
+0.82,
+0.298
+]
+},
+"GrassHopper": {
+"Fungus1_23": [
+0.616,
+0.271
+],
+"Fungus3_48": [
+0.892,
+0.101
+]
+},
+"GreatShieldZombie": {
+"RestingGrounds_06": [
+0.701,
+0.249
+],
+"Ruins2_01": [
+0.231,
+0.662
+],
+"Ruins2_03": [
+0.48,
+0.424
+],
+"Ruins2_03b": [
+0.413,
+0.045
+],
+"Ruins2_04": [
+0.726,
+0.123
+],
+"Ruins_House_01": [
+0.552,
+0.344
+]
+},
+"GreyPrince": {
+"Dream_Mighty_Zote": [
+0.546,
+0.058
+]
+},
+"GrubMimic": {
+"Deepnest_36": [
+0.452,
+0.304
+],
+"Mines_16": [
+0.52,
+0.132
+]
+},
+"Hatcher": {
+"Crossroads_19": [
+0.843,
+0.766
+],
+"Crossroads_22": [
+0.691,
+0.434
+],
+"Crossroads_27": [
+0.521,
+0.521
+],
+"Crossroads_35": [
+0.478,
+0.556
+]
+},
+"HeavyMantis": {
+"Fungus3_10": [
+0.494,
+0.255
+],
+"Fungus3_39": [
+0.698,
+0.681
+]
+},
+"HiveKnight": {
+"Hive_05": [
+0.624,
+0.781
+]
+},
+"Hopper": {
+"Deepnest_East_06": [
+0.097,
+0.862
+],
+"Deepnest_East_07": [
+0.696,
+0.336
+],
+"Deepnest_East_08": [
+0.655,
+0.548
+],
+"Deepnest_East_11": [
+0.525,
+0.321
+],
+"Deepnest_East_18": [
+0.238,
+0.486
+]
+},
+"InfectedKnight": {
+"Abyss_19": [
+0.146,
+0.3
+]
+},
+"Inflater": {
+"Waterways_01": [
+0.868,
+0.243
+],
+"Waterways_04": [
+0.497,
+0.7
+],
+"Waterways_04b": [
+0.407,
+0.361
+],
+"Waterways_09": [
+0.837,
+0.237
+],
+"Waterways_13": [
+0.279,
+0.203
+],
+"Waterways_14": [
+0.765,
+0.768
+]
+},
+"JellyCrawler": {
+"Fungus3_01": [
+0.271,
+0.231
+],
+"Fungus3_02": [
+0.356,
+0.451
+],
+"Fungus3_25": [
+0.571,
+0.742
+],
+"Fungus3_25b": [
+0.357,
+0.541
+],
+"Fungus3_26": [
+0.622,
+0.095
+],
+"Fungus3_28": [
+0.865,
+0.481
+],
+"Fungus3_archive_02": [
+0.331,
+0.924
+]
+},
+"Jellyfish": {
+"Fungus3_01": [
+0.213,
+0.557
+],
+"Fungus3_02": [
+0.482,
+0.862
+],
+"Fungus3_25": [
+0.716,
+0.25
+],
+"Fungus3_25b": [
+0.697,
+0.462
+],
+"Fungus3_26": [
+0.592,
+0.53
+],
+"Fungus3_28": [
+0.439,
+0.719
+],
+"Fungus3_47": [
+0.907,
+0.272
+],
+"Fungus3_archive_02": [
+0.571,
+0.873
+]
+},
+"LaserBug": {
+"Mines_05": [
+0.138,
+0.099
+],
+"Mines_11": [
+0.352,
+0.538
+],
+"Mines_20": [
+0.866,
+0.875
+],
+"Mines_37": [
+0.234,
+0.446
+]
+},
+"LazyFlyer": {
+"Fungus1_26": [
+0.282,
+0.35
+],
+"Fungus3_48": [
+0.399,
+0.859
+]
+},
+"LesserMawlek": {
+"Abyss_17": [
+0.27,
+0.645
+]
+},
+"Mage": {
+"Room_Colosseum_Gold": [
+0.751,
+0.332
+],
+"Ruins1_09": [
+0.284,
+0.718
+],
+"Ruins1_23": [
+0.595,
+0.564
+],
+"Ruins1_25": [
+0.223,
+0.27
+],
+"Ruins1_30": [
+0.757,
+0.317
+]
+},
+"MageBalloon": {
+"Room_Colosseum_Gold": [
+0.598,
+0.298
+],
+"Ruins1_30": [
+0.411,
+0.84
+],
+"Ruins1_31b": [
+0.534,
+0.626
+],
+"Ruins1_32": [
+0.509,
+0.048
+]
+},
+"MageBlob": {
+"Room_Colosseum_Gold": [
+0.691,
+0.166
+],
+"Ruins1_23": [
+0.69,
+0.666
+],
+"Ruins1_25": [
+0.439,
+0.825
+],
+"Ruins1_30": [
+0.289,
+0.768
+],
+"Ruins1_32": [
+0.455,
+0.025
+]
+},
+"MageKnight": {
+"Room_Colosseum_Gold": [
+0.674,
+0.232
+],
+"Ruins1_23": [
+0.712,
+0.879
+],
+"Ruins1_31b": [
+0.449,
+0.55
+]
+},
+"Mantis": {
+"Fungus2_12": [
+0.736,
+0.469
+],
+"Fungus2_13": [
+0.397,
+0.872
+],
+"Fungus2_14": [
+0.06,
+0.134
+],
+"Fungus2_15": [
+0.429,
+0.319
+],
+"Fungus2_31": [
+0.171,
+0.279
+]
+},
+"MantisFlyerChild": {
+"Fungus2_12": [
+0.906,
+0.565
+],
+"Fungus2_13": [
+0.355,
+0.343
+],
+"Fungus2_14": [
+0.173,
+0.245
+],
+"Fungus2_15": [
+0.628,
+0.475
+]
+},
+"MantisHeavyFlyer": {
+"Deepnest_43": [
+0.359,
+0.906
+],
+"Fungus3_04": [
+0.43,
+0.588
+],
+"Fungus3_05": [
+0.448,
+0.123
+],
+"Fungus3_08": [
+0.198,
+0.527
+],
+"Fungus3_22": [
+0.541,
+0.367
+],
+"Fungus3_40": [
+0.178,
+0.508
+],
+"Fungus3_48": [
+0.079,
+0.093
+]
+},
+"Mawlek": {
+"Crossroads_09": [
+0.713,
+0.279
+]
+},
+"MawlekTurret": {
+"Abyss_20": [
+0.245,
+0.499
+]
+},
+"MegaBeamMiner": {
+"Mines_32": [
+0.288,
+0.398
+]
+},
+"MegaMossCharger": {
+"Fungus1_29": [
+0.581,
+0.289
+]
+},
+"MenderBug": {
+"Crossroads_01": [
+0.488,
+0.262
+]
+},
+"MimicSpider": {
+"Deepnest_32": [
+0.555,
+0.34
+]
+},
+"MinesCrawler": {
+"Mines_11": [
+0.588,
+0.511
+],
+"Mines_20": [
+0.657,
+0.723
+],
+"Mines_24": [
+0.636,
+0.313
+],
+"Mines_25": [
+0.09,
+0.436
+],
+"Mines_34": [
+0.589,
+0.414
+],
+"Mines_35": [
+0.556,
+0.296
+],
+"Mines_37": [
+0.501,
+0.556
+]
+},
+"MiniSpider": {
+"Deepnest_39": [
+0.091,
+0.508
+],
+"Deepnest_41": [
+0.512,
+0.624
+],
+"Deepnest_42": [
+0.762,
+0.087
+],
+"Deepnest_Spider_Town": [
+0.847,
+0.087
+]
+},
+"Mosquito": {
+"Fungus1_02": [
+0.629,
+0.636
+],
+"Fungus1_05": [
+0.126,
+0.866
+],
+"Fungus1_06": [
+0.121,
+0.432
+],
+"Fungus1_07": [
+0.185,
+0.458
+],
+"Fungus1_17": [
+0.711,
+0.227
+],
+"Fungus1_22": [
+0.211,
+0.796
+],
+"Room_Fungus_Shaman": [
+0.347,
+0.326
+]
+},
+"MossCharger": {
+"Fungus1_10": [
+0.395,
+0.357
+],
+"Fungus1_17": [
+0.332,
+0.283
+],
+"Fungus1_21": [
+0.809,
+0.88
+]
+},
+"MossFlyer": {
+"Deepnest_43": [
+0.125,
+0.519
+],
+"Fungus3_04": [
+0.225,
+0.381
+],
+"Fungus3_08": [
+0.887,
+0.669
+],
+"Fungus3_10": [
+0.887,
+0.378
+],
+"Fungus3_11": [
+0.854,
+0.402
+],
+"Fungus3_13": [
+0.799,
+0.352
+],
+"Fungus3_22": [
+0.665,
+0.885
+],
+"Fungus3_34": [
+0.726,
+0.431
+],
+"Fungus3_39": [
+0.138,
+0.632
+],
+"Fungus3_40": [
+0.558,
+0.516
+],
+"Fungus3_44": [
+0.522,
+0.651
+],
+"Fungus3_48": [
+0.528,
+0.137
+]
+},
+"MossKnight": {
+"Fungus1_21": [
+0.085,
+0.532
+],
+"Fungus1_26": [
+0.549,
+0.255
+],
+"Fungus1_32": [
+0.434,
+0.113
+]
+},
+"MossKnightFat": {
+"Fungus3_39": [
+0.727,
+0.092
+]
+},
+"MossWalker": {
+"Deepnest_43": [
+0.122,
+0.255
+],
+"Fungus1_01": [
+0.617,
+0.353
+],
+"Fungus1_03": [
+0.262,
+0.626
+],
+"Fungus1_05": [
+0.322,
+0.602
+],
+"Fungus1_07": [
+0.347,
+0.898
+],
+"Fungus1_10": [
+0.55,
+0.482
+],
+"Fungus1_11": [
+0.528,
+0.856
+],
+"Fungus1_13": [
+0.427,
+0.479
+],
+"Fungus1_19": [
+0.414,
+0.123
+],
+"Fungus1_21": [
+0.591,
+0.057
+],
+"Fungus1_22": [
+0.756,
+0.366
+],
+"Fungus1_29": [
+0.219,
+0.237
+],
+"Fungus1_31": [
+0.123,
+0.044
+],
+"Fungus1_32": [
+0.773,
+0.426
+],
+"Fungus3_40": [
+0.252,
+0.11
+]
+},
+"MossmanRunner": {
+"Fungus1_01": [
+0.44,
+0.616
+],
+"Fungus1_05": [
+0.596,
+0.418
+],
+"Fungus1_06": [
+0.592,
+0.551
+],
+"Fungus1_07": [
+0.268,
+0.77
+],
+"Fungus1_31": [
+0.584,
+0.967
+]
+},
+"MossmanShaker": {
+"Fungus1_01": [
+0.688,
+0.654
+],
+"Fungus1_02": [
+0.597,
+0.431
+],
+"Fungus1_05": [
+0.425,
+0.42
+],
+"Fungus1_06": [
+0.36,
+0.154
+],
+"Fungus1_19": [
+0.836,
+0.197
+],
+"Fungus1_22": [
+0.546,
+0.704
+],
+"Fungus1_31": [
+0.878,
+0.93
+]
+},
+"Mummy": {
+"RestingGrounds_10": [
+0.495,
+0.597
+]
+},
+"MushroomBaby": {
+"Fungus2_05": [
+0.309,
+0.43
+],
+"Fungus2_07": [
+0.339,
+0.147
+],
+"Fungus2_23": [
+0.391,
+0.055
+],
+"Fungus2_28": [
+0.681,
+0.126
+],
+"Fungus2_29": [
+0.165,
+0.823
+],
+"Fungus2_30": [
+0.632,
+0.337
+]
+},
+"MushroomBrawler": {
+"Fungus2_05": [
+0.552,
+0.475
+],
+"Fungus2_29": [
+0.138,
+0.332
+],
+"Fungus2_30": [
+0.331,
+0.411
+]
+},
+"MushroomRoller": {
+"Fungus2_07": [
+0.705,
+0.348
+],
+"Fungus2_23": [
+0.07,
+0.069
+],
+"Fungus2_28": [
+0.224,
+0.174
+],
+"Fungus2_29": [
+0.211,
+0.678
+],
+"Fungus2_30": [
+0.395,
+0.243
+]
+},
+"MushroomTurret": {
+"Fungus2_03": [
+0.683,
+0.822
+],
+"Fungus2_04": [
+0.07,
+0.417
+],
+"Fungus2_08": [
+0.534,
+0.319
+],
+"Fungus2_11": [
+0.49,
+0.815
+],
+"Fungus2_20": [
+0.587,
+0.945
+],
+"Fungus2_23": [
+0.183,
+0.578
+],
+"Fungus2_29": [
+0.707,
+0.146
+],
+"Fungus2_30": [
+0.478,
+0.471
+]
+},
+"Oblobble": {
+"Room_Colosseum_Silver": [
+0.597,
+0.388
+]
+},
+"OrangeBalloon": {
+"Abyss_19": [
+0.923,
+0.694
+],
+"Abyss_20": [
+0.51,
+0.755
+]
+},
+"PalaceFly": {
+"White_Palace_18": [
+0.631,
+0.871
+],
+"White_Palace_19": [
+0.349,
+0.876
+]
+},
+"Pigeon": {
+"Fungus1_01": [
+0.852,
+0.684
+],
+"Fungus1_01b": [
+0.609,
+0.677
+],
+"Fungus1_03": [
+0.581,
+0.615
+],
+"Fungus1_12": [
+0.334,
+0.7
+],
+"Fungus1_23": [
+0.127,
+0.185
+],
+"Fungus1_24": [
+0.103,
+0.514
+],
+"Fungus1_26": [
+0.667,
+0.222
+]
+},
+"PlantShooter": {
+"Fungus1_11": [
+0.237,
+0.962
+],
+"Fungus1_12": [
+0.762,
+0.926
+],
+"Fungus1_29": [
+0.412,
+0.895
+]
+},
+"Roller": {
+"Crossroads_ShamanTemple": [
+0.697,
+0.317
+],
+"Mines_35": [
+0.661,
+0.261
+]
+},
+"RoyalCoward": {
+"Ruins1_27": [
+0.777,
+0.117
+],
+"Ruins2_01": [
+0.146,
+0.884
+],
+"Ruins2_01_b": [
+0.522,
+0.196
+],
+"Ruins2_03b": [
+0.204,
+0.029
+],
+"Ruins2_04": [
+0.744,
+0.578
+],
+"Ruins2_05": [
+0.774,
+0.041
+],
+"Ruins2_09": [
+0.516,
+0.142
+],
+"Ruins2_Watcher_Room": [
+0.808,
+0.841
+],
+"Ruins_House_02": [
+0.415,
+0.263
+]
+},
+"RoyalDandy": {
+"Ruins1_27": [
+0.841,
+0.331
+],
+"Ruins2_01": [
+0.602,
+0.552
+],
+"Ruins2_01_b": [
+0.355,
+0.161
+],
+"Ruins2_03b": [
+0.328,
+0.029
+],
+"Ruins2_04": [
+0.418,
+0.295
+],
+"Ruins2_05": [
+0.313,
+0.675
+],
+"Ruins2_06": [
+0.869,
+0.796
+],
+"Ruins2_09": [
+0.43,
+0.15
+],
+"Ruins_House_02": [
+0.395,
+0.268
+]
+},
+"RoyalGuard": {
+"White_Palace_02": [
+0.63,
+0.495
+],
+"White_Palace_11": [
+0.726,
+0.218
+],
+"White_Palace_20": [
+0.725,
+0.685
+]
+},
+"RoyalPlumper": {
+"Ruins2_01": [
+0.383,
+0.82
+],
+"Ruins2_01_b": [
+0.638,
+0.163
+],
+"Ruins2_03b": [
+0.474,
+0.031
+],
+"Ruins2_04": [
+0.749,
+0.369
+],
+"Ruins2_05": [
+0.593,
+0.535
+],
+"Ruins2_06": [
+0.485,
+0.28
+],
+"Ruins2_09": [
+0.614,
+0.154
+],
+"Ruins_House_02": [
+0.348,
+0.273
+]
+},
+"Sentry": {
+"Abyss_02": [
+0.354,
+0.848
+],
+"Ruins1_01": [
+0.607,
+0.509
+],
+"Ruins1_02": [
+0.242,
+0.771
+],
+"Ruins1_03": [
+0.451,
+0.114
+],
+"Ruins1_04": [
+0.782,
+0.15
+],
+"Ruins1_05c": [
+0.132,
+0.412
+],
+"Ruins1_17": [
+0.804,
+0.726
+],
+"Ruins2_01": [
+0.222,
+0.886
+],
+"Ruins2_05": [
+0.455,
+0.258
+]
+},
+"SentryFat": {
+"Ruins1_05": [
+0.33,
+0.915
+],
+"Ruins1_05c": [
+0.364,
+0.31
+],
+"Ruins2_01": [
+0.823,
+0.772
+],
+"Ruins2_05": [
+0.315,
+0.545
+]
+},
+"ShootSpider": {
+"Deepnest_02": [
+0.36,
+0.135
+],
+"Deepnest_03": [
+0.806,
+0.895
+],
+"Deepnest_16": [
+0.879,
+0.955
+],
+"Deepnest_33": [
+0.634,
+0.603
+],
+"Deepnest_34": [
+0.576,
+0.236
+],
+"Deepnest_35": [
+0.23,
+0.963
+],
+"Deepnest_41": [
+0.331,
+0.231
+],
+"Deepnest_42": [
+0.378,
+0.09
+],
+"Deepnest_Spider_Town": [
+0.701,
+0.461
+]
+},
+"Sibling": {
+"Abyss_09": [
+0.33,
+0.302
+],
+"Abyss_15": [
+0.591,
+0.357
+]
+},
+"SlashSpider": {
+"Deepnest_34": [
+0.167,
+0.139
+],
+"Deepnest_39": [
+0.371,
+0.085
+],
+"Deepnest_41": [
+0.543,
+0.373
+],
+"Deepnest_Spider_Town": [
+0.528,
+0.253
+]
+},
+"SnapperTrap": {
+"Fungus1_01": [
+0.228,
+0.752
+],
+"Fungus1_03": [
+0.796,
+0.787
+],
+"Fungus1_19": [
+0.058,
+0.194
+],
+"Fungus1_22": [
+0.609,
+0.922
+],
+"Fungus3_05": [
+0.063,
+0.142
+],
+"Fungus3_48": [
+0.068,
+0.216
+]
+},
+"SpiderCorpse": {
+"Deepnest_33": [
+0.281,
+0.594
+],
+"Deepnest_Spider_Town": [
+0.764,
+0.028
+]
+},
+"SpiderFlyer": {
+"Deepnest_39": [
+0.237,
+0.56
+],
+"Deepnest_41": [
+0.338,
+0.388
+],
+"Deepnest_42": [
+0.749,
+0.639
+]
+},
+"Spitter": {
+"Abyss_17": [
+0.217,
+0.725
+],
+"Crossroads_03": [
+0.35,
+0.552
+],
+"Crossroads_08": [
+0.617,
+0.371
+],
+"Crossroads_19": [
+0.224,
+0.486
+],
+"Crossroads_22": [
+0.686,
+0.688
+],
+"Crossroads_43": [
+0.299,
+0.353
+]
+},
+"SpittingZombie": {
+"Crossroads_04": [
+0.209,
+0.548
+],
+"Crossroads_08": [
+0.613,
+0.243
+],
+"Crossroads_15": [
+0.36,
+0.297
+],
+"Crossroads_21": [
+0.191,
+0.119
+],
+"Crossroads_39": [
+0.686,
+0.455
+],
+"Crossroads_40": [
+0.781,
+0.138
+]
+},
+"SuperSpitter": {
+"Deepnest_East_04": [
+0.62,
+0.14
+],
+"Deepnest_East_06": [
+0.628,
+0.573
+],
+"Deepnest_East_07": [
+0.599,
+0.239
+],
+"Deepnest_East_11": [
+0.366,
+0.443
+]
+},
+"WhiteDefender": {
+"Dream_04_White_Defender": [
+0.671,
+0.082
+]
+},
+"WhiteRoyal": {
+"White_Palace_03_hub": [
+0.892,
+0.311
+],
+"White_Palace_04": [
+0.465,
+0.719
+],
+"White_Palace_12": [
+0.804,
+0.617
+],
+"White_Palace_14": [
+0.928,
+0.538
+],
+"White_Palace_15": [
+0.68,
+0.426
+]
+},
+"ZombieBarger": {
+"Abyss_02": [
+0.306,
+0.679
+],
+"Cliffs_02": [
+0.261,
+0.207
+],
+"Cliffs_04": [
+0.862,
+0.242
+],
+"Crossroads_04": [
+0.447,
+0.118
+],
+"Crossroads_13": [
+0.224,
+0.077
+],
+"Crossroads_21": [
+0.328,
+0.502
+],
+"Crossroads_37": [
+0.654,
+0.247
+],
+"Fungus1_03": [
+0.31,
+0.846
+],
+"Ruins1_01": [
+0.409,
+0.418
+],
+"Ruins1_04": [
+0.495,
+0.175
+],
+"Ruins1_05c": [
+0.481,
+0.416
+],
+"Ruins1_28": [
+0.476,
+0.093
+]
+},
+"ZombieGuard": {
+"Crossroads_21": [
+0.717,
+0.197
+],
+"Crossroads_48": [
+0.574,
+0.31
+]
+},
+"ZombieHive": {
+"Hive_01": [
+0.559,
+0.592
+],
+"Hive_02": [
+0.899,
+0.219
+],
+"Hive_04": [
+0.694,
+0.781
+]
+},
+"ZombieHornhead": {
+"Abyss_02": [
+0.281,
+0.465
+],
+"Cliffs_02": [
+0.065,
+0.041
+],
+"Cliffs_04": [
+0.9,
+0.16
+],
+"Crossroads_04": [
+0.629,
+0.123
+],
+"Crossroads_16": [
+0.148,
+0.358
+],
+"Crossroads_37": [
+0.582,
+0.819
+],
+"Crossroads_39": [
+0.814,
+0.262
+],
+"Crossroads_40": [
+0.589,
+0.139
+],
+"Deepnest_03": [
+0.92,
+0.128
+],
+"Deepnest_33": [
+0.798,
+0.677
+],
+"Deepnest_34": [
+0.65,
+0.573
+],
+"Deepnest_35": [
+0.632,
+0.042
+],
+"Fungus1_03": [
+0.306,
+0.302
+],
+"Fungus2_03": [
+0.735,
+0.056
+],
+"Ruins1_01": [
+0.848,
+0.188
+],
+"Ruins1_03": [
+0.656,
+0.122
+],
+"Ruins1_05": [
+0.152,
+0.638
+],
+"Ruins1_17": [
+0.869,
+0.55
+],
+"Ruins2_06": [
+0.5,
+0.721
+]
+},
+"ZombieLeaper": {
+"Cliffs_04": [
+0.565,
+0.177
+],
+"Crossroads_19": [
+0.767,
+0.101
+],
+"Crossroads_21": [
+0.172,
+0.124
+],
+"Crossroads_37": [
+0.751,
+0.414
+],
+"Crossroads_40": [
+0.759,
+0.134
+],
+"Ruins1_01": [
+0.389,
+0.416
+],
+"Ruins1_03": [
+0.735,
+0.55
+],
+"Ruins1_17": [
+0.81,
+0.548
+]
+},
+"ZombieMiner": {
+"Crossroads_45": [
+0.755,
+0.066
+],
+"Mines_02": [
+0.829,
+0.588
+],
+"Mines_03": [
+0.46,
+0.253
+],
+"Mines_04": [
+0.606,
+0.393
+],
+"Mines_05": [
+0.103,
+0.29
+],
+"Mines_11": [
+0.718,
+0.052
+],
+"Mines_17": [
+0.791,
+0.382
+],
+"Mines_20": [
+0.262,
+0.858
+],
+"Mines_37": [
+0.177,
+0.713
+]
+},
+"ZombieRunner": {
+"Crossroads_01": [
+0.857,
+0.136
+],
+"Crossroads_04": [
+0.717,
+0.122
+],
+"Crossroads_19": [
+0.23,
+0.081
+],
+"Crossroads_21": [
+0.259,
+0.124
+],
+"Crossroads_37": [
+0.751,
+0.816
+],
+"Crossroads_39": [
+0.303,
+0.267
+],
+"Crossroads_40": [
+0.295,
+0.141
+],
+"Crossroads_ShamanTemple": [
+0.542,
+0.101
+],
+"Deepnest_03": [
+0.308,
+0.261
+],
+"Deepnest_33": [
+0.863,
+0.808
+],
+"Deepnest_34": [
+0.619,
+0.572
+],
+"Deepnest_35": [
+0.582,
+0.723
+],
+"Fungus1_03": [
+0.157,
+0.303
+],
+"Ruins1_04": [
+0.128,
+0.274
+],
+"Ruins1_28": [
+0.384,
+0.089
+]
+},
+"ZombieShield": {
+"Crossroads_15": [
+0.542,
+0.421
+],
+"Crossroads_43": [
+0.438,
+0.213
+]
+}
+},
+"things": {
+"abyssGateOpened": {
+"at": [
+0.492,
+0.879
+],
+"scene": "Abyss_06_Core"
+},
+"bankerAccountPurchased": {
+"at": [
+0.277,
+0.259
+],
+"scene": "Fungus3_35"
+},
+"bankerSpaMet": {
+"at": [
+0.746,
+0.648
+],
+"scene": "Ruins_Bathhouse"
+},
+"bathHouseOpened": {
+"at": [
+0.458,
+0.488
+],
+"scene": "Ruins2_04"
+},
+"blueVineDoor": {
+"at": [
+0.038,
+0.53
+],
+"scene": "Abyss_06_Core"
+},
+"brettaRescued": {
+"at": [
+0.724,
+0.805
+],
+"scene": "Fungus2_23"
+},
+"cityCrest": {
+"at": [
+0.515,
+0.043
+],
+"scene": "Crossroads_10"
+},
+"colosseumHiddenHotSpring": {
+"at": [
+0.826,
+0.612
+],
+"scene": "Room_Colosseum_02"
+},
+"corniferNote1": {
+"at": [
+0.808,
+0.669
+],
+"scene": "Crossroads_33"
+},
+"corniferNote10": {
+"at": [
+0.093,
+0.396
+],
+"scene": "Deepnest_East_03"
+},
+"corniferNote2": {
+"at": [
+0.942,
+0.081
+],
+"scene": "Fungus1_06"
+},
+"corniferNote3": {
+"at": [
+0.065,
+0.575
+],
+"scene": "Fungus2_18"
+},
+"corniferNote4": {
+"at": [
+0.9,
+0.532
+],
+"scene": "Cliffs_01"
+},
+"corniferNote5": {
+"at": [
+0.54,
+0.192
+],
+"scene": "Ruins1_31"
+},
+"corniferNote6": {
+"at": null,
+"scene": "Mines_30"
+},
+"corniferNote7": {
+"at": [
+0.179,
+0.286
+],
+"scene": "RestingGrounds_09"
+},
+"corniferNote8": {
+"at": [
+0.502,
+0.639
+],
+"scene": "Waterways_09"
+},
+"corniferNote9": {
+"at": [
+0.684,
+0.448
+],
+"scene": "Abyss_04"
+},
+"deepnestBridgeCollapsed": {
+"at": [
+0.59,
+0.545
+],
+"scene": "Deepnest_01"
+},
+"dreamNailUpgraded": {
+"at": [
+0.487,
+0.354
+],
+"scene": "RestingGrounds_07"
+},
+"dreamReward5": {
+"at": [
+0.487,
+0.354
+],
+"scene": "RestingGrounds_07"
+},
+"dreamReward7": {
+"at": [
+0.487,
+0.354
+],
+"scene": "RestingGrounds_07"
+},
+"elderbugGaveFlower": {
+"at": null,
+"scene": "Town"
+},
+"falseKnightDreamDefeated": {
+"at": [
+0.442,
+0.71
+],
+"scene": "Crossroads_10"
+},
+"fireballLevel2": {
+"at": [
+0.535,
+0.768
+],
+"scene": "Ruins1_31b"
+},
+"fountainGeo": {
+"at": [
+0.648,
+0.643
+],
+"scene": "Abyss_04"
+},
+"gaveSlykey": {
+"at": [
+0.53,
+0.214
+],
+"scene": "Room_shop"
+},
+"givenEmilitiaFlower": {
+"at": [
+0.355,
+0.741
+],
+"scene": "Ruins_House_03"
+},
+"givenOroFlower": {
+"at": [
+0.644,
+0.117
+],
+"scene": "Room_nailmaster_03"
+},
+"givenWhiteLadyFlower": {
+"at": [
+0.747,
+0.271
+],
+"scene": "Room_Queen"
+},
+"gladeDoorOpened": {
+"at": [
+0.487,
+0.354
+],
+"scene": "RestingGrounds_07"
+},
+"gotCharm_10": {
+"at": [
+0.674,
+0.133
+],
+"scene": "Waterways_05"
+},
+"gotCharm_20": {
+"at": [
+0.266,
+0.271
+],
+"scene": "Crossroads_ShamanTemple"
+},
+"gotCharm_26": {
+"at": [
+0.689,
+0.136
+],
+"scene": "Room_Sly_Storeroom"
+},
+"gotCharm_30": {
+"at": [
+0.487,
+0.354
+],
+"scene": "RestingGrounds_07"
+},
+"gotCharm_36": {
+"at": [
+0.405,
+0.649
+],
+"scene": "White_Palace_09"
+},
+"gotCharm_39": {
+"at": null,
+"scene": "Deepnest_45_v02"
+},
+"gotCharm_40": {
+"at": [
+0.271,
+0.115
+],
+"scene": "Grimm_Main_Tent"
+},
+"gotGrimmNotch": {
+"at": [
+0.416,
+0.115
+],
+"scene": "Grimm_Main_Tent"
+},
+"greyPrinceDefeated": {
+"at": [
+0.465,
+0.281
+],
+"scene": "Room_Bretta_Basement"
+},
+"grimmRitual": {
+"at": [
+0.513,
+0.17
+],
+"scene": "Grimm_Main_Tent"
+},
+"grimmTentSecretRoom": {
+"at": [
+0.649,
+0.54
+],
+"scene": "Grimm_Main_Tent"
+},
+"hasCyclone": {
+"at": [
+0.759,
+0.196
+],
+"scene": "Room_nailmaster"
+},
+"hasDashSlash": {
+"at": [
+0.615,
+0.196
+],
+"scene": "Room_nailmaster_02"
+},
+"hasDreamGate": {
+"at": [
+0.487,
+0.354
+],
+"scene": "RestingGrounds_07"
+},
+"hasPinBlackEgg": {
+"at": [
+0.371,
+0.132
+],
+"scene": "Ruins1_27"
+},
+"hasPinGrub": {
+"at": [
+0.289,
+0.795
+],
+"scene": "Ruins2_11"
+},
+"hasPinGuardian": {
+"at": [
+0.509,
+0.171
+],
+"scene": "RestingGrounds_04"
+},
+"hasUpwardSlash": {
+"at": [
+0.558,
+0.195
+],
+"scene": "Room_nailmaster_03"
+},
+"infectedKnightDreamDefeated": {
+"at": [
+0.145,
+0.3
+],
+"scene": "Abyss_19"
+},
+"jijiDoorUnlocked": {
+"at": null,
+"scene": "Town"
+},
+"killedFinalBoss": {
+"at": [
+0.548,
+0.222
+],
+"scene": "Room_Final_Boss_Core"
+},
+"killedGrimm": {
+"at": [
+0.513,
+0.17
+],
+"scene": "Grimm_Main_Tent"
+},
+"killedHollowKnight": {
+"at": [
+0.548,
+0.222
+],
+"scene": "Room_Final_Boss_Core"
+},
+"mageLordDreamDefeated": {
+"at": null,
+"scene": "Ruins1_24_boss_defeated"
+},
+"mantisVillageFloorLever": {
+"at": [
+0.433,
+0.528
+],
+"scene": "Fungus2_14"
+},
+"mapAbyss": {
+"at": [
+0.684,
+0.463
+],
+"scene": "Abyss_04"
+},
+"mapCity": {
+"at": [
+0.538,
+0.21
+],
+"scene": "Ruins1_31"
+},
+"mapCliffs": {
+"at": [
+0.897,
+0.54
+],
+"scene": "Cliffs_01"
+},
+"mapCrossroads": {
+"at": [
+0.807,
+0.694
+],
+"scene": "Crossroads_33"
+},
+"mapDeepnest": {
+"at": [
+0.29,
+0.682
+],
+"scene": "Fungus2_25"
+},
+"mapFogCanyon": {
+"at": [
+0.364,
+0.653
+],
+"scene": "Fungus3_25"
+},
+"mapFungalWastes": {
+"at": [
+0.064,
+0.595
+],
+"scene": "Fungus2_18"
+},
+"mapGreenpath": {
+"at": [
+0.943,
+0.124
+],
+"scene": "Fungus1_06"
+},
+"mapMines": {
+"at": null,
+"scene": "Mines_30"
+},
+"mapOutskirts": {
+"at": [
+0.096,
+0.405
+],
+"scene": "Deepnest_East_03"
+},
+"mapRoyalGardens": {
+"at": [
+0.562,
+0.567
+],
+"scene": "Fungus1_24"
+},
+"mapWaterways": {
+"at": [
+0.502,
+0.668
+],
+"scene": "Waterways_09"
+},
+"maskShardBretta": {
+"at": [
+0.565,
+0.307
+],
+"scene": "Room_Bretta"
+},
+"maskShardCrossroadsMawlek": {
+"at": [
+0.714,
+0.38
+],
+"scene": "Crossroads_09"
+},
+"maskShardCrossroadsSprings": {
+"at": [
+0.08,
+0.514
+],
+"scene": "Crossroads_13"
+},
+"maskShardCrystalPeak": {
+"at": [
+0.135,
+0.437
+],
+"scene": "Mines_32"
+},
+"maskShardDeepnest": {
+"at": [
+0.539,
+0.416
+],
+"scene": "Fungus2_25"
+},
+"maskShardDelicateFlower": {
+"at": [
+0.444,
+0.329
+],
+"scene": "Room_Mansion"
+},
+"maskShardGrubfather": {
+"at": [
+0.449,
+0.208
+],
+"scene": "Crossroads_38"
+},
+"maskShardHive": {
+"at": [
+0.595,
+0.634
+],
+"scene": "Hive_04"
+},
+"maskShardQueensStation": {
+"at": [
+0.742,
+0.611
+],
+"scene": "Fungus2_01"
+},
+"maskShardStoneSanctuary": {
+"at": null,
+"scene": "Fungus1_36"
+},
+"maskShardWaterways": {
+"at": [
+0.089,
+0.225
+],
+"scene": "Waterways_04b"
+},
+"maskmakerUnmasked1": {
+"at": [
+0.361,
+0.369
+],
+"scene": "Room_Mask_Maker"
+},
+"mrMushroomState1": {
+"at": [
+0.072,
+0.605
+],
+"scene": "Fungus2_18"
+},
+"mrMushroomState2": {
+"at": [
+0.124,
+0.485
+],
+"scene": "Deepnest_East_01"
+},
+"mrMushroomState3": {
+"at": [
+0.085,
+0.253
+],
+"scene": "Deepnest_40"
+},
+"mrMushroomState4": {
+"at": [
+0.919,
+0.173
+],
+"scene": "Room_nailmaster"
+},
+"mrMushroomState5": {
+"at": [
+0.737,
+0.835
+],
+"scene": "Abyss_21"
+},
+"mrMushroomState6": {
+"at": [
+0.141,
+0.223
+],
+"scene": "Fungus3_44"
+},
+"mrMushroomState7": {
+"at": [
+0.181,
+0.153
+],
+"scene": "Tutorial_01"
+},
+"nightmareKing": {
+"at": [
+0.513,
+0.17
+],
+"scene": "Grimm_Main_Tent"
+},
+"nightmareLanternLit": {
+"at": null,
+"scene": "Cliffs_06"
+},
+"notchFogCanyon": {
+"at": [
+0.174,
+0.212
+],
+"scene": "Fungus3_28"
+},
+"notchShroomOgres": {
+"at": [
+0.5,
+0.405
+],
+"scene": "Fungus2_05"
+},
+"openedCityGate": {
+"at": [
+0.788,
+0.239
+],
+"scene": "Fungus2_21"
+},
+"openedLoveDoor": {
+"at": [
+0.568,
+0.418
+],
+"scene": "Ruins2_11_b"
+},
+"openedMageDoor_v2": {
+"at": [
+0.686,
+0.543
+],
+"scene": "Ruins1_31"
+},
+"openedWaterwaysManhole": {
+"at": [
+0.494,
+0.196
+],
+"scene": "Ruins1_05b"
+},
+"paidLegEater": {
+"at": [
+0.761,
+0.251
+],
+"scene": "Fungus2_26"
+},
+"paleLurkersRetreat": {
+"at": [
+0.785,
+0.214
+],
+"scene": "Room_Colosseum_Spectate"
+},
+"pantheonCrystalGuardian": {
+"at": null,
+"scene": "Mines_18"
+},
+"pantheonEnragedGuardian": {
+"at": [
+0.32,
+0.419
+],
+"scene": "Mines_32"
+},
+"pantheonSoulWarrior": {
+"at": [
+0.672,
+0.938
+],
+"scene": "Ruins1_23"
+},
+"pathOfPainEntrance": {
+"at": [
+0.24,
+0.109
+],
+"scene": "White_Palace_06"
+},
+"quirrelEpilogueCompleted": {
+"at": [
+0.891,
+0.43
+],
+"scene": "Crossroads_50"
+},
+"shadeSoulWarrior": {
+"at": null,
+"scene": "Ruins1_31"
+},
+"slyRescued": {
+"at": [
+0.524,
+0.287
+],
+"scene": "Room_ruinhouse"
+},
+"soulSanctumShortcut": {
+"at": [
+0.692,
+0.268
+],
+"scene": "Ruins1_31"
+},
+"spaBugsEncountered": {
+"at": [
+0.515,
+0.232
+],
+"scene": "Crossroads_30"
+},
+"stagEggInspected": {
+"at": [
+0.496,
+0.657
+],
+"scene": "Cliffs_03"
+},
+"throneRoomLoreTablet": {
+"at": [
+0.632,
+0.641
+],
+"scene": "White_Palace_09"
+},
+"towerOfLoveSecretRoom": {
+"at": [
+0.617,
+0.912
+],
+"scene": "Ruins2_11"
+},
+"unlockedCompletionRate": {
+"at": [
+0.809,
+0.19
+],
+"scene": "Room_Final_Boss_Atrium"
+},
+"vesselFragStagNest": {
+"at": [
+0.448,
+0.107
+],
+"scene": "Cliffs_03"
+},
+"vesselFragmentCityOfTears": {
+"at": [
+0.884,
+0.186
+],
+"scene": "Ruins2_09"
+},
+"vesselFragmentCrossroads": {
+"at": [
+0.136,
+0.19
+],
+"scene": "Crossroads_37"
+},
+"vesselFragmentDeepnest": {
+"at": [
+0.656,
+0.649
+],
+"scene": "Deepnest_38"
+},
+"vesselFragmentFountain": {
+"at": [
+0.643,
+0.688
+],
+"scene": "Abyss_04"
+},
+"vesselFragmentGreenpath": {
+"at": [
+0.459,
+0.821
+],
+"scene": "Fungus1_13"
+},
+"watcherChandelier": {
+"at": [
+0.472,
+0.722
+],
+"scene": "Ruins2_03"
+},
+"waterwaysAcidDrained": {
+"at": [
+0.861,
+0.354
+],
+"scene": "Waterways_05"
+},
+"waterwaysGate": {
+"at": [
+0.046,
+0.14
+],
+"scene": "Waterways_09"
+},
+"weaversDenSecretRoom1": {
+"at": null,
+"scene": "Deepnest_45_v02"
+},
+"weaversDenSecretRoom2": {
+"at": null,
+"scene": "Deepnest_45_v02"
+},
+"whiteLadyRoom": {
+"at": [
+0.351,
+0.247
+],
+"scene": "White_Palace_09"
+},
+"whitePalaceSecretRoomVisited": {
+"at": null,
+"scene": "White_Palace_08"
+},
+"xunFlowerGiven": {
+"at": [
+0.445,
+0.335
+],
+"scene": "Room_Mansion"
+},
+"xunRewardGiven": {
+"at": [
+0.445,
+0.335
+],
+"scene": "Room_Mansion"
+}
+}
+}

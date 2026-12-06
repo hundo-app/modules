@@ -62,6 +62,9 @@ version — without reinstalling the app.
 
 The contract, the SDK and the modules are licensed under either of
 [Apache License 2.0](LICENSE-APACHE) or [MIT license](LICENSE-MIT), at your
-option — except where a module's `driver.toml` says otherwise: Hollow Knight:
-Silksong is GPL-3.0-or-later, because its completion list comes from a GPL
-project. Contributions are accepted under the license of what they change.
+option — except where a module's `driver.toml` says otherwise: Hollow Knight
+and Hollow Knight: Silksong are GPL-3.0-or-later, because their completion
+lists come from GPL projects
+([hollow-knight-completion-check](https://github.com/ReznoRMichael/hollow-knight-completion-check)
+for Hollow Knight). Silksong's map places and categories also draw on the
+MIT-licensed [silksong-tracker](https://github.com/th3r3dfox/silksong-tracker). Contributions are accepted under the license of what they change.

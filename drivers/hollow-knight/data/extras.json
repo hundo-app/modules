@@ -1,0 +1,2091 @@
+{
+ "source": "ReznoRMichael/hollow-knight-completion-check (GPL-3.0)",
+ "sections": [
+  {
+   "id": "maskShards",
+   "group": "pct",
+   "items": [
+    {
+     "id": "slyShellFrag1",
+     "name": "Mask Shard #1",
+     "where": "Sly: 150 Geo",
+     "check": {
+      "kind": "flag",
+      "key": "slyShellFrag1"
+     },
+     "naming": "masks",
+     "wiki": "Mask_Shard"
+    },
+    {
+     "id": "slyShellFrag2",
+     "name": "Mask Shard #2",
+     "where": "Sly: 500 Geo",
+     "check": {
+      "kind": "flag",
+      "key": "slyShellFrag2"
+     },
+     "naming": "masks",
+     "wiki": "Mask_Shard"
+    },
+    {
+     "id": "slyShellFrag3",
+     "name": "Mask Shard #3",
+     "where": "Sly: 800 Geo + Shopkeeper's Key",
+     "check": {
+      "kind": "flag",
+      "key": "slyShellFrag3"
+     },
+     "naming": "masks",
+     "wiki": "Mask_Shard"
+    },
+    {
+     "id": "slyShellFrag4",
+     "name": "Mask Shard #4",
+     "where": "Sly: 1500 Geo + Shopkeeper's Key",
+     "check": {
+      "kind": "flag",
+      "key": "slyShellFrag4"
+     },
+     "naming": "masks",
+     "wiki": "Mask_Shard"
+    },
+    {
+     "id": "dreamReward7",
+     "name": "Mask Shard #5",
+     "where": "Seer: 1500 Essence",
+     "check": {
+      "kind": "flag",
+      "key": "dreamReward7"
+     },
+     "naming": "masks",
+     "wiki": "Mask_Shard"
+    },
+    {
+     "id": "maskShardCrossroadsSprings",
+     "name": "Mask Shard #6",
+     "where": "Forgotten Crossroads: below Hot Springs",
+     "check": {
+      "kind": "world",
+      "scene": "Crossroads_13",
+      "id": "Heart Piece"
+     },
+     "naming": "masks",
+     "wiki": "Mask_Shard"
+    },
+    {
+     "id": "maskShardCrossroadsMawlek",
+     "name": "Mask Shard #7",
+     "where": "Forgotten Crossroads: defeat Brooding Mawlek",
+     "check": {
+      "kind": "world",
+      "scene": "Crossroads_09",
+      "id": "Heart Piece"
+     },
+     "naming": "masks",
+     "wiki": "Mask_Shard"
+    },
+    {
+     "id": "maskShardGrubfather",
+     "name": "Mask Shard #8",
+     "where": "Grubfather: 5 Grubs rescued",
+     "check": {
+      "kind": "world",
+      "scene": "Crossroads_38",
+      "id": "Heart Piece"
+     },
+     "naming": "masks",
+     "wiki": "Mask_Shard"
+    },
+    {
+     "id": "maskShardBretta",
+     "name": "Mask Shard #9",
+     "where": "Dirtmouth: Bretta's Room, rescue Bretta",
+     "check": {
+      "kind": "world",
+      "scene": "Room_Bretta",
+      "id": "Heart Piece"
+     },
+     "naming": "masks",
+     "wiki": "Mask_Shard"
+    },
+    {
+     "id": "maskShardQueensStation",
+     "name": "Mask Shard #10",
+     "where": "Queen's Station: requires Mantis Claw",
+     "check": {
+      "kind": "world",
+      "scene": "Fungus2_01",
+      "id": "Heart Piece"
+     },
+     "naming": "masks",
+     "wiki": "Mask_Shard"
+    },
+    {
+     "id": "maskShardWaterways",
+     "name": "Mask Shard #11",
+     "where": "Royal Waterways: top left area, swim left",
+     "check": {
+      "kind": "world",
+      "scene": "Waterways_04b",
+      "id": "Heart Piece"
+     },
+     "naming": "masks",
+     "wiki": "Mask_Shard"
+    },
+    {
+     "id": "maskShardStoneSanctuary",
+     "name": "Mask Shard #12",
+     "where": "Greenpath: Stone Sanctuary, Lumafly Lantern",
+     "check": {
+      "kind": "world",
+      "scene": "Fungus1_36",
+      "id": "Heart Piece"
+     },
+     "naming": "masks",
+     "wiki": "Mask_Shard"
+    },
+    {
+     "id": "maskShardCrystalPeak",
+     "name": "Mask Shard #13",
+     "where": "Crystal Peak: defeat Enraged Guardian",
+     "check": {
+      "kind": "world",
+      "scene": "Mines_32",
+      "id": "Heart Piece"
+     },
+     "naming": "masks",
+     "wiki": "Mask_Shard"
+    },
+    {
+     "id": "maskShardDeepnest",
+     "name": "Mask Shard #14",
+     "where": "Deepnest: from Fungal Core (Monarch Wings)",
+     "check": {
+      "kind": "world",
+      "scene": "Fungus2_25",
+      "id": "Heart Piece"
+     },
+     "naming": "masks",
+     "wiki": "Mask_Shard"
+    },
+    {
+     "id": "maskShardHive",
+     "name": "Mask Shard #15",
+     "where": "The Hive: use Hive Guardian to break wall",
+     "check": {
+      "kind": "world",
+      "scene": "Hive_04",
+      "id": "Heart Piece"
+     },
+     "naming": "masks",
+     "wiki": "Mask_Shard"
+    },
+    {
+     "id": "maskShardDelicateFlower",
+     "name": "Mask Shard #16",
+     "where": "Resting Grounds: Delicate Flower (Grey Mourner)",
+     "check": {
+      "kind": "world",
+      "scene": "Room_Mansion",
+      "id": "Heart Piece"
+     },
+     "naming": "masks",
+     "wiki": "Mask_Shard"
+    }
+   ]
+  },
+  {
+   "id": "vesselFragments",
+   "group": "pct",
+   "items": [
+    {
+     "id": "slyVesselFrag1",
+     "name": "Vessel Fragment #1",
+     "where": "Sly: 550 Geo",
+     "check": {
+      "kind": "flag",
+      "key": "slyVesselFrag1"
+     },
+     "naming": "vessels",
+     "wiki": "Vessel_Fragment"
+    },
+    {
+     "id": "slyVesselFrag2",
+     "name": "Vessel Fragment #2",
+     "where": "Sly: 900 Geo + Shopkeeper's Key",
+     "check": {
+      "kind": "flag",
+      "key": "slyVesselFrag2"
+     },
+     "naming": "vessels",
+     "wiki": "Vessel_Fragment"
+    },
+    {
+     "id": "dreamReward5",
+     "name": "Vessel Fragment #3",
+     "where": "Seer: 700 Essence",
+     "check": {
+      "kind": "flag",
+      "key": "dreamReward5"
+     },
+     "naming": "vessels",
+     "wiki": "Vessel_Fragment"
+    },
+    {
+     "id": "vesselFragStagNest",
+     "name": "Vessel Fragment #4",
+     "where": "Stag Nest",
+     "check": {
+      "kind": "flag",
+      "key": "vesselFragStagNest"
+     },
+     "naming": "vessels",
+     "wiki": "Vessel_Fragment"
+    },
+    {
+     "id": "vesselFragmentGreenpath",
+     "name": "Vessel Fragment #5",
+     "where": "Greenpath: near Queen's Gardens exit",
+     "check": {
+      "kind": "world",
+      "scene": "Fungus1_13",
+      "id": "Vessel Fragment"
+     },
+     "naming": "vessels",
+     "wiki": "Vessel_Fragment"
+    },
+    {
+     "id": "vesselFragmentCrossroads",
+     "name": "Vessel Fragment #6",
+     "where": "Forgotten Crossroads: unlock City of Tears lift",
+     "check": {
+      "kind": "world",
+      "scene": "Crossroads_37",
+      "id": "Vessel Fragment"
+     },
+     "naming": "vessels",
+     "wiki": "Vessel_Fragment"
+    },
+    {
+     "id": "vesselFragmentCityOfTears",
+     "name": "Vessel Fragment #7",
+     "where": "City of Tears: above King's Station",
+     "check": {
+      "kind": "world",
+      "scene": "Ruins2_09",
+      "id": "Vessel Fragment"
+     },
+     "naming": "vessels",
+     "wiki": "Vessel_Fragment"
+    },
+    {
+     "id": "vesselFragmentDeepnest",
+     "name": "Vessel Fragment #8",
+     "where": "Deepnest: Goam platforming challenge",
+     "check": {
+      "kind": "world",
+      "scene": "Deepnest_38",
+      "id": "Vessel Fragment"
+     },
+     "naming": "vessels",
+     "wiki": "Vessel_Fragment"
+    },
+    {
+     "id": "vesselFragmentFountain",
+     "name": "Vessel Fragment #9",
+     "where": "Ancient Basin Fountain: 3000 Geo",
+     "check": {
+      "kind": "world",
+      "scene": "Abyss_04",
+      "id": "Vessel Fragment"
+     },
+     "naming": "vessels",
+     "wiki": "Vessel_Fragment"
+    }
+   ]
+  },
+  {
+   "id": "charmNotches",
+   "group": "pct",
+   "items": [
+    {
+     "id": "notchShroomOgres",
+     "name": "Charm Notch #1",
+     "where": "Fungal Wastes: Shroom Ogres room",
+     "check": {
+      "kind": "flag",
+      "key": "notchShroomOgres"
+     },
+     "naming": "notches",
+     "wiki": "Category:Charms#Notches"
+    },
+    {
+     "id": "salubraNotch1",
+     "name": "Charm Notch #2",
+     "where": "Salubra: 120 Geo + 5 Charms found",
+     "check": {
+      "kind": "flag",
+      "key": "salubraNotch1"
+     },
+     "naming": "notches",
+     "wiki": "Category:Charms#Notches"
+    },
+    {
+     "id": "salubraNotch2",
+     "name": "Charm Notch #3",
+     "where": "Salubra: 500 Geo + 10 Charms found",
+     "check": {
+      "kind": "flag",
+      "key": "salubraNotch2"
+     },
+     "naming": "notches",
+     "wiki": "Category:Charms#Notches"
+    },
+    {
+     "id": "salubraNotch3",
+     "name": "Charm Notch #4",
+     "where": "Salubra: 900 Geo + 18 Charms found",
+     "check": {
+      "kind": "flag",
+      "key": "salubraNotch3"
+     },
+     "naming": "notches",
+     "wiki": "Category:Charms#Notches"
+    },
+    {
+     "id": "salubraNotch4",
+     "name": "Charm Notch #5",
+     "where": "Salubra: 1400 Geo + 25 Charms found",
+     "check": {
+      "kind": "flag",
+      "key": "salubraNotch4"
+     },
+     "naming": "notches",
+     "wiki": "Category:Charms#Notches"
+    },
+    {
+     "id": "colosseumBronzeCompleted",
+     "name": "Charm Notch #6",
+     "where": "Colosseum of Fools: Trial of the Warrior",
+     "check": {
+      "kind": "flag",
+      "key": "colosseumBronzeCompleted"
+     },
+     "naming": "notches",
+     "wiki": "Category:Charms#Notches"
+    },
+    {
+     "id": "notchFogCanyon",
+     "name": "Charm Notch #7",
+     "where": "Fog Canyon: explosive eggs room",
+     "check": {
+      "kind": "flag",
+      "key": "notchFogCanyon"
+     },
+     "naming": "notches",
+     "wiki": "Category:Charms#Notches"
+    },
+    {
+     "id": "gotGrimmNotch",
+     "name": "Charm Notch #8",
+     "where": "Dirtmouth: Troupe Leader Grimm",
+     "check": {
+      "kind": "flag",
+      "key": "gotGrimmNotch"
+     },
+     "naming": "notches",
+     "wiki": "Category:Charms#Notches"
+    }
+   ]
+  },
+  {
+   "id": "minorBosses",
+   "group": "bosses",
+   "items": [
+    {
+     "id": "killedMegaMossCharger",
+     "name": "Massive Moss Charger",
+     "where": "Greenpath, near Fog Canyon",
+     "check": {
+      "kind": "flag",
+      "key": "killedMegaMossCharger"
+     },
+     "wiki": "Massive_Moss_Charger"
+    },
+    {
+     "id": "pantheonSoulWarrior",
+     "name": "Soul Warrior",
+     "where": "City of Tears: Soul Sanctum",
+     "check": {
+      "kind": "world",
+      "scene": "Ruins1_23",
+      "id": "Battle Scene v2"
+     },
+     "wiki": "Soul_Warrior#Location"
+    },
+    {
+     "id": "shadeSoulWarrior",
+     "name": "Shade Soul Warrior",
+     "where": "City of Tears: Soul Sanctum, use Elegant Key",
+     "check": {
+      "kind": "world",
+      "scene": "Ruins1_31",
+      "id": "Battle Scene v2"
+     },
+     "wiki": "Shade_Soul#How_to_Acquire"
+    },
+    {
+     "id": "pantheonCrystalGuardian",
+     "name": "Crystal Guardian",
+     "where": "Crystal Peak, guards Central Bench",
+     "check": {
+      "kind": "world",
+      "scene": "Mines_18",
+      "id": "Mega Zombie Beam Miner (1)"
+     },
+     "wiki": "Crystal_Guardian"
+    },
+    {
+     "id": "killedBigBuzzer",
+     "name": "Vengefly King",
+     "where": "Colosseum of Fools: Trial of the Warrior, Greenpath",
+     "check": {
+      "kind": "flag",
+      "key": "killedBigBuzzer"
+     },
+     "wiki": "Vengefly_King"
+    },
+    {
+     "id": "killedOblobble",
+     "name": "Oblobble",
+     "where": "Colosseum of Fools: Trial of the Conqueror",
+     "check": {
+      "kind": "flag",
+      "key": "killedOblobble"
+     },
+     "wiki": "Oblobbles"
+    },
+    {
+     "id": "killedLobsterLancer",
+     "name": "God Tamer",
+     "where": "Colosseum of Fools: Trial of the Fool",
+     "check": {
+      "kind": "flag",
+      "key": "killedLobsterLancer"
+     },
+     "wiki": "God_Tamer"
+    },
+    {
+     "id": "killedFlukeMother",
+     "name": "Flukemarm",
+     "where": "Royal Waterways, requires Desolate Dive",
+     "check": {
+      "kind": "flag",
+      "key": "killedFlukeMother"
+     },
+     "wiki": "Flukemarm"
+    },
+    {
+     "id": "pantheonEnragedGuardian",
+     "name": "Enraged Guardian",
+     "where": "Crystal Peak, requires Monarch Wings",
+     "check": {
+      "kind": "world",
+      "scene": "Mines_32",
+      "id": "Zombie Beam Miner Rematch"
+     },
+     "wiki": "Enraged_Guardian"
+    },
+    {
+     "id": "killedNailBros",
+     "name": "Nailmasters Oro & Mato",
+     "where": "Godhome: Pantheon of the Master",
+     "check": {
+      "kind": "flag",
+      "key": "killedNailBros"
+     },
+     "wiki": "Brothers_Oro_%26_Mato"
+    },
+    {
+     "id": "killedPaintmaster",
+     "name": "Paintmaster Sheo",
+     "where": "Godhome: Pantheon of the Artist",
+     "check": {
+      "kind": "flag",
+      "key": "killedPaintmaster"
+     },
+     "wiki": "Paintmaster_Sheo"
+    },
+    {
+     "id": "killedNailsage",
+     "name": "Great Nailsage Sly",
+     "where": "Godhome: Pantheon of the Sage",
+     "check": {
+      "kind": "flag",
+      "key": "killedNailsage"
+     },
+     "wiki": "Great_Nailsage_Sly"
+    },
+    {
+     "id": "killedHollowKnightPrime",
+     "name": "Pure Vessel",
+     "where": "Godhome: Pantheon of the Knight",
+     "check": {
+      "kind": "flag",
+      "key": "killedHollowKnightPrime"
+     },
+     "wiki": "Pure_Vessel"
+    }
+   ]
+  },
+  {
+   "id": "dreamBosses",
+   "group": "bosses",
+   "items": [
+    {
+     "id": "falseKnightDreamDefeated",
+     "name": "Failed Champion",
+     "where": "Forgotten Crossroads, near False Knight",
+     "check": {
+      "kind": "flag",
+      "key": "falseKnightDreamDefeated"
+     },
+     "wiki": "Failed_Champion"
+    },
+    {
+     "id": "mageLordDreamDefeated",
+     "name": "Soul Tyrant",
+     "where": "City of Tears: Soul Sanctum, near Soul Master",
+     "check": {
+      "kind": "flag",
+      "key": "mageLordDreamDefeated"
+     },
+     "wiki": "Soul_Tyrant"
+    },
+    {
+     "id": "infectedKnightDreamDefeated",
+     "name": "Lost Kin",
+     "where": "Ancient Basin, Broken Vessel location",
+     "check": {
+      "kind": "flag",
+      "key": "infectedKnightDreamDefeated"
+     },
+     "wiki": "Lost_Kin"
+    }
+   ]
+  },
+  {
+   "id": "stags",
+   "group": "exploration",
+   "items": [
+    {
+     "id": "openedTownBuilding",
+     "name": "Stag Station: Dirtmouth",
+     "where": "Opened from inside after travelling",
+     "check": {
+      "kind": "flag",
+      "key": "openedTownBuilding"
+     },
+     "naming": "stag",
+     "area": "Dirtmouth",
+     "wiki": "Dirtmouth"
+    },
+    {
+     "id": "openedCrossroads",
+     "name": "Stag Station: Forgotten Crossroads",
+     "where": "50 Geo: Right middle-bottom area",
+     "check": {
+      "kind": "flag",
+      "key": "openedCrossroads"
+     },
+     "naming": "stag",
+     "area": "Forgotten Crossroads",
+     "wiki": "Forgotten_Crossroads"
+    },
+    {
+     "id": "openedGreenpath",
+     "name": "Stag Station: Greenpath",
+     "where": "140 Geo: Top middle area, below Hornet",
+     "check": {
+      "kind": "flag",
+      "key": "openedGreenpath"
+     },
+     "naming": "stag",
+     "area": "Greenpath",
+     "wiki": "Greenpath"
+    },
+    {
+     "id": "openedFungalWastes",
+     "name": "Stag Station: Queen's Station",
+     "where": "120 Geo: Fungal Wastes, near Fog Canyon",
+     "check": {
+      "kind": "flag",
+      "key": "openedFungalWastes"
+     },
+     "naming": "stag",
+     "area": "Queen's Station",
+     "wiki": "Fungal_Wastes#Sub-area:_Queen.27s_Station"
+    },
+    {
+     "id": "openedRuins1",
+     "name": "Stag Station: City Storerooms",
+     "where": "200 Geo: City of Tears, top left area",
+     "check": {
+      "kind": "flag",
+      "key": "openedRuins1"
+     },
+     "naming": "stag",
+     "area": "City Storerooms",
+     "wiki": "City_of_Tears#City_Storerooms"
+    },
+    {
+     "id": "openedRestingGrounds",
+     "name": "Stag Station: Resting Grounds",
+     "where": "0 Geo: Right middle area, near Seer",
+     "check": {
+      "kind": "flag",
+      "key": "openedRestingGrounds"
+     },
+     "naming": "stag",
+     "area": "Resting Grounds",
+     "wiki": "Resting_Grounds"
+    },
+    {
+     "id": "openedRuins2",
+     "name": "Stag Station: King's Station",
+     "where": "300 Geo: City of Tears, far right area",
+     "check": {
+      "kind": "flag",
+      "key": "openedRuins2"
+     },
+     "naming": "stag",
+     "area": "King's Station",
+     "wiki": "City_of_Tears#Sub-area:_King.27s_Station"
+    },
+    {
+     "id": "openedRoyalGardens",
+     "name": "Stag Station: Queen's Gardens",
+     "where": "200 Geo: Middle area, near Traitor's Grave",
+     "check": {
+      "kind": "flag",
+      "key": "openedRoyalGardens"
+     },
+     "naming": "stag",
+     "area": "Queen's Gardens",
+     "wiki": "Queen's_Gardens"
+    },
+    {
+     "id": "openedDeepnest",
+     "name": "Stag Station: Distant Village",
+     "where": "250 Geo: Deepnest, far left area",
+     "check": {
+      "kind": "flag",
+      "key": "openedDeepnest"
+     },
+     "naming": "stag",
+     "area": "Distant Village",
+     "wiki": "Deepnest#Sub-area:_Distant_Village"
+    },
+    {
+     "id": "openedHiddenStation",
+     "name": "Stag Station: Hidden Station",
+     "where": "300 Geo: Ancient Basin: Palace Grounds",
+     "check": {
+      "kind": "flag",
+      "key": "openedHiddenStation"
+     },
+     "naming": "stag",
+     "area": "Hidden Station",
+     "wiki": "Ancient_Basin#Sub-Area:_Palace_Grounds"
+    },
+    {
+     "id": "openedStagNest",
+     "name": "Stag Station: Stag Nest",
+     "where": "Open all stations: Howling Cliffs, top area",
+     "check": {
+      "kind": "flag",
+      "key": "openedStagNest"
+     },
+     "naming": "stag",
+     "area": "Stag Nest",
+     "wiki": "Howling_Cliffs#Sub-area:_Stag_Nest"
+    }
+   ]
+  },
+  {
+   "id": "maps",
+   "group": "exploration",
+   "items": [
+    {
+     "id": "mapCrossroads",
+     "name": "Map: Forgotten Crossroads",
+     "where": "30/40 Geo: below Gruzzer area",
+     "check": {
+      "kind": "flag",
+      "key": "mapCrossroads"
+     },
+     "naming": "map",
+     "area": "Forgotten Crossroads",
+     "wiki": "Forgotten_Crossroads"
+    },
+    {
+     "id": "mapGreenpath",
+     "name": "Map: Greenpath",
+     "where": "60/80 Geo: just below Greenpath entrance",
+     "check": {
+      "kind": "flag",
+      "key": "mapGreenpath"
+     },
+     "naming": "map",
+     "area": "Greenpath",
+     "wiki": "Greenpath"
+    },
+    {
+     "id": "mapFungalWastes",
+     "name": "Map: Fungal Wastes",
+     "where": "75/100 Geo: right of Queen's Station",
+     "check": {
+      "kind": "flag",
+      "key": "mapFungalWastes"
+     },
+     "naming": "map",
+     "area": "Fungal Wastes",
+     "wiki": "Fungal_Wastes"
+    },
+    {
+     "id": "mapCliffs",
+     "name": "Map: Howling Cliffs",
+     "where": "75/100 Geo: left middle area, near Journal",
+     "check": {
+      "kind": "flag",
+      "key": "mapCliffs"
+     },
+     "naming": "map",
+     "area": "Howling Cliffs",
+     "wiki": "Howling_Cliffs"
+    },
+    {
+     "id": "mapCity",
+     "name": "Map: City of Tears",
+     "where": "90/120 Geo: left of Soul Sanctum",
+     "check": {
+      "kind": "flag",
+      "key": "mapCity"
+     },
+     "naming": "map",
+     "area": "City of Tears",
+     "wiki": "City_of_Tears"
+    },
+    {
+     "id": "mapMines",
+     "name": "Map: Crystal Peak",
+     "where": "120/150 Geo: top left area",
+     "check": {
+      "kind": "flag",
+      "key": "mapMines"
+     },
+     "naming": "map",
+     "area": "Crystal Peak",
+     "wiki": "Crystal_Peak"
+    },
+    {
+     "id": "mapWaterways",
+     "name": "Map: Royal Waterways",
+     "where": "75/100 Geo: far left area, near Fungal",
+     "check": {
+      "kind": "flag",
+      "key": "mapWaterways"
+     },
+     "naming": "map",
+     "area": "Royal Waterways",
+     "wiki": "Royal_Waterways"
+    },
+    {
+     "id": "mapRestingGrounds",
+     "name": "Map: Resting Grounds",
+     "where": "75 Geo: Iselda's Shop",
+     "check": {
+      "kind": "flag",
+      "key": "mapRestingGrounds"
+     },
+     "naming": "map",
+     "area": "Resting Grounds",
+     "wiki": "Resting_Grounds"
+    },
+    {
+     "id": "mapAbyss",
+     "name": "Map: Ancient Basin",
+     "where": "112/150 Geo: center area, near fountain",
+     "check": {
+      "kind": "flag",
+      "key": "mapAbyss"
+     },
+     "naming": "map",
+     "area": "Ancient Basin",
+     "wiki": "Ancient_Basin"
+    },
+    {
+     "id": "mapOutskirts",
+     "name": "Map: Kingdom's Edge",
+     "where": "112/150 Geo: left bottom area, inside pipe",
+     "check": {
+      "kind": "flag",
+      "key": "mapOutskirts"
+     },
+     "naming": "map",
+     "area": "Kingdom's Edge",
+     "wiki": "Kingdom's_Edge"
+    },
+    {
+     "id": "mapFogCanyon",
+     "name": "Map: Fog Canyon",
+     "where": "150/200 Geo: above Teacher's Archives",
+     "check": {
+      "kind": "flag",
+      "key": "mapFogCanyon"
+     },
+     "naming": "map",
+     "area": "Fog Canyon",
+     "wiki": "Fog_Canyon"
+    },
+    {
+     "id": "mapRoyalGardens",
+     "name": "Map: Queen's Gardens",
+     "where": "150/200 Geo: below Fog Canyon entrance",
+     "check": {
+      "kind": "flag",
+      "key": "mapRoyalGardens"
+     },
+     "naming": "map",
+     "area": "Queen's Gardens",
+     "wiki": "Queen's_Gardens"
+    },
+    {
+     "id": "mapDeepnest",
+     "name": "Map: Deepnest",
+     "where": "38/50 Geo: near both Fungal Wastes entrances",
+     "check": {
+      "kind": "flag",
+      "key": "mapDeepnest"
+     },
+     "naming": "map",
+     "area": "Deepnest",
+     "wiki": "Deepnest"
+    }
+   ]
+  },
+  {
+   "id": "tools",
+   "group": "exploration",
+   "items": [
+    {
+     "id": "hasQuill",
+     "name": "Quill",
+     "where": "120 Geo: Iselda's Shop, updates map with explored areas",
+     "check": {
+      "kind": "flag",
+      "key": "hasQuill"
+     },
+     "wiki": "Map_and_Quill#Mapping_Tools"
+    },
+    {
+     "id": "hasPinBench",
+     "name": "Map Pin: Bench",
+     "where": "100 Geo: Iselda's Shop",
+     "check": {
+      "kind": "flag",
+      "key": "hasPinBench"
+     },
+     "wiki": "Bench_(Hollow_Knight)"
+    },
+    {
+     "id": "hasPinShop",
+     "name": "Map Pin: Vendor",
+     "where": "100 Geo: Iselda's Shop",
+     "check": {
+      "kind": "flag",
+      "key": "hasPinShop"
+     },
+     "wiki": "Category:NPCs_(Hollow_Knight)#Merchants"
+    },
+    {
+     "id": "hasPinCocoon",
+     "name": "Map Pin: Lifeblood Cocoon",
+     "where": "100 Geo: Iselda's Shop",
+     "check": {
+      "kind": "flag",
+      "key": "hasPinCocoon"
+     },
+     "wiki": "Lifeblood_Cocoon"
+    },
+    {
+     "id": "hasPinSpa",
+     "name": "Map Pin: Hot Springs",
+     "where": "100 Geo: Iselda's Shop",
+     "check": {
+      "kind": "flag",
+      "key": "hasPinSpa"
+     },
+     "wiki": "Hot_Springs"
+    },
+    {
+     "id": "hasPinStag",
+     "name": "Map Pin: Stag Station",
+     "where": "100 Geo: Iselda's Shop, unlock first Station",
+     "check": {
+      "kind": "flag",
+      "key": "hasPinStag"
+     },
+     "wiki": "Stag_Station"
+    },
+    {
+     "id": "hasPinGhost",
+     "name": "Map Pin: Warrior's Grave",
+     "where": "180 Geo: Iselda's Shop, acquire Dream Nail",
+     "check": {
+      "kind": "flag",
+      "key": "hasPinGhost"
+     },
+     "wiki": "Warrior_Dreams"
+    },
+    {
+     "id": "hasPinDreamPlant",
+     "name": "Map Pin: Whispering Root",
+     "where": "150 Geo: Iselda's Shop, acquire Dream Nail",
+     "check": {
+      "kind": "flag",
+      "key": "hasPinDreamPlant"
+     },
+     "wiki": "Whispering_Root"
+    },
+    {
+     "id": "hasPinTram",
+     "name": "Map Pin: Tram",
+     "where": "100 Geo: Iselda's Shop, acquire Tram Pass",
+     "check": {
+      "kind": "flag",
+      "key": "hasPinTram"
+     },
+     "wiki": "Tram"
+    },
+    {
+     "id": "hasMarker_r",
+     "name": "Map Pin: Shell Marker",
+     "where": "100 Geo: Iselda's Shop",
+     "check": {
+      "kind": "flag",
+      "key": "hasMarker_r"
+     },
+     "wiki": "Iselda#Map_Pins"
+    },
+    {
+     "id": "hasMarker_b",
+     "name": "Map Pin: Scarab Marker",
+     "where": "100 Geo: Iselda's Shop",
+     "check": {
+      "kind": "flag",
+      "key": "hasMarker_b"
+     },
+     "wiki": "Iselda#Map_Pins"
+    },
+    {
+     "id": "hasMarker_y",
+     "name": "Map Pin: Token Marker",
+     "where": "100 Geo: Iselda's Shop, acquire Mothwing Cloak",
+     "check": {
+      "kind": "flag",
+      "key": "hasMarker_y"
+     },
+     "wiki": "Iselda#Map_Pins"
+    },
+    {
+     "id": "hasMarker_w",
+     "name": "Map Pin: Gleaming Marker",
+     "where": "210 Geo: Iselda, acquire Mothwing Cloak",
+     "check": {
+      "kind": "flag",
+      "key": "hasMarker_w"
+     },
+     "wiki": "Iselda#Map_Pins"
+    },
+    {
+     "id": "hasPinGuardian",
+     "name": "Map Pin: Dreamers",
+     "where": "Resting Grounds: Inspect the shrine",
+     "check": {
+      "kind": "flag",
+      "key": "hasPinGuardian"
+     },
+     "wiki": "Dreamers"
+    },
+    {
+     "id": "hasPinBlackEgg",
+     "name": "Map Pin: Temple of the Black Egg",
+     "where": "City of Tears: Inspect fountain",
+     "check": {
+      "kind": "flag",
+      "key": "hasPinBlackEgg"
+     },
+     "wiki": "Temple_of_the_Black_Egg"
+    },
+    {
+     "id": "hasPinGrub",
+     "name": "Collector's Map",
+     "where": "Kingdom's Edge: Tower of Love, Love Key",
+     "check": {
+      "kind": "flag",
+      "key": "hasPinGrub"
+     },
+     "wiki": "Map_and_Quill#The_Collector's_Map"
+    },
+    {
+     "id": "cityCrest",
+     "name": "City Crest",
+     "where": "Forgotten Crossroads: False Knight Reward",
+     "check": {
+      "kind": "world",
+      "scene": "Crossroads_10",
+      "id": "Shiny Item"
+     },
+     "wiki": "City_Crest"
+    },
+    {
+     "id": "hasDreamGate",
+     "name": "Dreamgate",
+     "where": "Seer: 900 Essence",
+     "check": {
+      "kind": "flag",
+      "key": "hasDreamGate"
+     },
+     "wiki": "Dreamgate"
+    },
+    {
+     "id": "fragileGreed_unbreakable",
+     "name": "Unbreakable Greed",
+     "where": "Divine: Fragile Greed + 9000 Geo",
+     "check": {
+      "kind": "flag",
+      "key": "fragileGreed_unbreakable"
+     },
+     "wiki": "Divine#Unbreakable_Charms"
+    },
+    {
+     "id": "fragileHealth_unbreakable",
+     "name": "Unbreakable Heart",
+     "where": "Divine: Fragile Heart + 12000 Geo",
+     "check": {
+      "kind": "flag",
+      "key": "fragileHealth_unbreakable"
+     },
+     "wiki": "Divine#Unbreakable_Charms"
+    },
+    {
+     "id": "fragileStrength_unbreakable",
+     "name": "Unbreakable Strength",
+     "where": "Divine: Fragile Strength + 15000 Geo",
+     "check": {
+      "kind": "flag",
+      "key": "fragileStrength_unbreakable"
+     },
+     "wiki": "Divine#Unbreakable_Charms"
+    }
+   ]
+  },
+  {
+   "id": "corniferNotes",
+   "group": "exploration",
+   "items": [
+    {
+     "id": "corniferNote1",
+     "name": "Note #1: Forgotten Crossroads",
+     "where": "Below Big Gruzzer Room",
+     "check": {
+      "kind": "world",
+      "scene": "Crossroads_33",
+      "id": "Shiny"
+     },
+     "naming": "note",
+     "area": "Forgotten Crossroads",
+     "wiki": "Cornifer#Locations"
+    },
+    {
+     "id": "corniferNote2",
+     "name": "Note #2: Greenpath",
+     "where": "Room below the Crossroads entrance",
+     "check": {
+      "kind": "world",
+      "scene": "Fungus1_06",
+      "id": "Shiny"
+     },
+     "naming": "note",
+     "area": "Greenpath",
+     "wiki": "Cornifer#Locations"
+    },
+    {
+     "id": "corniferNote3",
+     "name": "Note #3: Fungal Wastes",
+     "where": "Right of Queen's Station",
+     "check": {
+      "kind": "world",
+      "scene": "Fungus2_18",
+      "id": "Shiny"
+     },
+     "naming": "note",
+     "area": "Fungal Wastes",
+     "wiki": "Cornifer#Locations"
+    },
+    {
+     "id": "corniferNote4",
+     "name": "Note #4: Howling Cliffs",
+     "where": "Big Main Area on the left side",
+     "check": {
+      "kind": "world",
+      "scene": "Cliffs_01",
+      "id": "Shiny"
+     },
+     "naming": "note",
+     "area": "Howling Cliffs",
+     "wiki": "Cornifer#Locations"
+    },
+    {
+     "id": "corniferNote5",
+     "name": "Note #5: City of Tears",
+     "where": "Toll Bench left of Soul Sanctum",
+     "check": {
+      "kind": "world",
+      "scene": "Ruins1_31",
+      "id": "Shiny"
+     },
+     "naming": "note",
+     "area": "City of Tears",
+     "wiki": "Cornifer#Locations"
+    },
+    {
+     "id": "corniferNote6",
+     "name": "Note #6: Crystal Peak",
+     "where": "Left of Central Bench",
+     "check": {
+      "kind": "world",
+      "scene": "Mines_30",
+      "id": "Shiny"
+     },
+     "naming": "note",
+     "area": "Crystal Peak",
+     "wiki": "Cornifer#Locations"
+    },
+    {
+     "id": "corniferNote7",
+     "name": "Note #7: Resting Grounds",
+     "where": "Near the Stag Station",
+     "check": {
+      "kind": "world",
+      "scene": "RestingGrounds_09",
+      "id": "Shiny"
+     },
+     "naming": "note",
+     "area": "Resting Grounds",
+     "wiki": "Cornifer#Locations"
+    },
+    {
+     "id": "corniferNote8",
+     "name": "Note #8: Royal Waterways",
+     "where": "Near Fungal Wastes exit",
+     "check": {
+      "kind": "world",
+      "scene": "Waterways_09",
+      "id": "Shiny"
+     },
+     "naming": "note",
+     "area": "Royal Waterways",
+     "wiki": "Cornifer#Locations"
+    },
+    {
+     "id": "corniferNote9",
+     "name": "Note #9: Ancient Basin",
+     "where": "Below the Tram and Fountain",
+     "check": {
+      "kind": "world",
+      "scene": "Abyss_04",
+      "id": "Shiny"
+     },
+     "naming": "note",
+     "area": "Ancient Basin",
+     "wiki": "Cornifer#Locations"
+    },
+    {
+     "id": "corniferNote10",
+     "name": "Note #10: Kingdom's Edge",
+     "where": "Below the King's Station entrance",
+     "check": {
+      "kind": "world",
+      "scene": "Deepnest_East_03",
+      "id": "Shiny"
+     },
+     "naming": "note",
+     "area": "Kingdom's Edge",
+     "wiki": "Cornifer#Locations"
+    }
+   ]
+  },
+  {
+   "id": "secretRooms",
+   "group": "exploration",
+   "items": [
+    {
+     "id": "grimmTentSecretRoom",
+     "name": "Grimm's Tent: Secret Room (missable)",
+     "where": "Dirtmouth: inside Grimm's Tent",
+     "check": {
+      "kind": "world",
+      "scene": "Grimm_Main_Tent",
+      "id": "Secret Mask"
+     },
+     "wiki": "Dirtmouth#The_Grimm_Troupe.27s_Tents"
+    },
+    {
+     "id": "towerOfLoveSecretRoom",
+     "name": "Tower of Love: Secret Room",
+     "where": "City of Tears: near The Collector's Map",
+     "check": {
+      "kind": "world",
+      "scene": "Ruins2_11",
+      "id": "secret sound_grub room"
+     },
+     "wiki": "Collector#Trivia"
+    },
+    {
+     "id": "weaversDenSecretRoom1",
+     "name": "Weaver's Den: Secret Room #1",
+     "where": "Deepnest: inside Weaver's Den",
+     "check": {
+      "kind": "world",
+      "scene": "Deepnest_45_v02",
+      "id": "Breakable Wall"
+     },
+     "wiki": "Deepnest#Sub-area:_Weavers.27_Den"
+    },
+    {
+     "id": "weaversDenSecretRoom2",
+     "name": "Weaver's Den: Secret Room #2",
+     "where": "Deepnest: inside Weaver's Den",
+     "check": {
+      "kind": "world",
+      "scene": "Deepnest_45_v02",
+      "id": "Breakable Wall Waterways"
+     },
+     "wiki": "Deepnest#Sub-area:_Weavers.27_Den"
+    },
+    {
+     "id": "pathOfPainEntrance",
+     "name": "White Palace: Path of Pain Entrance",
+     "where": "Break left wall above lift area",
+     "check": {
+      "kind": "world",
+      "scene": "White_Palace_06",
+      "id": "Breakable Wall Ruin Lift"
+     },
+     "wiki": "White_Palace#Sub-area:_Path_of_Pain"
+    },
+    {
+     "id": "whitePalaceSecretRoomVisited",
+     "name": "White Palace: Secret Room #1",
+     "where": "The Pale King's Workshop",
+     "check": {
+      "kind": "flag",
+      "key": "whitePalaceSecretRoomVisited"
+     },
+     "wiki": "White_Palace#The_Pale_King.27s_workshop"
+    },
+    {
+     "id": "whiteLadyRoom",
+     "name": "White Palace: Secret Room #2",
+     "where": "White Lady's Room, break floor",
+     "check": {
+      "kind": "world",
+      "scene": "White_Palace_09",
+      "id": "Quake Floor"
+     },
+     "wiki": "White_Palace#White_Lady.27s_room"
+    },
+    {
+     "id": "throneRoomLoreTablet",
+     "name": "White Palace: Secret Room #3",
+     "where": "Throne Room, break right wall",
+     "check": {
+      "kind": "world",
+      "scene": "White_Palace_09",
+      "id": "Breakable Wall Waterways"
+     },
+     "wiki": "White_Palace#Throne_room_Lore_Tablet"
+    }
+   ]
+  },
+  {
+   "id": "interactions",
+   "group": "interactions",
+   "items": [
+    {
+     "id": "slyRescued",
+     "name": "Sly Rescued",
+     "where": "Forgotten Crossroads, near Gruz Mother",
+     "check": {
+      "kind": "flag",
+      "key": "slyRescued"
+     },
+     "wiki": "Sly"
+    },
+    {
+     "id": "brettaRescued",
+     "name": "Bretta Rescued",
+     "where": "Fungal Wastes, near Dashmaster charm statue",
+     "check": {
+      "kind": "flag",
+      "key": "brettaRescued"
+     },
+     "wiki": "Bretta"
+    },
+    {
+     "id": "paidLegEater",
+     "name": "Paid to See Something Nice",
+     "where": "Fungal Wastes, Leg Eater: 86 Geo",
+     "check": {
+      "kind": "flag",
+      "key": "paidLegEater"
+     },
+     "wiki": "Leg_Eater#In-game_events"
+    },
+    {
+     "id": "gaveSlykey",
+     "name": "Shopkeeper's Key Returned to Sly",
+     "where": "Dirtmouth, Sly's Shop",
+     "check": {
+      "kind": "flag",
+      "key": "gaveSlykey"
+     },
+     "wiki": "Sly"
+    },
+    {
+     "id": "mantisVillageFloorLever",
+     "name": "Mantis Village Floor Lever",
+     "where": "Fungal Wastes, right of Mantis Claw",
+     "check": {
+      "kind": "world",
+      "scene": "Fungus2_14",
+      "id": "Mantis Lever (1)"
+     },
+     "wiki": "Fungal_Wastes#Sub-area:_Mantis_Village"
+    },
+    {
+     "id": "xunFlowerGiven",
+     "name": "Delicate Flower Accepted",
+     "where": "Resting Grounds: listen to Grey Mourner",
+     "check": {
+      "kind": "flag",
+      "key": "xunFlowerGiven"
+     },
+     "wiki": "Grey_Mourner#In-game_events"
+    },
+    {
+     "id": "waterwaysAcidDrained",
+     "name": "Acid Drained",
+     "where": "Royal Waterways, lever after Dung Defender",
+     "check": {
+      "kind": "flag",
+      "key": "waterwaysAcidDrained"
+     },
+     "wiki": "Royal_Waterways#Sub-area:_Isma.27s_Grove"
+    },
+    {
+     "id": "openedMageDoor_v2",
+     "name": "Elegant Door Unlocked",
+     "where": "City of Tears: Soul Sanctum, requires Elegant Key",
+     "check": {
+      "kind": "flag",
+      "key": "openedMageDoor_v2"
+     },
+     "wiki": "Elegant_Key#Use"
+    },
+    {
+     "id": "openedLoveDoor",
+     "name": "Tower of Love Door Unlocked",
+     "where": "City of Tears, requires Love Key",
+     "check": {
+      "kind": "flag",
+      "key": "openedLoveDoor"
+     },
+     "wiki": "City_of_Tears#Sub-area:_Tower_of_Love"
+    },
+    {
+     "id": "abyssGateOpened",
+     "name": "The Abyss Gate Opened",
+     "where": "Ancient Basin, requires King's Brand",
+     "check": {
+      "kind": "flag",
+      "key": "abyssGateOpened"
+     },
+     "wiki": "Ancient_Basin#Description"
+    },
+    {
+     "id": "blueVineDoor",
+     "name": "Lifeblood Door Opened",
+     "where": "The Abyss, requires 14–15+ Lifeblood Masks",
+     "check": {
+      "kind": "flag",
+      "key": "blueVineDoor"
+     },
+     "wiki": "Lifeblood_Core#How_to_Acquire"
+    },
+    {
+     "id": "nightmareLanternLit",
+     "name": "Nightmare Lantern Lit",
+     "where": "Howling Cliffs, corpse of a large bug",
+     "check": {
+      "kind": "flag",
+      "key": "nightmareLanternLit"
+     },
+     "wiki": "Howling_Cliffs#Nightmare_Lantern_Chamber"
+    },
+    {
+     "id": "paleLurkersRetreat",
+     "name": "Pale Lurker's Retreat",
+     "where": "Colosseum of Fools, Room above Bench, break wall",
+     "check": {
+      "kind": "world",
+      "scene": "Room_Colosseum_Spectate",
+      "id": "Breakable Wall_Silhouette"
+     },
+     "wiki": "Colosseum_of_Fools#Description"
+    },
+    {
+     "id": "godseekerUnlocked",
+     "name": "Godseeker Cocoon Unlocked",
+     "where": "Royal Waterways: Junk Pit",
+     "check": {
+      "kind": "flag",
+      "key": "godseekerUnlocked"
+     },
+     "wiki": "Royal_Waterways#Sub-area:_Junk_Pit"
+    },
+    {
+     "id": "fountainGeo",
+     "name": "Geo in Fountain",
+     "where": "Ancient Basin: 3000 Geo maximum",
+     "check": {
+      "kind": "count",
+      "key": "fountainGeo",
+      "max": 3000
+     },
+     "wiki": "Ancient_Basin#Description"
+    },
+    {
+     "id": "quirrelEpilogueCompleted",
+     "name": "Quirrel: Witness",
+     "where": "Blue Lake: after defeating Monomon the Teacher",
+     "check": {
+      "kind": "flag",
+      "key": "quirrelEpilogueCompleted"
+     },
+     "wiki": "Quirrel"
+    },
+    {
+     "id": "xunRewardGiven",
+     "name": "Grey Mourner: Solace",
+     "where": "Resting Grounds: Complete Delicate Flower quest",
+     "check": {
+      "kind": "flag",
+      "key": "xunRewardGiven"
+     },
+     "wiki": "Grey_Mourner"
+    },
+    {
+     "id": "mrMushroomState1",
+     "name": "Mr Mushroom #1",
+     "where": "Fungal Wastes, near Cornifer",
+     "check": {
+      "kind": "intAtLeast",
+      "key": "mrMushroomState",
+      "value": 2
+     },
+     "wiki": "Mister_Mushroom"
+    },
+    {
+     "id": "mrMushroomState2",
+     "name": "Mr Mushroom #2",
+     "where": "Kingdom's Edge, near Isma's Grove",
+     "check": {
+      "kind": "intAtLeast",
+      "key": "mrMushroomState",
+      "value": 3
+     },
+     "wiki": "Mister_Mushroom"
+    },
+    {
+     "id": "mrMushroomState3",
+     "name": "Mr Mushroom #3",
+     "where": "Deepnest, near Galien",
+     "check": {
+      "kind": "intAtLeast",
+      "key": "mrMushroomState",
+      "value": 4
+     },
+     "wiki": "Mister_Mushroom"
+    },
+    {
+     "id": "mrMushroomState4",
+     "name": "Mr Mushroom #4",
+     "where": "Howling Cliffs, near Nailmaster Mato",
+     "check": {
+      "kind": "intAtLeast",
+      "key": "mrMushroomState",
+      "value": 5
+     },
+     "wiki": "Mister_Mushroom"
+    },
+    {
+     "id": "mrMushroomState5",
+     "name": "Mr Mushroom #5",
+     "where": "Ancient Basin, near Monarch Wings",
+     "check": {
+      "kind": "intAtLeast",
+      "key": "mrMushroomState",
+      "value": 6
+     },
+     "wiki": "Mister_Mushroom"
+    },
+    {
+     "id": "mrMushroomState6",
+     "name": "Mr Mushroom #6",
+     "where": "Fog Canyon, near Overgrown Mound",
+     "check": {
+      "kind": "intAtLeast",
+      "key": "mrMushroomState",
+      "value": 7
+     },
+     "wiki": "Mister_Mushroom"
+    },
+    {
+     "id": "mrMushroomState7",
+     "name": "Mr Mushroom #7",
+     "where": "King's Pass, game starting location",
+     "check": {
+      "kind": "intAtLeast",
+      "key": "mrMushroomState",
+      "value": 8
+     },
+     "wiki": "Mister_Mushroom"
+    },
+    {
+     "id": "unlockedCompletionRate",
+     "name": "World Sense Ability",
+     "where": "Temple of the Black Egg: Lore Tablet",
+     "check": {
+      "kind": "flag",
+      "key": "unlockedCompletionRate"
+     },
+     "wiki": "World_Sense"
+    },
+    {
+     "id": "spaBugsEncountered",
+     "name": "Gossipping Bugs",
+     "where": "Forgotten Crossroads: Hot Springs, acquire Mantis Claw",
+     "check": {
+      "kind": "flag",
+      "key": "spaBugsEncountered"
+     },
+     "wiki": "Hot_Spring#Forgotten_Crossroads"
+    },
+    {
+     "id": "jijiDoorUnlocked",
+     "name": "Confessor Jiji's Cave Unlocked",
+     "where": "Dirtmouth, requires Simple Key",
+     "check": {
+      "kind": "flag",
+      "key": "jijiDoorUnlocked"
+     },
+     "wiki": "Jiji"
+    },
+    {
+     "id": "bathHouseOpened",
+     "name": "Pleasure House Door Unlocked",
+     "where": "City of Tears: Right Side Main Hub Area",
+     "check": {
+      "kind": "flag",
+      "key": "bathHouseOpened"
+     },
+     "wiki": "City_of_Tears#Sub-area:_Pleasure_House"
+    },
+    {
+     "id": "openedWaterwaysManhole",
+     "name": "Waterways Manhole Unlocked",
+     "where": "City of Tears: below Lemm, use Simple Key",
+     "check": {
+      "kind": "flag",
+      "key": "openedWaterwaysManhole"
+     },
+     "wiki": "Royal_Waterways#How_to_access"
+    },
+    {
+     "id": "gladeDoorOpened",
+     "name": "Spirits' Glade Door Opened",
+     "where": "Resting Grounds, Seer: 200 Essence",
+     "check": {
+      "kind": "flag",
+      "key": "gladeDoorOpened"
+     },
+     "wiki": "Resting_Grounds#Sub-area:_Spirits'_Glade"
+    },
+    {
+     "id": "openedCityGate",
+     "name": "City of Tears Gate Opened",
+     "where": "Fungal Wastes, requires City Crest",
+     "check": {
+      "kind": "flag",
+      "key": "openedCityGate"
+     },
+     "wiki": "Fungal_Wastes"
+    },
+    {
+     "id": "soulSanctumShortcut",
+     "name": "Soul Sanctum Shortcut",
+     "where": "City of Tears: Cornifer Lift Room, break left wall",
+     "check": {
+      "kind": "world",
+      "scene": "Ruins1_31",
+      "id": "Breakable Wall Ruin Lift"
+     },
+     "wiki": "City_of_Tears#Sub-area:_Soul_Sanctum"
+    },
+    {
+     "id": "waterwaysGate",
+     "name": "Waterways Gate Opened",
+     "where": "Royal Waterways: Cornifer Room, use lever",
+     "check": {
+      "kind": "flag",
+      "key": "waterwaysGate"
+     },
+     "wiki": "Royal_Waterways"
+    },
+    {
+     "id": "watcherChandelier",
+     "name": "Chandelier Dropped",
+     "where": "City of Tears: Watcher Knights Room, break ceiling",
+     "check": {
+      "kind": "flag",
+      "key": "watcherChandelier"
+     },
+     "wiki": "Watcher_Knight#In-game_events"
+    },
+    {
+     "id": "colosseumHiddenHotSpring",
+     "name": "Hidden Hot Spring",
+     "where": "Colosseum of Fools, break wall right of Bench",
+     "check": {
+      "kind": "world",
+      "scene": "Room_Colosseum_02",
+      "id": "Breakable Wall_Silhouette"
+     },
+     "wiki": "Colosseum_of_Fools#Description"
+    },
+    {
+     "id": "stagEggInspected",
+     "name": "Stag Nest Egg Inspected",
+     "where": "Howling Cliffs: Top of Stag Nest",
+     "check": {
+      "kind": "flag",
+      "key": "stagEggInspected"
+     },
+     "wiki": "Howling_Cliffs#Sub-area:_Stag_Nest"
+    },
+    {
+     "id": "deepnestBridgeCollapsed",
+     "name": "Deepnest Entry Bridge Collapsed",
+     "where": "Fungal Wastes, left of Spore Shroom",
+     "check": {
+      "kind": "flag",
+      "key": "deepnestBridgeCollapsed"
+     },
+     "wiki": "Deepnest#How_to_access"
+    },
+    {
+     "id": "maskmakerUnmasked1",
+     "name": "Mask Maker Unmasked",
+     "where": "Deepnest, use Desolate Dive on Mask Maker",
+     "check": {
+      "kind": "flag",
+      "key": "maskmakerUnmasked1"
+     },
+     "wiki": "Mask_Maker#In-game_events"
+    },
+    {
+     "id": "bankerAccountPurchased",
+     "name": "Bank Account Opened",
+     "where": "100 Geo: Fog Canyon: Millibelle the Banker",
+     "check": {
+      "kind": "flag",
+      "key": "bankerAccountPurchased"
+     },
+     "wiki": "Millibelle"
+    },
+    {
+     "id": "bankerSpaMet",
+     "name": "Found & Talked to Millibelle",
+     "where": "City of Tears: Hot Springs, Simple Key",
+     "check": {
+      "kind": "flag",
+      "key": "bankerSpaMet"
+     },
+     "wiki": "Millibelle"
+    },
+    {
+     "id": "elderbugGaveFlower",
+     "name": "Delicate Flower: Elderbug",
+     "where": "Deliver from Traitor's Child Grave",
+     "check": {
+      "kind": "flag",
+      "key": "elderbugGaveFlower"
+     },
+     "wiki": "Delicate_Flower#List_of_Possible_Recipients"
+    },
+    {
+     "id": "givenGodseekerFlower",
+     "name": "Delicate Flower: Godseeker",
+     "where": "Possible after completing 2 Pantheons",
+     "check": {
+      "kind": "flag",
+      "key": "givenGodseekerFlower"
+     },
+     "wiki": "Delicate_Flower#List_of_Possible_Recipients"
+    },
+    {
+     "id": "givenOroFlower",
+     "name": "Delicate Flower: Nailmaster Oro",
+     "where": "D. from Traitor's Child Grave",
+     "check": {
+      "kind": "flag",
+      "key": "givenOroFlower"
+     },
+     "wiki": "Delicate_Flower#List_of_Possible_Recipients"
+    },
+    {
+     "id": "givenWhiteLadyFlower",
+     "name": "Delicate Flower: White Lady",
+     "where": "Deliver from Traitor's Child Grave",
+     "check": {
+      "kind": "flag",
+      "key": "givenWhiteLadyFlower"
+     },
+     "wiki": "Delicate_Flower#List_of_Possible_Recipients"
+    },
+    {
+     "id": "givenEmilitiaFlower",
+     "name": "Delicate Flower: Emilitia",
+     "where": "Deliver from Traitor's Child Grave",
+     "check": {
+      "kind": "flag",
+      "key": "givenEmilitiaFlower"
+     },
+     "wiki": "Delicate_Flower#List_of_Possible_Recipients"
+    }
+   ]
+  }
+ ],
+ "pantheons": [
+  {
+   "tier": 1,
+   "key": "bossDoorStateTier1",
+   "name": "Pantheon of the Master",
+   "feats": [
+    "unlocked",
+    "completed",
+    "boundNail",
+    "boundShell",
+    "boundCharms",
+    "boundSoul",
+    "allBindings",
+    "noHits"
+   ]
+  },
+  {
+   "tier": 2,
+   "key": "bossDoorStateTier2",
+   "name": "Pantheon of the Artist",
+   "feats": [
+    "unlocked",
+    "completed",
+    "boundNail",
+    "boundShell",
+    "boundCharms",
+    "boundSoul",
+    "allBindings",
+    "noHits"
+   ]
+  },
+  {
+   "tier": 3,
+   "key": "bossDoorStateTier3",
+   "name": "Pantheon of the Sage",
+   "feats": [
+    "unlocked",
+    "completed",
+    "boundNail",
+    "boundShell",
+    "boundCharms",
+    "boundSoul",
+    "allBindings",
+    "noHits"
+   ]
+  },
+  {
+   "tier": 4,
+   "key": "bossDoorStateTier4",
+   "name": "Pantheon of the Knight",
+   "feats": [
+    "unlocked",
+    "completed",
+    "boundNail",
+    "boundShell",
+    "boundCharms",
+    "boundSoul",
+    "allBindings",
+    "noHits"
+   ]
+  },
+  {
+   "tier": 5,
+   "key": "bossDoorStateTier5",
+   "name": "Pantheon of Hallownest",
+   "feats": [
+    "unlocked",
+    "completed",
+    "boundNail",
+    "boundShell",
+    "boundCharms",
+    "boundSoul",
+    "allBindings",
+    "noHits"
+   ]
+  }
+ ],
+ "statues": [
+  {
+   "id": "GruzMother",
+   "name": "Gruz Mother",
+   "wiki": "Hall_of_Gods#Gruz_Mother"
+  },
+  {
+   "id": "Vengefly",
+   "name": "Vengefly King",
+   "wiki": "Hall_of_Gods#Vengefly_King"
+  },
+  {
+   "id": "BroodingMawlek",
+   "name": "Brooding Mawlek",
+   "wiki": "Hall_of_Gods#Brooding_Mawlek"
+  },
+  {
+   "id": "FalseKnight",
+   "name": "False Knight",
+   "wiki": "Hall_of_Gods#False_Knight"
+  },
+  {
+   "id": "FailedChampion",
+   "name": "Failed Champion",
+   "wiki": "Hall_of_Gods#Failed_Champion"
+  },
+  {
+   "id": "Hornet1",
+   "name": "Hornet Protector",
+   "wiki": "Hall_of_Gods#Hornet_Protector"
+  },
+  {
+   "id": "Hornet2",
+   "name": "Hornet Sentinel",
+   "wiki": "Hall_of_Gods#Hornet_Sentinel"
+  },
+  {
+   "id": "MegaMossCharger",
+   "name": "Massive Moss Charger",
+   "wiki": "Hall_of_Gods#Massive_Moss_Charger"
+  },
+  {
+   "id": "Flukemarm",
+   "name": "Flukemarm",
+   "wiki": "Hall_of_Gods#Flukemarm"
+  },
+  {
+   "id": "MantisLords",
+   "name": "Mantis Lords",
+   "wiki": "Hall_of_Gods#Mantis_Lords"
+  },
+  {
+   "id": "MantisLordsExtra",
+   "name": "Sisters of Battle",
+   "wiki": "Hall_of_Gods#Sisters_of_Battle"
+  },
+  {
+   "id": "Oblobbles",
+   "name": "Oblobbles",
+   "wiki": "Hall_of_Gods#Oblobbles"
+  },
+  {
+   "id": "HiveKnight",
+   "name": "Hive Knight",
+   "wiki": "Hall_of_Gods#Hive_Knight"
+  },
+  {
+   "id": "BrokenVessel",
+   "name": "Broken Vessel",
+   "wiki": "Hall_of_Gods#Broken_Vessel"
+  },
+  {
+   "id": "LostKin",
+   "name": "Lost Kin",
+   "wiki": "Hall_of_Gods#Lost_Kin"
+  },
+  {
+   "id": "Nosk",
+   "name": "Nosk",
+   "wiki": "Hall_of_Gods#Nosk"
+  },
+  {
+   "id": "NoskHornet",
+   "name": "Winged Nosk",
+   "wiki": "Hall_of_Gods#Winged_Nosk"
+  },
+  {
+   "id": "Collector",
+   "name": "The Collector",
+   "wiki": "Hall_of_Gods#The_Collector"
+  },
+  {
+   "id": "GodTamer",
+   "name": "God Tamer",
+   "wiki": "Hall_of_Gods#God_Tamer"
+  },
+  {
+   "id": "CrystalGuardian1",
+   "name": "Crystal Guardian",
+   "wiki": "Hall_of_Gods#Crystal_Guardian"
+  },
+  {
+   "id": "CrystalGuardian2",
+   "name": "Enraged Guardian",
+   "wiki": "Hall_of_Gods#Enraged_Guardian"
+  },
+  {
+   "id": "Uumuu",
+   "name": "Uumuu",
+   "wiki": "Hall_of_Gods#Uumuu"
+  },
+  {
+   "id": "TraitorLord",
+   "name": "Traitor Lord",
+   "wiki": "Hall_of_Gods#Traitor_Lord"
+  },
+  {
+   "id": "GreyPrince",
+   "name": "Grey Prince Zote",
+   "wiki": "Hall_of_Gods#Grey_Prince_Zote"
+  },
+  {
+   "id": "MageKnight",
+   "name": "Soul Warrior",
+   "wiki": "Hall_of_Gods#Soul_Warrior"
+  },
+  {
+   "id": "SoulMaster",
+   "name": "Soul Master",
+   "wiki": "Hall_of_Gods#Soul_Master"
+  },
+  {
+   "id": "SoulTyrant",
+   "name": "Soul Tyrant",
+   "wiki": "Hall_of_Gods#Soul_Tyrant"
+  },
+  {
+   "id": "DungDefender",
+   "name": "Dung Defender",
+   "wiki": "Hall_of_Gods#Dung_Defender"
+  },
+  {
+   "id": "WhiteDefender",
+   "name": "White Defender",
+   "wiki": "Hall_of_Gods#White_Defender"
+  },
+  {
+   "id": "WatcherKnights",
+   "name": "Watcher Knight",
+   "wiki": "Hall_of_Gods#Watcher_Knight"
+  },
+  {
+   "id": "NoEyes",
+   "name": "No Eyes",
+   "wiki": "Hall_of_Gods#No_Eyes"
+  },
+  {
+   "id": "Marmu",
+   "name": "Marmu",
+   "wiki": "Hall_of_Gods#Marmu"
+  },
+  {
+   "id": "Galien",
+   "name": "Galien",
+   "wiki": "Hall_of_Gods#Galien"
+  },
+  {
+   "id": "Markoth",
+   "name": "Markoth",
+   "wiki": "Hall_of_Gods#Markoth"
+  },
+  {
+   "id": "Xero",
+   "name": "Xero",
+   "wiki": "Hall_of_Gods#Xero"
+  },
+  {
+   "id": "Gorb",
+   "name": "Gorb",
+   "wiki": "Hall_of_Gods#Gorb"
+  },
+  {
+   "id": "ElderHu",
+   "name": "Elder Hu",
+   "wiki": "Hall_of_Gods#Elder_Hu"
+  },
+  {
+   "id": "Nailmasters",
+   "name": "Oro & Mato",
+   "wiki": "Hall_of_Gods#Oro_.26_Mato"
+  },
+  {
+   "id": "Paintmaster",
+   "name": "Paintmaster Sheo",
+   "wiki": "Hall_of_Gods#Paintmaster_Sheo"
+  },
+  {
+   "id": "Sly",
+   "name": "Nailsage Sly",
+   "wiki": "Hall_of_Gods#Nailsage_Sly"
+  },
+  {
+   "id": "HollowKnight",
+   "name": "Pure Vessel",
+   "wiki": "Hall_of_Gods#Pure_Vessel"
+  },
+  {
+   "id": "Grimm",
+   "name": "Grimm",
+   "wiki": "Hall_of_Gods#Grimm"
+  },
+  {
+   "id": "NightmareGrimm",
+   "name": "Nightmare King",
+   "wiki": "Hall_of_Gods#Nightmare_King"
+  },
+  {
+   "id": "Radiance",
+   "name": "Radiance",
+   "wiki": "Hall_of_Gods#Radiance"
+  }
+ ]
+}

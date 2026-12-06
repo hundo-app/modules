@@ -6,9 +6,11 @@ mod hints;
 mod icons;
 mod journal;
 mod pickups;
+mod places;
 mod save;
 mod shops;
 mod spawns;
+mod tracker;
 
 use hundo_sdk::{Completion, DriverError, GameMap, Input, Item, MapMarker, Report, Section, Stat};
 use serde::Deserialize;
@@ -96,13 +98,22 @@ pub fn analyze(input: &Input) -> Result<Report, DriverError> {
     // The game's own words, in the reader's language, English filling the gaps.
     let mut text = HashMap::new();
     for l in ["EN", if fr { "FR" } else { "EN" }] {
-        for sheet in ["Journal", "Map Zones", "Tools", "UI", "Quests", "Belltown", "Inspect", "Titles"] {
+        for sheet in ["Journal", "Map Zones", "Tools", "UI", "Quests", "Belltown", "Inspect", "Titles", "Wanderers", "Prompts", "Fast Travel"] {
             if let Ok(f) = input.file(&format!("@texts/{l}_{sheet}")) {
                 text.extend(save::sheet(&f.bytes));
             }
         }
     }
     let words = Words { text };
+    let tracked = tracker::load();
+    let index = tracker::Save::new(pd, scene_data);
+    let act_now = index.act();
+    // The acts the reader wants to see: the rest is left out, everywhere.
+    let max_act: u8 = match input.option("acts") {
+        Some("1") => 1,
+        Some("2") => 2,
+        _ => 3,
+    };
 
     let mut report = Report::empty();
     report.game_version = pd.get("version").and_then(Value::as_str).map(str::to_string);
@@ -123,13 +134,14 @@ pub fn analyze(input: &Input) -> Result<Report, DriverError> {
     }
 
     let complete = t("Complétion 100 %", "100 % completion");
-    let beyond = t("Au-delà du 100 %", "Beyond 100 %");
+    let beyond = t("Collection", "Collection");
     for def in data.sections {
         let mut seen: Vec<(String, u32)> = Vec::new();
         let items = def
             .items
             .iter()
             .enumerate()
+            .filter(|(_, it)| tracked.acts.get(&it.id).is_none_or(|a| *a <= max_act))
             .map(|(index, it)| {
                 // Entries sharing a name ("Mask Shards") get a number; a
                 // numbered collection counts all its pieces as one.
@@ -159,6 +171,9 @@ pub fn analyze(input: &Input) -> Result<Report, DriverError> {
                     name
                 };
                 let mut item = Item::check(it.id.clone(), title, s.passes(&it.check)).hint(it.location.clone());
+                if let Some(act) = tracked.acts.get(&it.id) {
+                    item = item.spoiler(tracker::act_spoiler(*act, act_now));
+                }
                 let spot = match &it.check {
                     Check::World { scene, id, .. } => pickups::spot(scene, id),
                     Check::Tool { names } => pickups::tool_spot(names),
@@ -276,6 +291,34 @@ pub fn analyze(input: &Input) -> Result<Report, DriverError> {
     if !wares.is_empty() {
         report.sections.push(Section::new("shops", t("Boutiques", "Shops"), wares).group(beyond));
     }
+    // Each scene's area, by the game's name, from the map Hundo drew.
+    let scene_areas: HashMap<String, String> =
+        map_world.iter().flat_map(|w| w.rooms.iter()).map(|r| (r.scene.to_ascii_lowercase(), r.area.clone())).collect();
+    let scene_area = |scene: &str| -> Option<String> {
+        let mut sc = scene.to_ascii_lowercase();
+        loop {
+            if let Some(a) = scene_areas.get(&sc) {
+                return Some(words.zone(a));
+            }
+            sc = sc.rsplit_once('_')?.0.to_string();
+        }
+    };
+    // Bosses, wishes, relics, maps, benches, rooms…: what the tracker adds.
+    let (extra, placed) = tracker::sections(
+        &tracked,
+        &index,
+        &tracker::Ctx { words: &words, fr, max_act, act_now, steel: index.steel(), area_of_scene: &scene_area },
+    );
+    for (group, section) in extra {
+        let group = match group.as_str() {
+            "bosses" => t("Boss", "Bosses"),
+            "wishes" => t("Vœux", "Wishes"),
+            "exploration" => t("Exploration", "Exploration"),
+            "world" => t("Trouvailles", "Finds"),
+            _ => beyond,
+        };
+        report.sections.push(section.group(group));
+    }
     if let Some(w) = &map_world {
         // Everything else lying in the rooms, on the map for completeness.
         let area_of_scene = |scene: &str| w.rooms.iter().find(|r| r.scene.eq_ignore_ascii_case(scene)).map(|r| words.zone(&r.area));
@@ -323,8 +366,33 @@ pub fn analyze(input: &Input) -> Result<Report, DriverError> {
                 _ => None,
             })
             .collect();
-        report.maps.push(pharloom(w, &report.sections, &scenes, &spots, journal::act3(pd), input.is_french(), &words));
+        let mut scenes = scenes;
+        scenes.extend(placed.iter().filter_map(|p| Some((p.id.clone(), p.scene.clone()?))));
+        let mut ats: Vec<(String, (f32, f32))> = placed.iter().filter_map(|p| Some((p.id.clone(), p.at?))).collect();
+        // The 100 % list's own things, where the tracker pins them.
+        ats.extend(tracked.places.iter().map(|(id, at)| (id.clone(), *at)));
+        report.maps.push(pharloom(w, &report.sections, &scenes, &ats, &spots, journal::act3(pd), input.is_french(), &words));
+        // What has a spot but no area yet takes the area of the room it lies in.
+        let marks: HashMap<&str, (f32, f32)> =
+            report.maps[0].markers.iter().filter(|m| !m.approximate).filter_map(|m| Some((m.item.as_deref()?, (m.x, m.y)))).collect();
+        let marks: HashMap<String, (f32, f32)> = marks.into_iter().map(|(k, v)| (k.to_string(), v)).collect();
+        for item in report.sections.iter_mut().flat_map(|s| s.items.iter_mut()).filter(|i| i.areas.is_empty()) {
+            let Some((x, y)) = marks.get(&item.id) else { continue };
+            // The smallest room drawn there: rooms overlap where the map is not to scale.
+            let room = w.rooms.iter().filter(|r| (r.x..=r.x + r.w).contains(x) && (r.y..=r.y + r.h).contains(y)).min_by(|a, b| (a.w * a.h).total_cmp(&(b.w * b.h)));
+            if let Some(r) = room {
+                item.areas.push(words.zone(&r.area));
+            }
+        }
     }
+    // The parts of the game in the order a player meets them: the tabs follow.
+    let rank = |g: Option<&str>| {
+        [complete, t("Boss", "Bosses"), t("Vœux", "Wishes"), beyond, t("Exploration", "Exploration"), bestiary, t("Trouvailles", "Finds")]
+            .iter()
+            .position(|x| Some(*x) == g)
+            .unwrap_or(99)
+    };
+    report.sections.sort_by_key(|s| rank(s.group.as_deref()));
     // The list's hints, in French: last, once the English ones placed each item.
     if fr {
         let table = hints::table();
@@ -359,6 +427,9 @@ struct Room {
 #[derive(Deserialize)]
 struct Pin {
     sprite: String,
+    /// The map area of the room it is pinned in.
+    #[serde(default)]
+    area: String,
     scene: String,
     x: f32,
     y: f32,
@@ -377,6 +448,10 @@ fn point_of_interest(sprite: &str, fr: bool) -> Option<(&'static str, &'static s
         _ => return None,
     })
 }
+
+/// Stations named otherwise than the area their pin is in, by item id.
+const STATION_AREAS: [(&str, &str); 5] =
+    [("station-city", "Song"), ("station-aqueduct", "Aqueduct"), ("tube-citybellway", "Song"), ("tube-song", "Song"), ("tube-enclave", "Song")];
 
 /// The map legend's names for the game's pins, by pin sprite and text key.
 const LEGEND: [(&str, &str); 5] = [
@@ -494,7 +569,17 @@ const PLACES: [(&str, &str); 32] = [
 
 /// Pharloom from the game's files: areas named, each item at its pin or
 /// room when the save says where, else spread over its area.
-fn pharloom(w: &World, sections: &[Section], scenes: &[(String, String)], spots: &[(String, &str, f32, f32)], act3: bool, fr: bool, words: &Words) -> GameMap {
+#[allow(clippy::too_many_arguments)]
+fn pharloom(
+    w: &World,
+    sections: &[Section],
+    scenes: &[(String, String)],
+    ats: &[(String, (f32, f32))],
+    spots: &[(String, &str, f32, f32)],
+    act3: bool,
+    fr: bool,
+    words: &Words,
+) -> GameMap {
     let mut map = GameMap::new("pharloom", "Pharloom", w.width, w.height);
     let mut areas: Vec<&str> = w.rooms.iter().map(|r| r.area.as_str()).collect();
     areas.sort();
@@ -525,17 +610,6 @@ fn pharloom(w: &World, sections: &[Section], scenes: &[(String, String)], spots:
         let y1 = rooms.iter().map(|r| r.y + r.h).fold(f32::MIN, f32::max);
         Some((x0, y0, x1 - x0, y1 - y0))
     };
-    // The game's drawing of a room is not to scale: where a smaller room is
-    // drawn over the spot, the spot shows in that room, not in its own.
-    let covered = |scene: &str, (x, y): (f32, f32)| {
-        let Some((_, _, bw, bh)) = scene_box(scene) else { return false };
-        w.rooms.iter().any(|r| {
-            !r.scene.to_ascii_lowercase().starts_with(&scene.to_ascii_lowercase())
-                && r.w * r.h < bw * bh
-                && (r.x..=r.x + r.w).contains(&x)
-                && (r.y..=r.y + r.h).contains(&y)
-        })
-    };
     // The room the map draws for a scene: the scene itself, the room it is
     // a variant of (`_boss`), or the one it is entered from.
     let drawn = |scene: &'static str| -> Option<&str> {
@@ -547,90 +621,110 @@ fn pharloom(w: &World, sections: &[Section], scenes: &[(String, String)], spots:
             s = s.rsplit_once('_')?.0;
         }
     };
-    let mut spread: Vec<(&str, usize)> = Vec::new();
+    // Looked up once per item: by id.
+    let pins: HashMap<&str, &Pin> = w.pins.iter().map(|p| (p.scene.as_str(), p)).collect();
+    let spots: HashMap<&str, &(String, &str, f32, f32)> = spots.iter().rev().map(|s| (s.0.as_str(), s)).collect();
+    let scenes: HashMap<&str, &str> = scenes.iter().map(|(id, s)| (id.as_str(), s.as_str())).collect();
+    let ats: HashMap<&str, (f32, f32)> = ats.iter().map(|(id, at)| (id.as_str(), *at)).collect();
+    // The tracker pins things on a map of its own: the same Pharloom, framed
+    // otherwise. Its pins of things whose room is known line the two up.
+    let frame = calibrate(&ats, &scenes, &scene_box);
+    let mut used_pins: Vec<usize> = Vec::new();
     for section in sections {
         for item in &section.items {
-            let marker = |x: f32, y: f32, approx: bool| {
-                let mut m = MapMarker::at(format!("m-{}", item.id), item.title.clone(), x, y).item(item.id.clone()).category(section.title.clone());
-                m.approximate = approx;
-                m
+            let marker = |x: f32, y: f32| {
+                MapMarker::at(format!("m-{}", item.id), item.title.clone(), x, y).item(item.id.clone()).category(section.title.clone())
             };
-            if let Some(p) = w.pins.iter().find(|p| p.scene == item.id) {
-                map = map.marker(marker(p.x, p.y, false));
+            // A station: the game's own pin for it, in the area it is named after.
+            if let Some(kind) = match section.id.as_str() {
+                "bellways" => Some("pin_stag_station"),
+                "ventricas" => Some("pin_tube_station"),
+                _ => None,
+            } {
+                let place = item.title.split(" · ").nth(1).unwrap_or_default();
+                // Named after the station rather than the area: the Citadel's.
+                let area = STATION_AREAS.iter().find(|(id, _)| *id == item.id).map(|(_, a)| *a);
+                let found = w.pins.iter().enumerate().filter(|(i, p)| p.sprite.starts_with(kind) && !used_pins.contains(i)).find(|(_, p)| match area {
+                    Some(a) => p.area == a,
+                    None => words.zone(&p.area) == place,
+                });
+                if let Some((i, p)) = found {
+                    used_pins.push(i);
+                    map = map.marker(marker(p.x, p.y));
+                    continue;
+                }
+            }
+            if let Some(p) = pins.get(item.id.as_str()) {
+                map = map.marker(marker(p.x, p.y));
                 continue;
             }
 
             // Its very spot in its room, from the game's scenes.
-            if let Some((_, scene, px, py)) = spots.iter().find(|(id, ..)| *id == item.id)
+            if let Some((_, scene, px, py)) = spots.get(item.id.as_str())
                 && let Some((x, y, bw, bh)) = scene_box(scene)
             {
                 // Its room is sure even when its spot in it is not.
                 let (fx, fy) = if *px >= 0.0 { (*px, *py) } else { (0.5, 0.5) };
                 let at = (x + fx * bw, y + (1.0 - fy) * bh);
-                map = map.marker(marker(at.0, at.1, covered(scene, at)));
+                map = map.marker(marker(at.0, at.1));
                 continue;
             }
-            let scene = scenes.iter().find(|(id, _)| *id == item.id).map(|(_, s)| s.as_str());
-            if let Some(room) = scene.and_then(|s| w.rooms.iter().find(|r| r.scene == s)) {
-                map = map.marker(marker(room.x + room.w / 2.0, room.y + room.h / 2.0, false));
+            // Its room, when that is all that is known: the tracker's pin
+            // inside it when it falls there, else the room's middle.
+            if let Some((x, y, bw, bh)) = scenes.get(item.id.as_str()).and_then(|s| scene_box(s)) {
+                let inside = ats.get(item.id.as_str()).and_then(|at| frame.map(|f| f.apply(*at))).filter(|(px, py)| (x..=x + bw).contains(px) && (y..=y + bh).contains(py));
+                let (px, py) = inside.unwrap_or((x + bw / 2.0, y + bh / 2.0));
+                map = map.marker(marker(px, py));
+                continue;
+            }
+            // Only the tracker's pin: brought onto this map.
+            if let (Some(at), Some(f)) = (ats.get(item.id.as_str()), frame) {
+                let (x, y) = f.apply(*at);
+                map = map.marker(marker(x, y));
                 continue;
             }
             // A creature: the room that holds the most of it as things are
             // now; or where it is met at another time.
             if section.id.starts_with("journal") {
                 let key = item.id.strip_prefix("journal-").unwrap_or(&item.id);
+                // The busiest drawn room, and its busiest scene of that creature.
                 let busiest = |now: bool| {
-                    let mut rooms: Vec<(&str, u32)> = Vec::new();
+                    let mut rooms: Vec<(&str, u32, &'static str, u8)> = Vec::new();
                     for s in spawns::of(key).filter(|s| !now || spawns::present(s.when, act3)) {
                         let Some(room) = drawn(s.scene) else { continue };
-                        match rooms.iter_mut().find(|(r, _)| *r == room) {
-                            Some((_, n)) => *n += u32::from(s.count),
-                            None => rooms.push((room, u32::from(s.count))),
+                        match rooms.iter_mut().find(|r| r.0 == room) {
+                            Some(r) => {
+                                r.1 += u32::from(s.count);
+                                if s.count > r.3 {
+                                    (r.2, r.3) = (s.scene, s.count);
+                                }
+                            }
+                            None => rooms.push((room, u32::from(s.count), s.scene, s.count)),
                         }
                     }
                     // The first of the busiest: the table lists them busiest first.
-                    rooms.iter().fold(None, |best: Option<(&str, u32)>, &(r, n)| match best {
-                        Some((_, m)) if m >= n => best,
-                        _ => Some((r, n)),
+                    rooms.iter().fold(None, |best: Option<(&str, u32, &'static str, u8)>, r| match best {
+                        Some(b) if b.1 >= r.1 => best,
+                        _ => Some(*r),
                     })
                 };
-                if let Some((x, y, bw, bh)) = busiest(true).or_else(|| busiest(false)).and_then(|(room, _)| scene_box(room)) {
-                    map = map.marker(marker(x + bw / 2.0, y + bh / 2.0, true));
-                    continue;
-                }
-            }
-            // The 100 % list names the place: one of its area's rooms in turn.
-            let place = item.hint.as_deref().and_then(|hint| PLACES.iter().find(|(place, _)| hint.starts_with(place)));
-            let Some((_, area)) = place else {
-                // Else the area it belongs to, the same room for the same item.
-                let Some(id) = item.areas.first().and_then(|a| areas.iter().find(|id| words.zone(id) == *a)) else { continue };
-                let rooms: Vec<&Room> = w.rooms.iter().filter(|r| r.area == *id).collect();
-                let n = item.id.bytes().fold(0usize, |h, b| h.wrapping_mul(31).wrapping_add(b as usize));
-                if let Some(room) = rooms.get(n % rooms.len().max(1)) {
-                    map = map.marker(marker(room.x + room.w / 2.0, room.y + room.h / 2.0, true));
+                if let Some((room, _, scene, _)) = busiest(true).or_else(|| busiest(false)) {
+                    // Where one of it stands, when the room is drawn as itself;
+                    // else the room one enters it from.
+                    let spot = places::creature(key, scene)
+                        .filter(|_| room.eq_ignore_ascii_case(scene))
+                        .and_then(|(fx, fy)| scene_box(scene).map(|(x, y, bw, bh)| (x + fx * bw, y + (1.0 - fy) * bh)));
+                    if let Some((x, y)) = spot.or_else(|| scene_box(room).map(|(x, y, bw, bh)| (x + bw / 2.0, y + bh / 2.0))) {
+                        map = map.marker(marker(x, y));
+                    }
                 }
                 continue;
-            };
-            let rooms: Vec<&Room> = w.rooms.iter().filter(|r| r.area == *area).collect();
-            if rooms.is_empty() {
-                continue;
             }
-            let n = match spread.iter_mut().find(|(a, _)| a == area) {
-                Some((_, n)) => {
-                    *n += 1;
-                    *n
-                }
-                None => {
-                    spread.push((area, 0));
-                    0
-                }
-            };
-            let room = rooms[(n * 7) % rooms.len()];
-            map = map.marker(marker(room.x + room.w / 2.0, room.y + room.h / 2.0, true));
+            // Nothing says where it is in its area: no marker rather than a guess.
         }
     }
     // On the map for completeness, shown on demand.
-    for section in sections.iter().filter(|s| ["items", "rosaries", "rocks", "fossils", "journal", "journal-optional"].contains(&s.id.as_str())) {
+    for section in sections.iter().filter(|s| ["items", "rosaries", "rocks", "fossils", "journal", "journal-optional", "walls", "coralWalls", "levers", "roomsAll", "benches", "arenas", "voidMasses"].contains(&s.id.as_str())) {
         map = map.hide_layer(section.title.clone());
     }
     // The game's own places: benches, Bellways, merchants. They never count.
@@ -726,4 +820,64 @@ mod tests {
             data.sections.iter().filter(|s| s.group == "complete").map(|s| s.items.len() / s.per_percent as usize).sum();
         assert_eq!(percent, 100);
     }
+}
+
+/// A linear map from the tracker's map (fractions of its picture) onto this
+/// one, axis by axis, fitted by least squares; `error` is its mean miss.
+#[derive(Clone, Copy)]
+struct Frame {
+    ax: f32,
+    bx: f32,
+    ay: f32,
+    by: f32,
+    error: f32,
+}
+
+impl Frame {
+    fn apply(&self, (fx, fy): (f32, f32)) -> (f32, f32) {
+        (self.ax * fx + self.bx, self.ay * fy + self.by)
+    }
+}
+
+/// A room's box on the map: x, y, width, height.
+type SceneBox<'a> = &'a dyn Fn(&str) -> Option<(f32, f32, f32, f32)>;
+/// A place as the tracker gives it, and where its room is on the map.
+type Pair = ((f32, f32), (f32, f32));
+
+fn calibrate(ats: &HashMap<&str, (f32, f32)>, scenes: &HashMap<&str, &str>, scene_box: SceneBox) -> Option<Frame> {
+    let pairs: Vec<Pair> = ats
+        .iter()
+        .filter_map(|(id, at)| {
+            let (x, y, w, h) = scene_box(scenes.get(id)?)?;
+            Some((*at, (x + w / 2.0, y + h / 2.0)))
+        })
+        .collect();
+    if pairs.len() < 10 {
+        return None;
+    }
+    let fit = |f: &dyn Fn(&Pair) -> (f64, f64)| {
+        let n = pairs.len() as f64;
+        let (mut sx, mut sy, mut sxx, mut sxy) = (0.0, 0.0, 0.0, 0.0);
+        for p in &pairs {
+            let (x, y) = f(p);
+            sx += x;
+            sy += y;
+            sxx += x * x;
+            sxy += x * y;
+        }
+        let a = (n * sxy - sx * sy) / (n * sxx - sx * sx);
+        (a, (sy - a * sx) / n)
+    };
+    let (ax, bx) = fit(&|p| (f64::from(p.0.0), f64::from(p.1.0)));
+    let (ay, by) = fit(&|p| (f64::from(p.0.1), f64::from(p.1.1)));
+    let mut frame = Frame { ax: ax as f32, bx: bx as f32, ay: ay as f32, by: by as f32, error: 0.0 };
+    frame.error = pairs
+        .iter()
+        .map(|(at, room)| {
+            let (x, y) = frame.apply(*at);
+            ((x - room.0).powi(2) + (y - room.1).powi(2)).sqrt()
+        })
+        .sum::<f32>()
+        / pairs.len() as f32;
+    Some(frame)
 }
