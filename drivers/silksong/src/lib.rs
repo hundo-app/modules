@@ -340,7 +340,12 @@ pub fn analyze(input: &Input) -> Result<Report, DriverError> {
     let (pack, pack_placed) = dlc::sections(pd, scene_data, &index, &words, fr, index.steel(), &scene_area);
     // Its fishing, a tab of its own: the gear, then the reelbugs by lure.
     let fishing = t("Pêche", "Fishing");
-    report.sections.extend(pack.into_iter().map(|s| if s.id.starts_with("sosFish") { s.group(fishing) } else { s.group(sea) }));
+    // Its new creatures stand in the bestiary, beside the base game's.
+    report.sections.extend(pack.into_iter().map(|s| match s.id.as_str() {
+        id if id.starts_with("sosFish") => s.group(fishing),
+        "sosJournal" => s.group(bestiary),
+        _ => s.group(sea),
+    }));
     let dlc_data = dlc::data();
     for p in &pack_placed {
         if let (Some(scene), Some((x, y))) = (&p.scene, p.spot) {
@@ -422,6 +427,16 @@ pub fn analyze(input: &Input) -> Result<Report, DriverError> {
                 item.areas.push(words.zone(&r.area));
             }
         }
+    }
+    // What can no longer be had, and was not, is left out, markers and all.
+    let gone = |i: &Item| i.status != hundo_sdk::Status::Done && journal::gone(&i.id, pd);
+    let left: Vec<String> = report.sections.iter().flat_map(|s| &s.items).filter(|i| gone(i)).map(|i| i.id.clone()).collect();
+    for section in &mut report.sections {
+        section.items.retain(|i| !gone(i));
+    }
+    report.sections.retain(|s| !s.items.is_empty());
+    for map in &mut report.maps {
+        map.markers.retain(|m| m.item.as_ref().is_none_or(|id| !left.contains(id)));
     }
     // The parts of the game in the order a player meets them: the tabs follow.
     let rank = |g: Option<&str>| {

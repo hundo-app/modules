@@ -2227,20 +2227,6 @@
           "areas": []
         },
         {
-          "id": "garmond_zaza",
-          "title": "Garmond and Zaza",
-          "status": "todo",
-          "progress": null,
-          "hint": "Acte II · ⚠ peut être manqué",
-          "location": null,
-          "spoiler": "none",
-          "link": "https://hollowknight.wiki/w/Garmond_and_Zaza",
-          "dlc": null,
-          "image": "game:Garmond_Zaza",
-          "details": "They can be first met in Greymoor, in a small outcropping to the upper left of the Bellway Station. They can also be seen in Sinner's Road briefly, in the long room right above where Disgraced Chef Lugoli can be found, having beaten a Roachkeeper. In Act 3, they can be found in The Marrow, Mosshome, Far Fields, Greymoor, Sinner's Road, Shellwood, or Blasted Steps.",
-          "areas": []
-        },
-        {
           "id": "grand_mother_silk",
           "title": "Grand Mother Silk",
           "status": "done",
@@ -2593,7 +2579,7 @@
       ],
       "tally": {
         "done": 26,
-        "total": 37
+        "total": 36
       }
     },
     {
@@ -23664,23 +23650,6 @@
           "areas": []
         },
         {
-          "id": "journal-Garmond_Zaza",
-          "title": "Garmond_Zaza",
-          "status": "todo",
-          "progress": {
-            "current": 0,
-            "total": 1
-          },
-          "hint": "Ne compte pas pour compléter le journal",
-          "location": null,
-          "spoiler": "major",
-          "link": null,
-          "dlc": null,
-          "image": "game:Garmond_Zaza",
-          "details": null,
-          "areas": []
-        },
-        {
           "id": "journal-Garmond",
           "title": "Garmond",
           "status": "todo",
@@ -23719,7 +23688,574 @@
       ],
       "tally": {
         "done": 2,
-        "total": 7
+        "total": 6
+      }
+    },
+    {
+      "id": "sosJournal",
+      "title": "Journal de chasse · Sea of Sorrow",
+      "group": "Bestiaire",
+      "view": "gallery",
+      "optional": false,
+      "items": [
+        {
+          "id": "journal-Pirate Cannonball",
+          "title": "Pirate Cannonball",
+          "status": "todo",
+          "progress": {
+            "current": 0,
+            "total": 12
+          },
+          "hint": "Ne compte pas pour compléter le journal",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:pirate-cannonball",
+          "details": null,
+          "areas": [
+            "Undersea",
+            "Galleon",
+            "Bay Fort"
+          ]
+        },
+        {
+          "id": "journal-Pirate Crab",
+          "title": "Pirate Crab",
+          "status": "todo",
+          "progress": {
+            "current": 0,
+            "total": 12
+          },
+          "hint": "Ne compte pas pour compléter le journal",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:pirate-crab",
+          "details": null,
+          "areas": [
+            "Bay Fort",
+            "Undersea",
+            "Galleon",
+            "Kelp Forest"
+          ]
+        },
+        {
+          "id": "journal-Saltspore",
+          "title": "Saltspore",
+          "status": "todo",
+          "progress": {
+            "current": 0,
+            "total": 30
+          },
+          "hint": "Ne compte pas pour compléter le journal",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:saltspore",
+          "details": null,
+          "areas": [
+            "Pharloom Bay",
+            "Undersea",
+            "Bay Fort"
+          ]
+        },
+        {
+          "id": "journal-Jelly Giant",
+          "title": "Jelly Giant",
+          "status": "todo",
+          "progress": {
+            "current": 0,
+            "total": 4
+          },
+          "hint": "Ne compte pas pour compléter le journal",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:jelly_giant",
+          "details": null,
+          "areas": [
+            "Kelp Forest"
+          ]
+        },
+        {
+          "id": "journal-Woodtock Small",
+          "title": "Woodtock Small",
+          "status": "todo",
+          "progress": {
+            "current": 0,
+            "total": 8
+          },
+          "hint": "Ne compte pas pour compléter le journal",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:woodtock-small",
+          "details": null,
+          "areas": [
+            "Undersea",
+            "BlueIsland"
+          ]
+        },
+        {
+          "id": "journal-Prawn",
+          "title": "Prawn",
+          "status": "todo",
+          "progress": {
+            "current": 0,
+            "total": 12
+          },
+          "hint": "Ne compte pas pour compléter le journal",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:prawn",
+          "details": null,
+          "areas": [
+            "Bay Fort",
+            "Undersea",
+            "Pharloom Bay"
+          ]
+        },
+        {
+          "id": "journal-Clam Goomba",
+          "title": "Clam Goomba",
+          "status": "todo",
+          "progress": {
+            "current": 0,
+            "total": 8
+          },
+          "hint": "Ne compte pas pour compléter le journal",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:clam_goomba",
+          "details": null,
+          "areas": [
+            "Undersea",
+            "Kelp Forest"
+          ]
+        },
+        {
+          "id": "journal-Catcher",
+          "title": "Catcher",
+          "status": "todo",
+          "progress": {
+            "current": 0,
+            "total": 12
+          },
+          "hint": "Ne compte pas pour compléter le journal",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:catcher",
+          "details": null,
+          "areas": [
+            "Undersea"
+          ]
+        },
+        {
+          "id": "journal-Pirate Huge",
+          "title": "Pirate Huge",
+          "status": "todo",
+          "progress": {
+            "current": 0,
+            "total": 2
+          },
+          "hint": "Ne compte pas pour compléter le journal",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:pirate-huge",
+          "details": null,
+          "areas": [
+            "Undersea",
+            "Bay Fort"
+          ]
+        },
+        {
+          "id": "journal-Clam Air",
+          "title": "Clam Air",
+          "status": "todo",
+          "progress": {
+            "current": 0,
+            "total": 8
+          },
+          "hint": "Ne compte pas pour compléter le journal",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:clam_air",
+          "details": null,
+          "areas": [
+            "Undersea"
+          ]
+        },
+        {
+          "id": "journal-Squid",
+          "title": "Squid",
+          "status": "todo",
+          "progress": {
+            "current": 0,
+            "total": 10
+          },
+          "hint": "Ne compte pas pour compléter le journal",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:squid",
+          "details": null,
+          "areas": [
+            "Undersea",
+            "Bay Fort",
+            "Pharloom Bay"
+          ]
+        },
+        {
+          "id": "journal-Blueblood Whale",
+          "title": "Blueblood Whale",
+          "status": "todo",
+          "progress": {
+            "current": 0,
+            "total": 1
+          },
+          "hint": "Ne compte pas pour compléter le journal",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:blueblood whale",
+          "details": null,
+          "areas": [
+            "BlueIsland"
+          ]
+        },
+        {
+          "id": "journal-Blueblood Angel",
+          "title": "Blueblood Angel",
+          "status": "todo",
+          "progress": {
+            "current": 0,
+            "total": 1
+          },
+          "hint": "Ne compte pas pour compléter le journal",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:blueblood angel",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "journal-Catcher Fly",
+          "title": "Catcher Fly",
+          "status": "todo",
+          "progress": {
+            "current": 0,
+            "total": 8
+          },
+          "hint": "Ne compte pas pour compléter le journal",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:catcher-fly",
+          "details": null,
+          "areas": [
+            "Undersea"
+          ]
+        },
+        {
+          "id": "journal-Squid Blueblood",
+          "title": "Squid Blueblood",
+          "status": "todo",
+          "progress": {
+            "current": 0,
+            "total": 8
+          },
+          "hint": "Ne compte pas pour compléter le journal",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:squid-blueblood",
+          "details": null,
+          "areas": [
+            "Undersea"
+          ]
+        },
+        {
+          "id": "journal-Pirate Hookfly",
+          "title": "Pirate Hookfly",
+          "status": "todo",
+          "progress": {
+            "current": 0,
+            "total": 15
+          },
+          "hint": "Ne compte pas pour compléter le journal",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:pirate-hookfly",
+          "details": null,
+          "areas": [
+            "Undersea",
+            "Bay Fort",
+            "Kelp Forest",
+            "Galleon"
+          ]
+        },
+        {
+          "id": "journal-Catcher Long",
+          "title": "Catcher Long",
+          "status": "todo",
+          "progress": {
+            "current": 0,
+            "total": 10
+          },
+          "hint": "Ne compte pas pour compléter le journal",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:catcher-long",
+          "details": null,
+          "areas": [
+            "Undersea"
+          ]
+        },
+        {
+          "id": "journal-Gull Small",
+          "title": "Gull Small",
+          "status": "todo",
+          "progress": {
+            "current": 0,
+            "total": 25
+          },
+          "hint": "Ne compte pas pour compléter le journal",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:gull-small",
+          "details": null,
+          "areas": [
+            "Pharloom Bay",
+            "Bay Fort",
+            "Undersea"
+          ]
+        },
+        {
+          "id": "journal-Gull Boss",
+          "title": "Gull Boss",
+          "status": "todo",
+          "progress": {
+            "current": 0,
+            "total": 1
+          },
+          "hint": "Ne compte pas pour compléter le journal",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:gull-boss",
+          "details": null,
+          "areas": [
+            "Undersea"
+          ]
+        },
+        {
+          "id": "journal-Pirate Boss Kelp",
+          "title": "Pirate Boss Kelp",
+          "status": "todo",
+          "progress": {
+            "current": 0,
+            "total": 1
+          },
+          "hint": "Ne compte pas pour compléter le journal",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:pirate-boss-kelp",
+          "details": null,
+          "areas": [
+            "Kelp Forest"
+          ]
+        },
+        {
+          "id": "journal-Gull Mid",
+          "title": "Gull Mid",
+          "status": "todo",
+          "progress": {
+            "current": 0,
+            "total": 10
+          },
+          "hint": "Ne compte pas pour compléter le journal",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:gull-mid",
+          "details": null,
+          "areas": [
+            "Pharloom Bay",
+            "Undersea",
+            "Bay Fort"
+          ]
+        },
+        {
+          "id": "journal-Pirate Fly",
+          "title": "Pirate Fly",
+          "status": "todo",
+          "progress": {
+            "current": 0,
+            "total": 32
+          },
+          "hint": "Ne compte pas pour compléter le journal",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:pirate-fly",
+          "details": null,
+          "areas": [
+            "Undersea",
+            "Bay Fort",
+            "Kelp Forest",
+            "Galleon"
+          ]
+        },
+        {
+          "id": "journal-Woodtock Large",
+          "title": "Woodtock Large",
+          "status": "todo",
+          "progress": {
+            "current": 0,
+            "total": 6
+          },
+          "hint": "Ne compte pas pour compléter le journal",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:woodtock-large",
+          "details": null,
+          "areas": [
+            "Undersea",
+            "BlueIsland"
+          ]
+        },
+        {
+          "id": "journal-Flying Reelbug",
+          "title": "Flying Reelbug",
+          "status": "todo",
+          "progress": {
+            "current": 0,
+            "total": 40
+          },
+          "hint": "Ne compte pas pour compléter le journal",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:flying_reelbug",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "journal-Jelly Tiny",
+          "title": "Jelly Tiny",
+          "status": "todo",
+          "progress": {
+            "current": 0,
+            "total": 40
+          },
+          "hint": "Ne compte pas pour compléter le journal",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:jelly_tiny",
+          "details": null,
+          "areas": [
+            "Kelp Forest"
+          ]
+        },
+        {
+          "id": "journal-Prawn Kelp",
+          "title": "Prawn Kelp",
+          "status": "todo",
+          "progress": {
+            "current": 0,
+            "total": 10
+          },
+          "hint": "Ne compte pas pour compléter le journal",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:prawn_kelp",
+          "details": null,
+          "areas": [
+            "Kelp Forest"
+          ]
+        },
+        {
+          "id": "journal-Pirate Boss",
+          "title": "Pirate Boss",
+          "status": "todo",
+          "progress": {
+            "current": 0,
+            "total": 1
+          },
+          "hint": "Ne compte pas pour compléter le journal",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:pirate-boss",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "journal-Pirate Hookshot",
+          "title": "Pirate Hookshot",
+          "status": "todo",
+          "progress": {
+            "current": 0,
+            "total": 32
+          },
+          "hint": "Ne compte pas pour compléter le journal",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:pirate-hookshot",
+          "details": null,
+          "areas": [
+            "Undersea",
+            "Bay Fort",
+            "Galleon",
+            "Kelp Forest"
+          ]
+        }
+      ],
+      "tally": {
+        "done": 0,
+        "total": 28
       }
     },
     {
@@ -31585,573 +32121,6 @@
       }
     },
     {
-      "id": "sosJournal",
-      "title": "Journal de chasse",
-      "group": "Sea of Sorrow",
-      "view": "gallery",
-      "optional": false,
-      "items": [
-        {
-          "id": "journal-Pirate Cannonball",
-          "title": "Pirate Cannonball",
-          "status": "todo",
-          "progress": {
-            "current": 0,
-            "total": 12
-          },
-          "hint": "Ne compte pas pour compléter le journal",
-          "location": null,
-          "spoiler": "major",
-          "link": null,
-          "dlc": "sea-of-sorrow",
-          "image": "game:pirate-cannonball",
-          "details": null,
-          "areas": [
-            "Undersea",
-            "Galleon",
-            "Bay Fort"
-          ]
-        },
-        {
-          "id": "journal-Pirate Crab",
-          "title": "Pirate Crab",
-          "status": "todo",
-          "progress": {
-            "current": 0,
-            "total": 12
-          },
-          "hint": "Ne compte pas pour compléter le journal",
-          "location": null,
-          "spoiler": "major",
-          "link": null,
-          "dlc": "sea-of-sorrow",
-          "image": "game:pirate-crab",
-          "details": null,
-          "areas": [
-            "Bay Fort",
-            "Undersea",
-            "Galleon",
-            "Kelp Forest"
-          ]
-        },
-        {
-          "id": "journal-Saltspore",
-          "title": "Saltspore",
-          "status": "todo",
-          "progress": {
-            "current": 0,
-            "total": 30
-          },
-          "hint": "Ne compte pas pour compléter le journal",
-          "location": null,
-          "spoiler": "major",
-          "link": null,
-          "dlc": "sea-of-sorrow",
-          "image": "game:saltspore",
-          "details": null,
-          "areas": [
-            "Pharloom Bay",
-            "Undersea",
-            "Bay Fort"
-          ]
-        },
-        {
-          "id": "journal-Jelly Giant",
-          "title": "Jelly Giant",
-          "status": "todo",
-          "progress": {
-            "current": 0,
-            "total": 4
-          },
-          "hint": "Ne compte pas pour compléter le journal",
-          "location": null,
-          "spoiler": "major",
-          "link": null,
-          "dlc": "sea-of-sorrow",
-          "image": "game:jelly_giant",
-          "details": null,
-          "areas": [
-            "Kelp Forest"
-          ]
-        },
-        {
-          "id": "journal-Woodtock Small",
-          "title": "Woodtock Small",
-          "status": "todo",
-          "progress": {
-            "current": 0,
-            "total": 8
-          },
-          "hint": "Ne compte pas pour compléter le journal",
-          "location": null,
-          "spoiler": "major",
-          "link": null,
-          "dlc": "sea-of-sorrow",
-          "image": "game:woodtock-small",
-          "details": null,
-          "areas": [
-            "Undersea",
-            "BlueIsland"
-          ]
-        },
-        {
-          "id": "journal-Prawn",
-          "title": "Prawn",
-          "status": "todo",
-          "progress": {
-            "current": 0,
-            "total": 12
-          },
-          "hint": "Ne compte pas pour compléter le journal",
-          "location": null,
-          "spoiler": "major",
-          "link": null,
-          "dlc": "sea-of-sorrow",
-          "image": "game:prawn",
-          "details": null,
-          "areas": [
-            "Bay Fort",
-            "Undersea",
-            "Pharloom Bay"
-          ]
-        },
-        {
-          "id": "journal-Clam Goomba",
-          "title": "Clam Goomba",
-          "status": "todo",
-          "progress": {
-            "current": 0,
-            "total": 8
-          },
-          "hint": "Ne compte pas pour compléter le journal",
-          "location": null,
-          "spoiler": "major",
-          "link": null,
-          "dlc": "sea-of-sorrow",
-          "image": "game:clam_goomba",
-          "details": null,
-          "areas": [
-            "Undersea",
-            "Kelp Forest"
-          ]
-        },
-        {
-          "id": "journal-Catcher",
-          "title": "Catcher",
-          "status": "todo",
-          "progress": {
-            "current": 0,
-            "total": 12
-          },
-          "hint": "Ne compte pas pour compléter le journal",
-          "location": null,
-          "spoiler": "major",
-          "link": null,
-          "dlc": "sea-of-sorrow",
-          "image": "game:catcher",
-          "details": null,
-          "areas": [
-            "Undersea"
-          ]
-        },
-        {
-          "id": "journal-Pirate Huge",
-          "title": "Pirate Huge",
-          "status": "todo",
-          "progress": {
-            "current": 0,
-            "total": 2
-          },
-          "hint": "Ne compte pas pour compléter le journal",
-          "location": null,
-          "spoiler": "major",
-          "link": null,
-          "dlc": "sea-of-sorrow",
-          "image": "game:pirate-huge",
-          "details": null,
-          "areas": [
-            "Undersea",
-            "Bay Fort"
-          ]
-        },
-        {
-          "id": "journal-Clam Air",
-          "title": "Clam Air",
-          "status": "todo",
-          "progress": {
-            "current": 0,
-            "total": 8
-          },
-          "hint": "Ne compte pas pour compléter le journal",
-          "location": null,
-          "spoiler": "major",
-          "link": null,
-          "dlc": "sea-of-sorrow",
-          "image": "game:clam_air",
-          "details": null,
-          "areas": [
-            "Undersea"
-          ]
-        },
-        {
-          "id": "journal-Squid",
-          "title": "Squid",
-          "status": "todo",
-          "progress": {
-            "current": 0,
-            "total": 10
-          },
-          "hint": "Ne compte pas pour compléter le journal",
-          "location": null,
-          "spoiler": "major",
-          "link": null,
-          "dlc": "sea-of-sorrow",
-          "image": "game:squid",
-          "details": null,
-          "areas": [
-            "Undersea",
-            "Bay Fort",
-            "Pharloom Bay"
-          ]
-        },
-        {
-          "id": "journal-Blueblood Whale",
-          "title": "Blueblood Whale",
-          "status": "todo",
-          "progress": {
-            "current": 0,
-            "total": 1
-          },
-          "hint": "Ne compte pas pour compléter le journal",
-          "location": null,
-          "spoiler": "major",
-          "link": null,
-          "dlc": "sea-of-sorrow",
-          "image": "game:blueblood whale",
-          "details": null,
-          "areas": [
-            "BlueIsland"
-          ]
-        },
-        {
-          "id": "journal-Blueblood Angel",
-          "title": "Blueblood Angel",
-          "status": "todo",
-          "progress": {
-            "current": 0,
-            "total": 1
-          },
-          "hint": "Ne compte pas pour compléter le journal",
-          "location": null,
-          "spoiler": "major",
-          "link": null,
-          "dlc": "sea-of-sorrow",
-          "image": "game:blueblood angel",
-          "details": null,
-          "areas": []
-        },
-        {
-          "id": "journal-Catcher Fly",
-          "title": "Catcher Fly",
-          "status": "todo",
-          "progress": {
-            "current": 0,
-            "total": 8
-          },
-          "hint": "Ne compte pas pour compléter le journal",
-          "location": null,
-          "spoiler": "major",
-          "link": null,
-          "dlc": "sea-of-sorrow",
-          "image": "game:catcher-fly",
-          "details": null,
-          "areas": [
-            "Undersea"
-          ]
-        },
-        {
-          "id": "journal-Squid Blueblood",
-          "title": "Squid Blueblood",
-          "status": "todo",
-          "progress": {
-            "current": 0,
-            "total": 8
-          },
-          "hint": "Ne compte pas pour compléter le journal",
-          "location": null,
-          "spoiler": "major",
-          "link": null,
-          "dlc": "sea-of-sorrow",
-          "image": "game:squid-blueblood",
-          "details": null,
-          "areas": [
-            "Undersea"
-          ]
-        },
-        {
-          "id": "journal-Pirate Hookfly",
-          "title": "Pirate Hookfly",
-          "status": "todo",
-          "progress": {
-            "current": 0,
-            "total": 15
-          },
-          "hint": "Ne compte pas pour compléter le journal",
-          "location": null,
-          "spoiler": "major",
-          "link": null,
-          "dlc": "sea-of-sorrow",
-          "image": "game:pirate-hookfly",
-          "details": null,
-          "areas": [
-            "Undersea",
-            "Bay Fort",
-            "Kelp Forest",
-            "Galleon"
-          ]
-        },
-        {
-          "id": "journal-Catcher Long",
-          "title": "Catcher Long",
-          "status": "todo",
-          "progress": {
-            "current": 0,
-            "total": 10
-          },
-          "hint": "Ne compte pas pour compléter le journal",
-          "location": null,
-          "spoiler": "major",
-          "link": null,
-          "dlc": "sea-of-sorrow",
-          "image": "game:catcher-long",
-          "details": null,
-          "areas": [
-            "Undersea"
-          ]
-        },
-        {
-          "id": "journal-Gull Small",
-          "title": "Gull Small",
-          "status": "todo",
-          "progress": {
-            "current": 0,
-            "total": 25
-          },
-          "hint": "Ne compte pas pour compléter le journal",
-          "location": null,
-          "spoiler": "major",
-          "link": null,
-          "dlc": "sea-of-sorrow",
-          "image": "game:gull-small",
-          "details": null,
-          "areas": [
-            "Pharloom Bay",
-            "Bay Fort",
-            "Undersea"
-          ]
-        },
-        {
-          "id": "journal-Gull Boss",
-          "title": "Gull Boss",
-          "status": "todo",
-          "progress": {
-            "current": 0,
-            "total": 1
-          },
-          "hint": "Ne compte pas pour compléter le journal",
-          "location": null,
-          "spoiler": "major",
-          "link": null,
-          "dlc": "sea-of-sorrow",
-          "image": "game:gull-boss",
-          "details": null,
-          "areas": [
-            "Undersea"
-          ]
-        },
-        {
-          "id": "journal-Pirate Boss Kelp",
-          "title": "Pirate Boss Kelp",
-          "status": "todo",
-          "progress": {
-            "current": 0,
-            "total": 1
-          },
-          "hint": "Ne compte pas pour compléter le journal",
-          "location": null,
-          "spoiler": "major",
-          "link": null,
-          "dlc": "sea-of-sorrow",
-          "image": "game:pirate-boss-kelp",
-          "details": null,
-          "areas": [
-            "Kelp Forest"
-          ]
-        },
-        {
-          "id": "journal-Gull Mid",
-          "title": "Gull Mid",
-          "status": "todo",
-          "progress": {
-            "current": 0,
-            "total": 10
-          },
-          "hint": "Ne compte pas pour compléter le journal",
-          "location": null,
-          "spoiler": "major",
-          "link": null,
-          "dlc": "sea-of-sorrow",
-          "image": "game:gull-mid",
-          "details": null,
-          "areas": [
-            "Pharloom Bay",
-            "Undersea",
-            "Bay Fort"
-          ]
-        },
-        {
-          "id": "journal-Pirate Fly",
-          "title": "Pirate Fly",
-          "status": "todo",
-          "progress": {
-            "current": 0,
-            "total": 32
-          },
-          "hint": "Ne compte pas pour compléter le journal",
-          "location": null,
-          "spoiler": "major",
-          "link": null,
-          "dlc": "sea-of-sorrow",
-          "image": "game:pirate-fly",
-          "details": null,
-          "areas": [
-            "Undersea",
-            "Bay Fort",
-            "Kelp Forest",
-            "Galleon"
-          ]
-        },
-        {
-          "id": "journal-Woodtock Large",
-          "title": "Woodtock Large",
-          "status": "todo",
-          "progress": {
-            "current": 0,
-            "total": 6
-          },
-          "hint": "Ne compte pas pour compléter le journal",
-          "location": null,
-          "spoiler": "major",
-          "link": null,
-          "dlc": "sea-of-sorrow",
-          "image": "game:woodtock-large",
-          "details": null,
-          "areas": [
-            "Undersea",
-            "BlueIsland"
-          ]
-        },
-        {
-          "id": "journal-Flying Reelbug",
-          "title": "Flying Reelbug",
-          "status": "todo",
-          "progress": {
-            "current": 0,
-            "total": 40
-          },
-          "hint": "Ne compte pas pour compléter le journal",
-          "location": null,
-          "spoiler": "major",
-          "link": null,
-          "dlc": "sea-of-sorrow",
-          "image": "game:flying_reelbug",
-          "details": null,
-          "areas": []
-        },
-        {
-          "id": "journal-Jelly Tiny",
-          "title": "Jelly Tiny",
-          "status": "todo",
-          "progress": {
-            "current": 0,
-            "total": 40
-          },
-          "hint": "Ne compte pas pour compléter le journal",
-          "location": null,
-          "spoiler": "major",
-          "link": null,
-          "dlc": "sea-of-sorrow",
-          "image": "game:jelly_tiny",
-          "details": null,
-          "areas": [
-            "Kelp Forest"
-          ]
-        },
-        {
-          "id": "journal-Prawn Kelp",
-          "title": "Prawn Kelp",
-          "status": "todo",
-          "progress": {
-            "current": 0,
-            "total": 10
-          },
-          "hint": "Ne compte pas pour compléter le journal",
-          "location": null,
-          "spoiler": "major",
-          "link": null,
-          "dlc": "sea-of-sorrow",
-          "image": "game:prawn_kelp",
-          "details": null,
-          "areas": [
-            "Kelp Forest"
-          ]
-        },
-        {
-          "id": "journal-Pirate Boss",
-          "title": "Pirate Boss",
-          "status": "todo",
-          "progress": {
-            "current": 0,
-            "total": 1
-          },
-          "hint": "Ne compte pas pour compléter le journal",
-          "location": null,
-          "spoiler": "major",
-          "link": null,
-          "dlc": "sea-of-sorrow",
-          "image": "game:pirate-boss",
-          "details": null,
-          "areas": []
-        },
-        {
-          "id": "journal-Pirate Hookshot",
-          "title": "Pirate Hookshot",
-          "status": "todo",
-          "progress": {
-            "current": 0,
-            "total": 32
-          },
-          "hint": "Ne compte pas pour compléter le journal",
-          "location": null,
-          "spoiler": "major",
-          "link": null,
-          "dlc": "sea-of-sorrow",
-          "image": "game:pirate-hookshot",
-          "details": null,
-          "areas": [
-            "Undersea",
-            "Bay Fort",
-            "Galleon",
-            "Kelp Forest"
-          ]
-        }
-      ],
-      "tally": {
-        "done": 0,
-        "total": 28
-      }
-    },
-    {
       "id": "sosMaps",
       "title": "Cartes",
       "group": "Sea of Sorrow",
@@ -36919,6 +36888,6 @@
   "warnings": [],
   "tally": {
     "done": 607,
-    "total": 1173
+    "total": 1172
   }
 }

@@ -370,6 +370,14 @@ pub fn act3(pd: &Map<String, Value>) -> bool {
     pd.get("blackThreadWorld").and_then(Value::as_bool) == Some(true)
 }
 
+/// Whether a thing (a journal entry, a boss) can no longer be had: Garmond
+/// and Zaza offer their duel no more once they rest in the Songclave, or
+/// once Garmond has fallen to the black thread.
+pub fn gone(id: &str, pd: &Map<String, Value>) -> bool {
+    let flag = |k: &str| pd.get(k).and_then(Value::as_bool) == Some(true);
+    matches!(id, "journal-Garmond_Zaza" | "garmond_zaza") && (flag("garmondInEnclave") || flag("garmondBlackThreadDefeated"))
+}
+
 /// Whether a save key is one of the journal's entries.
 #[cfg(test)]
 pub fn is_entry(key: &str) -> bool {
@@ -389,4 +397,18 @@ fn areas(e: &E, absent: &[&str]) -> Vec<&'static str> {
     }
     out.retain(|a| !absent.contains(a));
     out
+}
+
+#[cfg(test)]
+mod gone_tests {
+    use super::*;
+
+    #[test]
+    fn garmond_and_zaza_gone_once_in_the_songclave_or_fallen() {
+        let pd = |k: &str| serde_json::json!({ k: true }).as_object().unwrap().clone();
+        assert!(!gone("journal-Garmond_Zaza", &Map::new()));
+        assert!(gone("journal-Garmond_Zaza", &pd("garmondInEnclave")));
+        assert!(gone("garmond_zaza", &pd("garmondBlackThreadDefeated")));
+        assert!(!gone("journal-Garmond", &pd("garmondInEnclave")));
+    }
 }

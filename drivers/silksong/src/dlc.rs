@@ -438,7 +438,8 @@ pub fn sections(
     let (listed, placed) = tracker::sections(tracker(), index, &cx);
     let mut out: Vec<Section> = listed.into_iter().map(|(_, s)| s).collect();
     let gallery = |s: Section| s.gallery();
-    out.push(gallery(Section::new("sosJournal", t("Journal de chasse", "Hunter's Journal"), journal(pd, words, fr, reached))));
+    // Named apart from the base game's, beside which it stands in the bestiary.
+    out.push(gallery(Section::new("sosJournal", t("Journal de chasse · Sea of Sorrow", "Hunter's Journal · Sea of Sorrow"), journal(pd, words, fr, reached))));
     // Fishing: the lures and gear, taken from where they are listed, then the
     // reelbugs by the lure they take.
     let gear_ids: Vec<&str> = LURES.iter().map(|l| l.1).chain(GEAR).collect();
