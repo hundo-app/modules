@@ -1234,6 +1234,7 @@ pub const ENTRANCES: &[(&str, &str)] = &[
     ("Slab_10b", "Slab_10c"),
     ("Organ_01", "Dust_09"),
     ("Room_CrowCourt", "Greymoor_15b"),
+    ("Sprintmaster_Cave", "Bone_East_18b"),
 ];
 
 /// Whether a scene's creatures are there, given whether Act 3 has begun.

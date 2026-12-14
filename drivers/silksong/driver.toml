@@ -3,14 +3,14 @@ api = 3
 [driver]
 id = "silksong"
 name = "Hollow Knight: Silksong"
-version = "0.2.1"
+version = "0.3.0"
 authors = ["Arnaud Michel"]
 license = "GPL-3.0-or-later"
-description = "Complétion 100 %, boss, vœux, reliques, matérium, cartes, bancs, salles visitées, carte de Pharloom ; filtre par acte."
+description = "Complétion 100 %, boss, vœux, reliques, matérium, cartes, bancs, salles visitées, carte de Pharloom ; filtre par acte ; l'extension Sea of Sorrow."
 
 [game]
 steam-app-id = 1030300
-tested-versions = ["1.0.30000"]
+tested-versions = ["1.0.30000", "1.1.33339", "1.1.33404"]
 
 [[locations]]
 platform = "windows"
@@ -23,6 +23,12 @@ path = "{appSupport}/unity.Team Cherry.Hollow Knight Silksong"
 [[locations]]
 platform = "linux"
 path = "{xdgConfig}/unity3d/Team Cherry/Hollow Knight Silksong"
+
+# The expansion an update added for everyone: it can be left out of the count.
+[[dlc]]
+id = "sea-of-sorrow"
+name = "Sea of Sorrow"
+free = true
 
 # One folder per Steam account, then userN.dat as in Hollow Knight.
 [slots]
@@ -42,12 +48,15 @@ skip = ["Main Quest Pins", "Map Markers", "Shade Pos"]
 skip-prefixes = ["Map_Arrow", "Map Arrow", "Compass", "Shade", "Map_Title", "Drop_Shadow"]
 # Benches, lost fleas and quest marks are pins: placed, not drawn.
 pin-sprites = ["pin_", "Pin_", "quest_map_icon"]
+# Islands, a ship, a sunken forest: groups the game shows on their own, all
+# drawn at one spot; their script has this field. Laid out apart.
+isolated-by = "quickMapPosition"
 
 # The game's own names for things (the hunting journal), read from the
 # installed game in the reader's language; the driver decrypts them.
 [texts]
 file = "Hollow Knight Silksong_Data/resources.assets"
-names = ["{lang}_Journal", "{lang}_Map Zones", "{lang}_Tools", "{lang}_UI", "{lang}_Quests", "{lang}_Belltown", "{lang}_Inspect", "{lang}_Titles", "{lang}_Wanderers", "{lang}_Prompts", "{lang}_Fast Travel"]
+names = ["{lang}_Journal", "{lang}_Map Zones", "{lang}_Tools", "{lang}_UI", "{lang}_Quests", "{lang}_Belltown", "{lang}_Inspect", "{lang}_Titles", "{lang}_Wanderers", "{lang}_Prompts", "{lang}_Fast Travel", "{lang}_Bay"]
 
 # Pictures (the hunting journal, tools, crests), drawn by the host from the
 # installed game.
@@ -65,6 +74,9 @@ files = [
     "Hollow Knight Silksong_Data/StreamingAssets/aa/Standalone*/atlases_assets_assets/sprites/_atlases/journal_enemy_icons.spriteatlas.bundle",
     "Hollow Knight Silksong_Data/StreamingAssets/aa/Standalone*/dataassets_assets_assets/dataassets/questsystem/mainquests.bundle",
     "Hollow Knight Silksong_Data/StreamingAssets/aa/Standalone*/dataassets_assets_assets/dataassets/questsystem/types.bundle",
+    # Sea of Sorrow (1.1): the journal's new portraits, and its crest.
+    "Hollow Knight Silksong_Data/StreamingAssets/aa/Standalone*/atlases_assets_assets/sprites/_atlases/journal_enemy_images_patch.spriteatlas.bundle",
+    "Hollow Knight Silksong_Data/StreamingAssets/aa/Standalone*/dataassets_assets_assets/dataassets/tools/crestitems.bundle",
 ]
 
 # Choices offered to the reader, in the menu of the page's list.

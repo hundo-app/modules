@@ -30858,12 +30858,6067 @@
         "done": 78,
         "total": 101
       }
+    },
+    {
+      "id": "sosBosses",
+      "title": "Boss",
+      "group": "Sea of Sorrow",
+      "view": "list",
+      "optional": false,
+      "items": [
+        {
+          "id": "sos-boss-blueblood-whale",
+          "title": "Blueblood Whale",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:blueblood whale",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-boss-blueblood-angel",
+          "title": "Blueblood Angel",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:blueblood angel",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-boss-gull-boss",
+          "title": "Gull Boss",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:gull-boss",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-boss-pirate-boss-kelp",
+          "title": "Pirate Boss Kelp",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:pirate-boss-kelp",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-boss-pirate-boss",
+          "title": "Pirate Boss",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:pirate-boss",
+          "details": null,
+          "areas": []
+        }
+      ],
+      "tally": {
+        "done": 0,
+        "total": 5
+      }
+    },
+    {
+      "id": "sosWishes",
+      "title": "Vœux",
+      "group": "Sea of Sorrow",
+      "view": "list",
+      "optional": false,
+      "items": [
+        {
+          "id": "sos-wish-bay-crest",
+          "title": "Bay Crest",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-wish-bay-final-treasure-pre",
+          "title": "Bay Final Treasure Pre",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:QI_Wayfarer",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-wish-giant-gull-hunt-pre",
+          "title": "Giant Gull Hunt Pre",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:QI_Hunt_Grand",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-wish-courier-bay-access-pre",
+          "title": "Courier Bay Access Pre",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:QI_Wayfarer",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-wish-bay-gull-eggs",
+          "title": "Bay Gull Eggs",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:QI_gather",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-wish-bay-donation-1",
+          "title": "Bay Donation 1",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:QI_donate",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-wish-retrieve-fishing-hooks",
+          "title": "Retrieve Fishing Hooks",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:QI_gather",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-wish-bay-donation-2",
+          "title": "Bay Donation 2",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:QI_donate",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-wish-obtain-lightning-shield",
+          "title": "Obtain Lightning Shield",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:QI_Wayfarer",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-wish-bay-linecaster",
+          "title": "Bay Linecaster",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:QI_catch",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-wish-courier-delivery-bay",
+          "title": "Courier Delivery Bay",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:QI_courier",
+          "details": null,
+          "areas": []
+        }
+      ],
+      "tally": {
+        "done": 0,
+        "total": 11
+      }
+    },
+    {
+      "id": "sosGear",
+      "title": "Emblème et outils",
+      "group": "Sea of Sorrow",
+      "view": "list",
+      "optional": false,
+      "items": [
+        {
+          "id": "sos-tool-treasure-tracker",
+          "title": "Treasure Tracker",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:T_treasuretracker",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-tool-salt-satchel",
+          "title": "Salt Satchel",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:T_saltsatchel",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-tool-deep-pearl",
+          "title": "Deep Pearl",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:T_deeppearl",
+          "details": null,
+          "areas": [
+            "Kelp Forest"
+          ]
+        },
+        {
+          "id": "sos-tool-dustpilo",
+          "title": "Dustpilo",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:T_saltpilo",
+          "details": null,
+          "areas": [
+            "Bay Fort"
+          ]
+        },
+        {
+          "id": "sos-crest-seafarer",
+          "title": "Seafarer",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:Crest_Seafarer",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-crest-seafarer-v2",
+          "title": "Seafarer_v2",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:Crest_Seafarer_lvl2",
+          "details": null,
+          "areas": []
+        }
+      ],
+      "tally": {
+        "done": 0,
+        "total": 6
+      }
+    },
+    {
+      "id": "sosRelics",
+      "title": "Reliques et souvenirs",
+      "group": "Sea of Sorrow",
+      "view": "list",
+      "optional": false,
+      "items": [
+        {
+          "id": "sos-relic-seal-chit-bay-mansion-basement",
+          "title": "Seal Chit Bay Mansion Basement",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:Hornet_icon_0000_R_seal_chit",
+          "details": null,
+          "areas": [
+            "Undersea"
+          ]
+        },
+        {
+          "id": "sos-relic-bone-record-bay-fort",
+          "title": "Bone Record Bay Fort",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:Hornet_icon_0002_R_bone_record",
+          "details": null,
+          "areas": [
+            "Bay Fort"
+          ]
+        },
+        {
+          "id": "sos-relic-psalm-cylinder-bay-kelp-caves",
+          "title": "Psalm Cylinder Bay Kelp Caves",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:Hornet_icon_0000_R_psalm_cylinder",
+          "details": null,
+          "areas": [
+            "Kelp Forest"
+          ]
+        },
+        {
+          "id": "sos-memento-sub-hanging-shells",
+          "title": "Sub Hanging Shells",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:I_sub_hang_shells",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-memento-reelbug-memento",
+          "title": "Reelbug Memento",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:reelbug_memento",
+          "details": null,
+          "areas": []
+        }
+      ],
+      "tally": {
+        "done": 0,
+        "total": 5
+      }
+    },
+    {
+      "id": "sosMaterium",
+      "title": "Matérium",
+      "group": "Sea of Sorrow",
+      "view": "list",
+      "optional": false,
+      "items": [
+        {
+          "id": "sos-materium-bay-gull-egg",
+          "title": "Bay Gull Egg",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:Hornet_icon_bay_egg",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-materium-rosary-pearl",
+          "title": "Rosary Pearl",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:I_rosary_icon_big_pearl",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-materium-salt",
+          "title": "Salt",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:icon_salt_materium",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-materium-groll-plume",
+          "title": "Groll Plume",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:Bay_Groll_Plume",
+          "details": null,
+          "areas": []
+        }
+      ],
+      "tally": {
+        "done": 0,
+        "total": 4
+      }
+    },
+    {
+      "id": "sosItems",
+      "title": "Objets",
+      "group": "Sea of Sorrow",
+      "view": "list",
+      "optional": false,
+      "items": [
+        {
+          "id": "sos-item-bay-tavern-lookout-keepsake",
+          "title": "Bay Tavern Lookout Keepsake",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:Hornet_Extractor_Pins",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-item-bay-island-lab-key",
+          "title": "Bay Island Lab Key",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:Bay_Lab_Key",
+          "details": null,
+          "areas": [
+            "Undersea"
+          ]
+        },
+        {
+          "id": "sos-item-giant-gull-remains",
+          "title": "Giant Gull Remains",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:Bay_Groll_Plume",
+          "details": null,
+          "areas": [
+            "Undersea"
+          ]
+        },
+        {
+          "id": "sos-item-fort-cell-key",
+          "title": "Fort Cell Key",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:I_fort_cell_key",
+          "details": null,
+          "areas": [
+            "Undersea"
+          ]
+        },
+        {
+          "id": "sos-item-bay-wayfinder-stone",
+          "title": "Bay Wayfinder Stone",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:Lodestone_kelptype",
+          "details": null,
+          "areas": [
+            "Kelp Forest"
+          ]
+        },
+        {
+          "id": "sos-item-bay-lightning-shield",
+          "title": "Bay Lightning Shield",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:Bay_lightning_rod",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-item-mansion-bedroom-key",
+          "title": "Mansion Bedroom Key",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:Bay_Mansion_Key",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-item-hornet-house-flag",
+          "title": "Hornet House Flag",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:inventory_hornet_flag",
+          "details": null,
+          "areas": []
+        }
+      ],
+      "tally": {
+        "done": 0,
+        "total": 8
+      }
+    },
+    {
+      "id": "sosShop",
+      "title": "Boutique",
+      "group": "Sea of Sorrow",
+      "view": "list",
+      "optional": false,
+      "items": [
+        {
+          "id": "sos-shop-bay-shopkeeper-stock-0",
+          "title": "",
+          "status": "todo",
+          "progress": null,
+          "hint": "80 chapelets",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:Barnacle_Shop_0001_map_bay",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-shop-bay-shopkeeper-stock-1",
+          "title": "",
+          "status": "todo",
+          "progress": null,
+          "hint": "120 chapelets",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:Barnacle_Shop_0002_map_sea",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-shop-bay-shopkeeper-stock-2",
+          "title": "Treasure Tracker",
+          "status": "todo",
+          "progress": null,
+          "hint": "350 chapelets",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:T_treasuretracker_shop",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-shop-bay-shopkeeper-stock-3",
+          "title": "Crest Socket Unlocker",
+          "status": "todo",
+          "progress": null,
+          "hint": "320 chapelets",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:Barnacle_Shop_0003_memory_locket",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-shop-bay-shopkeeper-stock-4",
+          "title": "Simple Key",
+          "status": "todo",
+          "progress": null,
+          "hint": "660 chapelets",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:Barnacle_Shop_0000_simple_key",
+          "details": null,
+          "areas": []
+        }
+      ],
+      "tally": {
+        "done": 0,
+        "total": 5
+      }
+    },
+    {
+      "id": "sosJournal",
+      "title": "Journal de chasse",
+      "group": "Sea of Sorrow",
+      "view": "gallery",
+      "optional": false,
+      "items": [
+        {
+          "id": "journal-Pirate Cannonball",
+          "title": "Pirate Cannonball",
+          "status": "todo",
+          "progress": {
+            "current": 0,
+            "total": 12
+          },
+          "hint": "Ne compte pas pour compléter le journal",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:pirate-cannonball",
+          "details": null,
+          "areas": [
+            "Undersea",
+            "Galleon",
+            "Bay Fort"
+          ]
+        },
+        {
+          "id": "journal-Pirate Crab",
+          "title": "Pirate Crab",
+          "status": "todo",
+          "progress": {
+            "current": 0,
+            "total": 12
+          },
+          "hint": "Ne compte pas pour compléter le journal",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:pirate-crab",
+          "details": null,
+          "areas": [
+            "Bay Fort",
+            "Undersea",
+            "Galleon",
+            "Kelp Forest"
+          ]
+        },
+        {
+          "id": "journal-Saltspore",
+          "title": "Saltspore",
+          "status": "todo",
+          "progress": {
+            "current": 0,
+            "total": 30
+          },
+          "hint": "Ne compte pas pour compléter le journal",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:saltspore",
+          "details": null,
+          "areas": [
+            "Pharloom Bay",
+            "Undersea",
+            "Bay Fort"
+          ]
+        },
+        {
+          "id": "journal-Jelly Giant",
+          "title": "Jelly Giant",
+          "status": "todo",
+          "progress": {
+            "current": 0,
+            "total": 4
+          },
+          "hint": "Ne compte pas pour compléter le journal",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:jelly_giant",
+          "details": null,
+          "areas": [
+            "Kelp Forest"
+          ]
+        },
+        {
+          "id": "journal-Woodtock Small",
+          "title": "Woodtock Small",
+          "status": "todo",
+          "progress": {
+            "current": 0,
+            "total": 8
+          },
+          "hint": "Ne compte pas pour compléter le journal",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:woodtock-small",
+          "details": null,
+          "areas": [
+            "Undersea",
+            "BlueIsland"
+          ]
+        },
+        {
+          "id": "journal-Prawn",
+          "title": "Prawn",
+          "status": "todo",
+          "progress": {
+            "current": 0,
+            "total": 12
+          },
+          "hint": "Ne compte pas pour compléter le journal",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:prawn",
+          "details": null,
+          "areas": [
+            "Bay Fort",
+            "Undersea",
+            "Pharloom Bay"
+          ]
+        },
+        {
+          "id": "journal-Clam Goomba",
+          "title": "Clam Goomba",
+          "status": "todo",
+          "progress": {
+            "current": 0,
+            "total": 8
+          },
+          "hint": "Ne compte pas pour compléter le journal",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:clam_goomba",
+          "details": null,
+          "areas": [
+            "Undersea",
+            "Kelp Forest"
+          ]
+        },
+        {
+          "id": "journal-Catcher",
+          "title": "Catcher",
+          "status": "todo",
+          "progress": {
+            "current": 0,
+            "total": 12
+          },
+          "hint": "Ne compte pas pour compléter le journal",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:catcher",
+          "details": null,
+          "areas": [
+            "Undersea"
+          ]
+        },
+        {
+          "id": "journal-Pirate Huge",
+          "title": "Pirate Huge",
+          "status": "todo",
+          "progress": {
+            "current": 0,
+            "total": 2
+          },
+          "hint": "Ne compte pas pour compléter le journal",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:pirate-huge",
+          "details": null,
+          "areas": [
+            "Undersea",
+            "Bay Fort"
+          ]
+        },
+        {
+          "id": "journal-Clam Air",
+          "title": "Clam Air",
+          "status": "todo",
+          "progress": {
+            "current": 0,
+            "total": 8
+          },
+          "hint": "Ne compte pas pour compléter le journal",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:clam_air",
+          "details": null,
+          "areas": [
+            "Undersea"
+          ]
+        },
+        {
+          "id": "journal-Squid",
+          "title": "Squid",
+          "status": "todo",
+          "progress": {
+            "current": 0,
+            "total": 10
+          },
+          "hint": "Ne compte pas pour compléter le journal",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:squid",
+          "details": null,
+          "areas": [
+            "Undersea",
+            "Bay Fort",
+            "Pharloom Bay"
+          ]
+        },
+        {
+          "id": "journal-Blueblood Whale",
+          "title": "Blueblood Whale",
+          "status": "todo",
+          "progress": {
+            "current": 0,
+            "total": 1
+          },
+          "hint": "Ne compte pas pour compléter le journal",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:blueblood whale",
+          "details": null,
+          "areas": [
+            "BlueIsland"
+          ]
+        },
+        {
+          "id": "journal-Blueblood Angel",
+          "title": "Blueblood Angel",
+          "status": "todo",
+          "progress": {
+            "current": 0,
+            "total": 1
+          },
+          "hint": "Ne compte pas pour compléter le journal",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:blueblood angel",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "journal-Catcher Fly",
+          "title": "Catcher Fly",
+          "status": "todo",
+          "progress": {
+            "current": 0,
+            "total": 8
+          },
+          "hint": "Ne compte pas pour compléter le journal",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:catcher-fly",
+          "details": null,
+          "areas": [
+            "Undersea"
+          ]
+        },
+        {
+          "id": "journal-Squid Blueblood",
+          "title": "Squid Blueblood",
+          "status": "todo",
+          "progress": {
+            "current": 0,
+            "total": 8
+          },
+          "hint": "Ne compte pas pour compléter le journal",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:squid-blueblood",
+          "details": null,
+          "areas": [
+            "Undersea"
+          ]
+        },
+        {
+          "id": "journal-Pirate Hookfly",
+          "title": "Pirate Hookfly",
+          "status": "todo",
+          "progress": {
+            "current": 0,
+            "total": 15
+          },
+          "hint": "Ne compte pas pour compléter le journal",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:pirate-hookfly",
+          "details": null,
+          "areas": [
+            "Undersea",
+            "Bay Fort",
+            "Kelp Forest",
+            "Galleon"
+          ]
+        },
+        {
+          "id": "journal-Catcher Long",
+          "title": "Catcher Long",
+          "status": "todo",
+          "progress": {
+            "current": 0,
+            "total": 10
+          },
+          "hint": "Ne compte pas pour compléter le journal",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:catcher-long",
+          "details": null,
+          "areas": [
+            "Undersea"
+          ]
+        },
+        {
+          "id": "journal-Gull Small",
+          "title": "Gull Small",
+          "status": "todo",
+          "progress": {
+            "current": 0,
+            "total": 25
+          },
+          "hint": "Ne compte pas pour compléter le journal",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:gull-small",
+          "details": null,
+          "areas": [
+            "Pharloom Bay",
+            "Bay Fort",
+            "Undersea"
+          ]
+        },
+        {
+          "id": "journal-Gull Boss",
+          "title": "Gull Boss",
+          "status": "todo",
+          "progress": {
+            "current": 0,
+            "total": 1
+          },
+          "hint": "Ne compte pas pour compléter le journal",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:gull-boss",
+          "details": null,
+          "areas": [
+            "Undersea"
+          ]
+        },
+        {
+          "id": "journal-Pirate Boss Kelp",
+          "title": "Pirate Boss Kelp",
+          "status": "todo",
+          "progress": {
+            "current": 0,
+            "total": 1
+          },
+          "hint": "Ne compte pas pour compléter le journal",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:pirate-boss-kelp",
+          "details": null,
+          "areas": [
+            "Kelp Forest"
+          ]
+        },
+        {
+          "id": "journal-Gull Mid",
+          "title": "Gull Mid",
+          "status": "todo",
+          "progress": {
+            "current": 0,
+            "total": 10
+          },
+          "hint": "Ne compte pas pour compléter le journal",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:gull-mid",
+          "details": null,
+          "areas": [
+            "Pharloom Bay",
+            "Undersea",
+            "Bay Fort"
+          ]
+        },
+        {
+          "id": "journal-Pirate Fly",
+          "title": "Pirate Fly",
+          "status": "todo",
+          "progress": {
+            "current": 0,
+            "total": 32
+          },
+          "hint": "Ne compte pas pour compléter le journal",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:pirate-fly",
+          "details": null,
+          "areas": [
+            "Undersea",
+            "Bay Fort",
+            "Kelp Forest",
+            "Galleon"
+          ]
+        },
+        {
+          "id": "journal-Woodtock Large",
+          "title": "Woodtock Large",
+          "status": "todo",
+          "progress": {
+            "current": 0,
+            "total": 6
+          },
+          "hint": "Ne compte pas pour compléter le journal",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:woodtock-large",
+          "details": null,
+          "areas": [
+            "Undersea",
+            "BlueIsland"
+          ]
+        },
+        {
+          "id": "journal-Flying Reelbug",
+          "title": "Flying Reelbug",
+          "status": "todo",
+          "progress": {
+            "current": 0,
+            "total": 40
+          },
+          "hint": "Ne compte pas pour compléter le journal",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:flying_reelbug",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "journal-Jelly Tiny",
+          "title": "Jelly Tiny",
+          "status": "todo",
+          "progress": {
+            "current": 0,
+            "total": 40
+          },
+          "hint": "Ne compte pas pour compléter le journal",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:jelly_tiny",
+          "details": null,
+          "areas": [
+            "Kelp Forest"
+          ]
+        },
+        {
+          "id": "journal-Prawn Kelp",
+          "title": "Prawn Kelp",
+          "status": "todo",
+          "progress": {
+            "current": 0,
+            "total": 10
+          },
+          "hint": "Ne compte pas pour compléter le journal",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:prawn_kelp",
+          "details": null,
+          "areas": [
+            "Kelp Forest"
+          ]
+        },
+        {
+          "id": "journal-Pirate Boss",
+          "title": "Pirate Boss",
+          "status": "todo",
+          "progress": {
+            "current": 0,
+            "total": 1
+          },
+          "hint": "Ne compte pas pour compléter le journal",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:pirate-boss",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "journal-Pirate Hookshot",
+          "title": "Pirate Hookshot",
+          "status": "todo",
+          "progress": {
+            "current": 0,
+            "total": 32
+          },
+          "hint": "Ne compte pas pour compléter le journal",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:pirate-hookshot",
+          "details": null,
+          "areas": [
+            "Undersea",
+            "Bay Fort",
+            "Galleon",
+            "Kelp Forest"
+          ]
+        }
+      ],
+      "tally": {
+        "done": 0,
+        "total": 28
+      }
+    },
+    {
+      "id": "sosMaps",
+      "title": "Cartes",
+      "group": "Sea of Sorrow",
+      "view": "list",
+      "optional": false,
+      "items": [
+        {
+          "id": "sos-flag-hasbaykelpforestmap",
+          "title": "Bay Kelp Cave Map",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:Barnacle_Shop_0001_map_kelp_cave",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-flag-hasbaygalleonmap",
+          "title": "BayGalleonMap",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:Barnacle_Shop_0001_map_dauntilus",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-flag-hasbayfortmap",
+          "title": "Bay Fort Map",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:Barnacle_Shop_0001_map_fort",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-flag-hasblueislandmap",
+          "title": "Blue Island Map",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:Shop_map_icon_bay_island_lab",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-flag-hasbayseamap",
+          "title": "Bay Undersea Map",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:I_quill_and_map",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-flag-hasbaytownmap",
+          "title": "Bay Town Map",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:I_quill_and_map",
+          "details": null,
+          "areas": []
+        }
+      ],
+      "tally": {
+        "done": 0,
+        "total": 6
+      }
+    },
+    {
+      "id": "sosPlaces",
+      "title": "Lieux",
+      "group": "Sea of Sorrow",
+      "view": "list",
+      "optional": false,
+      "items": [
+        {
+          "id": "sos-place-bay_location_town",
+          "title": "Pharloom Bay",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-place-bay_location_twins",
+          "title": "Twin Isles",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-place-bay_location_clam",
+          "title": "Clambite Cove",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-place-bay_location_tavern",
+          "title": "The Salty Shell",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-place-bay_location_reef",
+          "title": "Sharpshoal Reef",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-place-bay_location_raft",
+          "title": "Reelers’ Raft",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-place-bay_location_fort",
+          "title": "Scourer’s Fort",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-place-bay_location_blueisland",
+          "title": "Gamorga",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-place-bay_location_mansion",
+          "title": "Saltbreak Manor",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-place-bay_location_pillars",
+          "title": "The Pillars",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-place-bay_location_deepcave",
+          "title": "Drowned Depths",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-place-bay_location_armada",
+          "title": "Hatchery Rock",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": []
+        }
+      ],
+      "tally": {
+        "done": 0,
+        "total": 12
+      }
+    },
+    {
+      "id": "sosRooms",
+      "title": "Salles visitées",
+      "group": "Sea of Sorrow",
+      "view": "list",
+      "optional": false,
+      "items": [
+        {
+          "id": "area-pharloom_bay",
+          "title": "Pharloom Bay",
+          "status": "todo",
+          "progress": {
+            "current": 0,
+            "total": 9
+          },
+          "hint": "Passages secrets : 0 / 3",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Pharloom Bay"
+          ]
+        },
+        {
+          "id": "area-bay_fort",
+          "title": "Bay Fort",
+          "status": "todo",
+          "progress": {
+            "current": 0,
+            "total": 18
+          },
+          "hint": "Passages secrets : 0 / 3",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Bay Fort"
+          ]
+        },
+        {
+          "id": "area-undersea",
+          "title": "Undersea",
+          "status": "todo",
+          "progress": {
+            "current": 0,
+            "total": 17
+          },
+          "hint": "Passages secrets : 0 / 21",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Undersea"
+          ]
+        },
+        {
+          "id": "area-kelp_forest",
+          "title": "Kelp Forest",
+          "status": "todo",
+          "progress": {
+            "current": 0,
+            "total": 13
+          },
+          "hint": "Passages secrets : 0 / 6",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Kelp Forest"
+          ]
+        },
+        {
+          "id": "area-galleon",
+          "title": "Galleon",
+          "status": "todo",
+          "progress": {
+            "current": 0,
+            "total": 9
+          },
+          "hint": "Passages secrets : 0 / 21",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Galleon"
+          ]
+        },
+        {
+          "id": "area-blueisland",
+          "title": "BlueIsland",
+          "status": "todo",
+          "progress": {
+            "current": 0,
+            "total": 3
+          },
+          "hint": "Passages secrets : 0 / 2",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "BlueIsland"
+          ]
+        }
+      ],
+      "tally": {
+        "done": 0,
+        "total": 6
+      }
+    },
+    {
+      "id": "sosRoomsAll",
+      "title": "Salles, une par une",
+      "group": "Sea of Sorrow",
+      "view": "list",
+      "optional": true,
+      "items": [
+        {
+          "id": "room-Bay_01",
+          "title": "Pharloom Bay · Bay_01",
+          "status": "todo",
+          "progress": null,
+          "hint": "Passages secrets : 0 / 1",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Pharloom Bay"
+          ]
+        },
+        {
+          "id": "room-Bay_02",
+          "title": "Pharloom Bay · Bay_02",
+          "status": "todo",
+          "progress": null,
+          "hint": "Passages secrets : 0 / 2",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Pharloom Bay"
+          ]
+        },
+        {
+          "id": "room-Bay_03",
+          "title": "Pharloom Bay · Bay_03",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Pharloom Bay"
+          ]
+        },
+        {
+          "id": "room-Bay_04",
+          "title": "Pharloom Bay · Bay_04",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Pharloom Bay"
+          ]
+        },
+        {
+          "id": "room-Bay_06",
+          "title": "Pharloom Bay · Bay_06",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Pharloom Bay"
+          ]
+        },
+        {
+          "id": "room-Bay_House",
+          "title": "Pharloom Bay · Bay_House",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Pharloom Bay"
+          ]
+        },
+        {
+          "id": "room-Bay_Pirate_Intro",
+          "title": "Pharloom Bay · Bay_Pirate_Intro",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Pharloom Bay"
+          ]
+        },
+        {
+          "id": "room-Bay_Ship_Escape",
+          "title": "Pharloom Bay · Bay_Ship_Escape",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Pharloom Bay"
+          ]
+        },
+        {
+          "id": "room-Bay_Shop",
+          "title": "Pharloom Bay · Bay_Shop",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Pharloom Bay"
+          ]
+        },
+        {
+          "id": "room-Bay_Fort_01",
+          "title": "Bay Fort · Bay_Fort_01",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Bay Fort"
+          ]
+        },
+        {
+          "id": "room-Bay_Fort_01b",
+          "title": "Bay Fort · Bay_Fort_01b",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Bay Fort"
+          ]
+        },
+        {
+          "id": "room-Bay_Fort_02",
+          "title": "Bay Fort · Bay_Fort_02",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Bay Fort"
+          ]
+        },
+        {
+          "id": "room-Bay_Fort_03",
+          "title": "Bay Fort · Bay_Fort_03",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Bay Fort"
+          ]
+        },
+        {
+          "id": "room-Bay_Fort_04",
+          "title": "Bay Fort · Bay_Fort_04",
+          "status": "todo",
+          "progress": null,
+          "hint": "Passages secrets : 0 / 1",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Bay Fort"
+          ]
+        },
+        {
+          "id": "room-Bay_Fort_05",
+          "title": "Bay Fort · Bay_Fort_05",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Bay Fort"
+          ]
+        },
+        {
+          "id": "room-Bay_Fort_06",
+          "title": "Bay Fort · Bay_Fort_06",
+          "status": "todo",
+          "progress": null,
+          "hint": "Passages secrets : 0 / 1",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Bay Fort"
+          ]
+        },
+        {
+          "id": "room-Bay_Fort_07",
+          "title": "Bay Fort · Bay_Fort_07",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Bay Fort"
+          ]
+        },
+        {
+          "id": "room-Bay_Fort_08",
+          "title": "Bay Fort · Bay_Fort_08",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Bay Fort"
+          ]
+        },
+        {
+          "id": "room-Bay_Fort_08b",
+          "title": "Bay Fort · Bay_Fort_08b",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Bay Fort"
+          ]
+        },
+        {
+          "id": "room-Bay_Fort_09",
+          "title": "Bay Fort · Bay_Fort_09",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Bay Fort"
+          ]
+        },
+        {
+          "id": "room-Bay_Fort_10",
+          "title": "Bay Fort · Bay_Fort_10",
+          "status": "todo",
+          "progress": null,
+          "hint": "Passages secrets : 0 / 1",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Bay Fort"
+          ]
+        },
+        {
+          "id": "room-Bay_Fort_11",
+          "title": "Bay Fort · Bay_Fort_11",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Bay Fort"
+          ]
+        },
+        {
+          "id": "room-Bay_Fort_12",
+          "title": "Bay Fort · Bay_Fort_12",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Bay Fort"
+          ]
+        },
+        {
+          "id": "room-Bay_Fort_13",
+          "title": "Bay Fort · Bay_Fort_13",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Bay Fort"
+          ]
+        },
+        {
+          "id": "room-Bay_Fort_14",
+          "title": "Bay Fort · Bay_Fort_14",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Bay Fort"
+          ]
+        },
+        {
+          "id": "room-Bay_Fort_15",
+          "title": "Bay Fort · Bay_Fort_15",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Bay Fort"
+          ]
+        },
+        {
+          "id": "room-Bay_Fort_Sub",
+          "title": "Bay Fort · Bay_Fort_Sub",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Bay Fort"
+          ]
+        },
+        {
+          "id": "room-Bay_Armada",
+          "title": "Undersea · Bay_Armada",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Undersea"
+          ]
+        },
+        {
+          "id": "room-Bay_Island",
+          "title": "Undersea · Bay_Island",
+          "status": "todo",
+          "progress": null,
+          "hint": "Passages secrets : 0 / 6",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Undersea"
+          ]
+        },
+        {
+          "id": "room-Bay_Island_Clam",
+          "title": "Undersea · Bay_Island_Clam",
+          "status": "todo",
+          "progress": null,
+          "hint": "Passages secrets : 0 / 4",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Undersea"
+          ]
+        },
+        {
+          "id": "room-Bay_Island_Lab",
+          "title": "Undersea · Bay_Island_Lab",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Undersea"
+          ]
+        },
+        {
+          "id": "room-Bay_Island_Pillars",
+          "title": "Undersea · Bay_Island_Pillars",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Undersea"
+          ]
+        },
+        {
+          "id": "room-Bay_Island_Tavern",
+          "title": "Undersea · Bay_Island_Tavern",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Undersea"
+          ]
+        },
+        {
+          "id": "room-Bay_Island_Tavern_Interior",
+          "title": "Undersea · Bay_Island_Tavern_Interior",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Undersea"
+          ]
+        },
+        {
+          "id": "room-Bay_Island_Test",
+          "title": "Undersea · Bay_Island_Test",
+          "status": "todo",
+          "progress": null,
+          "hint": "Passages secrets : 0 / 1",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Undersea"
+          ]
+        },
+        {
+          "id": "room-Bay_Island_Twins",
+          "title": "Undersea · Bay_Island_Twins",
+          "status": "todo",
+          "progress": null,
+          "hint": "Passages secrets : 0 / 2",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Undersea"
+          ]
+        },
+        {
+          "id": "room-Bay_Mansion",
+          "title": "Undersea · Bay_Mansion",
+          "status": "todo",
+          "progress": null,
+          "hint": "Passages secrets : 0 / 3",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Undersea"
+          ]
+        },
+        {
+          "id": "room-Bay_Mansion_Basement",
+          "title": "Undersea · Bay_Mansion_Basement",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Undersea"
+          ]
+        },
+        {
+          "id": "room-Bay_Mansion_Interior",
+          "title": "Undersea · Bay_Mansion_Interior",
+          "status": "todo",
+          "progress": null,
+          "hint": "Passages secrets : 0 / 3",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Undersea"
+          ]
+        },
+        {
+          "id": "room-Bay_Mansion_Interior_top",
+          "title": "Undersea · Bay_Mansion_Interior_top",
+          "status": "todo",
+          "progress": null,
+          "hint": "Passages secrets : 0 / 2",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Undersea"
+          ]
+        },
+        {
+          "id": "room-Bay_Open_Sea",
+          "title": "Undersea · Bay_Open_Sea",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Undersea"
+          ]
+        },
+        {
+          "id": "room-Bay_Raft",
+          "title": "Undersea · Bay_Raft",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Undersea"
+          ]
+        },
+        {
+          "id": "room-Bay_Submersible",
+          "title": "Undersea · Bay_Submersible",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Undersea"
+          ]
+        },
+        {
+          "id": "room-Bay_Treasure_Island",
+          "title": "Undersea · Bay_Treasure_Island",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Undersea"
+          ]
+        },
+        {
+          "id": "room-Bay_Cave_01",
+          "title": "Kelp Forest · Bay_Cave_01",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Kelp Forest"
+          ]
+        },
+        {
+          "id": "room-Bay_Cave_02",
+          "title": "Kelp Forest · Bay_Cave_02",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Kelp Forest"
+          ]
+        },
+        {
+          "id": "room-Bay_Cave_03",
+          "title": "Kelp Forest · Bay_Cave_03",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Kelp Forest"
+          ]
+        },
+        {
+          "id": "room-Bay_Cave_04",
+          "title": "Kelp Forest · Bay_Cave_04",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Kelp Forest"
+          ]
+        },
+        {
+          "id": "room-Bay_Cave_05",
+          "title": "Kelp Forest · Bay_Cave_05",
+          "status": "todo",
+          "progress": null,
+          "hint": "Passages secrets : 0 / 4",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Kelp Forest"
+          ]
+        },
+        {
+          "id": "room-Bay_Cave_06",
+          "title": "Kelp Forest · Bay_Cave_06",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Kelp Forest"
+          ]
+        },
+        {
+          "id": "room-Bay_Cave_07",
+          "title": "Kelp Forest · Bay_Cave_07",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Kelp Forest"
+          ]
+        },
+        {
+          "id": "room-Bay_Cave_08",
+          "title": "Kelp Forest · Bay_Cave_08",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Kelp Forest"
+          ]
+        },
+        {
+          "id": "room-Bay_Cave_09",
+          "title": "Kelp Forest · Bay_Cave_09",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Kelp Forest"
+          ]
+        },
+        {
+          "id": "room-Bay_Cave_10",
+          "title": "Kelp Forest · Bay_Cave_10",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Kelp Forest"
+          ]
+        },
+        {
+          "id": "room-Bay_Cave_11",
+          "title": "Kelp Forest · Bay_Cave_11",
+          "status": "todo",
+          "progress": null,
+          "hint": "Passages secrets : 0 / 1",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Kelp Forest"
+          ]
+        },
+        {
+          "id": "room-Bay_Cave_12",
+          "title": "Kelp Forest · Bay_Cave_12",
+          "status": "todo",
+          "progress": null,
+          "hint": "Passages secrets : 0 / 1",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Kelp Forest"
+          ]
+        },
+        {
+          "id": "room-Bay_Cave_Sub",
+          "title": "Kelp Forest · Bay_Cave_Sub",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Kelp Forest"
+          ]
+        },
+        {
+          "id": "room-Bay_Ship_01",
+          "title": "Galleon · Bay_Ship_01",
+          "status": "todo",
+          "progress": null,
+          "hint": "Passages secrets : 0 / 3",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Galleon"
+          ]
+        },
+        {
+          "id": "room-Bay_Ship_02",
+          "title": "Galleon · Bay_Ship_02",
+          "status": "todo",
+          "progress": null,
+          "hint": "Passages secrets : 0 / 5",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Galleon"
+          ]
+        },
+        {
+          "id": "room-Bay_Ship_03",
+          "title": "Galleon · Bay_Ship_03",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Galleon"
+          ]
+        },
+        {
+          "id": "room-Bay_Ship_04",
+          "title": "Galleon · Bay_Ship_04",
+          "status": "todo",
+          "progress": null,
+          "hint": "Passages secrets : 0 / 1",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Galleon"
+          ]
+        },
+        {
+          "id": "room-Bay_Ship_05",
+          "title": "Galleon · Bay_Ship_05",
+          "status": "todo",
+          "progress": null,
+          "hint": "Passages secrets : 0 / 3",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Galleon"
+          ]
+        },
+        {
+          "id": "room-Bay_Ship_06",
+          "title": "Galleon · Bay_Ship_06",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Galleon"
+          ]
+        },
+        {
+          "id": "room-Bay_Ship_07",
+          "title": "Galleon · Bay_Ship_07",
+          "status": "todo",
+          "progress": null,
+          "hint": "Passages secrets : 0 / 2",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Galleon"
+          ]
+        },
+        {
+          "id": "room-Bay_Ship_08",
+          "title": "Galleon · Bay_Ship_08",
+          "status": "todo",
+          "progress": null,
+          "hint": "Passages secrets : 0 / 7",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Galleon"
+          ]
+        },
+        {
+          "id": "room-Bay_Ship_09",
+          "title": "Galleon · Bay_Ship_09",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Galleon"
+          ]
+        },
+        {
+          "id": "room-Bay_Island_Basement",
+          "title": "BlueIsland · Bay_Island_Basement",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "BlueIsland"
+          ]
+        },
+        {
+          "id": "room-Bay_Island_Basement_03",
+          "title": "BlueIsland · Bay_Island_Basement_03",
+          "status": "todo",
+          "progress": null,
+          "hint": "Passages secrets : 0 / 2",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "BlueIsland"
+          ]
+        },
+        {
+          "id": "room-Bay_Island_Basement_boss",
+          "title": "BlueIsland · Bay_Island_Basement_boss",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "BlueIsland"
+          ]
+        }
+      ],
+      "tally": {
+        "done": 0,
+        "total": 69
+      }
+    },
+    {
+      "id": "sosBenches",
+      "title": "Bancs",
+      "group": "Sea of Sorrow",
+      "view": "list",
+      "optional": false,
+      "items": [
+        {
+          "id": "sos-bench-bay_01-1",
+          "title": "Banc · Pharloom Bay 1",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:pin_bench",
+          "details": null,
+          "areas": [
+            "Pharloom Bay"
+          ]
+        },
+        {
+          "id": "sos-bench-bay_cave_07-1",
+          "title": "Banc · Kelp Forest 1",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:pin_bench",
+          "details": null,
+          "areas": [
+            "Kelp Forest"
+          ]
+        },
+        {
+          "id": "sos-bench-bay_cave_11-1",
+          "title": "Banc · Kelp Forest 2",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:pin_bench",
+          "details": null,
+          "areas": [
+            "Kelp Forest"
+          ]
+        },
+        {
+          "id": "sos-bench-bay_cave_sub-1",
+          "title": "Banc · Kelp Forest 3",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:pin_bench",
+          "details": null,
+          "areas": [
+            "Kelp Forest"
+          ]
+        },
+        {
+          "id": "sos-bench-bay_fort_01-1",
+          "title": "Banc · Bay Fort 1",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:pin_bench",
+          "details": null,
+          "areas": [
+            "Bay Fort"
+          ]
+        },
+        {
+          "id": "sos-bench-bay_fort_01b-1",
+          "title": "Banc · Bay Fort 2",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:pin_bench",
+          "details": null,
+          "areas": [
+            "Bay Fort"
+          ]
+        },
+        {
+          "id": "sos-bench-bay_fort_12-1",
+          "title": "Banc · Bay Fort 3",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:pin_bench",
+          "details": null,
+          "areas": [
+            "Bay Fort"
+          ]
+        },
+        {
+          "id": "sos-bench-bay_fort_14-1",
+          "title": "Banc · Bay Fort 4",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:pin_bench",
+          "details": null,
+          "areas": [
+            "Bay Fort"
+          ]
+        },
+        {
+          "id": "sos-bench-bay_house-1",
+          "title": "Banc · Pharloom Bay 2",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:pin_bench",
+          "details": null,
+          "areas": [
+            "Pharloom Bay"
+          ]
+        },
+        {
+          "id": "sos-bench-bay_island-1",
+          "title": "Banc · Undersea 1",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:pin_bench",
+          "details": null,
+          "areas": [
+            "Undersea"
+          ]
+        },
+        {
+          "id": "sos-bench-bay_island_basement-1",
+          "title": "Banc · BlueIsland 1",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:pin_bench",
+          "details": null,
+          "areas": [
+            "BlueIsland"
+          ]
+        },
+        {
+          "id": "sos-bench-bay_island_clam-1",
+          "title": "Banc · Undersea 2",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:pin_bench",
+          "details": null,
+          "areas": [
+            "Undersea"
+          ]
+        },
+        {
+          "id": "sos-bench-bay_island_pillars-1",
+          "title": "Banc · Undersea 3",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:pin_bench",
+          "details": null,
+          "areas": [
+            "Undersea"
+          ]
+        },
+        {
+          "id": "sos-bench-bay_island_tavern-1",
+          "title": "Banc · Undersea 4",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:pin_bench",
+          "details": null,
+          "areas": [
+            "Undersea"
+          ]
+        },
+        {
+          "id": "sos-bench-bay_island_tavern_interior-1",
+          "title": "Banc · Undersea 5",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:pin_bench",
+          "details": null,
+          "areas": [
+            "Undersea"
+          ]
+        },
+        {
+          "id": "sos-bench-bay_island_test-1",
+          "title": "Banc · Undersea 6",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:pin_bench",
+          "details": null,
+          "areas": [
+            "Undersea"
+          ]
+        },
+        {
+          "id": "sos-bench-bay_island_twins-1",
+          "title": "Banc · Undersea 7",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:pin_bench",
+          "details": null,
+          "areas": [
+            "Undersea"
+          ]
+        },
+        {
+          "id": "sos-bench-bay_mansion-1",
+          "title": "Banc · Undersea 8",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:pin_bench",
+          "details": null,
+          "areas": [
+            "Undersea"
+          ]
+        },
+        {
+          "id": "sos-bench-bay_mansion_interior_top-1",
+          "title": "Banc · Undersea 9",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:pin_bench",
+          "details": null,
+          "areas": [
+            "Undersea"
+          ]
+        },
+        {
+          "id": "sos-bench-bay_open_sea-1",
+          "title": "Banc · Undersea 10",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:pin_bench",
+          "details": null,
+          "areas": [
+            "Undersea"
+          ]
+        },
+        {
+          "id": "sos-bench-bay_raft-1",
+          "title": "Banc · Undersea 11",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:pin_bench",
+          "details": null,
+          "areas": [
+            "Undersea"
+          ]
+        },
+        {
+          "id": "sos-bench-bay_ship_01-1",
+          "title": "Banc · Galleon 1",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:pin_bench",
+          "details": null,
+          "areas": [
+            "Galleon"
+          ]
+        },
+        {
+          "id": "sos-bench-bay_ship_09-1",
+          "title": "Banc · Galleon 2",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:pin_bench",
+          "details": null,
+          "areas": [
+            "Galleon"
+          ]
+        },
+        {
+          "id": "sos-bench-bay_submersible-1",
+          "title": "Banc · Undersea 12",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:pin_bench",
+          "details": null,
+          "areas": [
+            "Undersea"
+          ]
+        },
+        {
+          "id": "sos-bench-bay_treasure_island-1",
+          "title": "Banc · Undersea 13",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:pin_bench",
+          "details": null,
+          "areas": [
+            "Undersea"
+          ]
+        }
+      ],
+      "tally": {
+        "done": 0,
+        "total": 25
+      }
+    },
+    {
+      "id": "sosGround",
+      "title": "Objets au sol",
+      "group": "Sea of Sorrow",
+      "view": "list",
+      "optional": false,
+      "items": [
+        {
+          "id": "pick-Bay_02-Collectable Item Pickup",
+          "title": "Rosary Set Medium · Pharloom Bay",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": "Pharloom Bay",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:I_rosary_necklace_0000_3",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "pick-Bay_02-Collectable Item Pickup Egg (2)",
+          "title": "Bay Gull Egg · Pharloom Bay",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": "Pharloom Bay",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:Hornet_icon_bay_egg",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "pick-Bay_02-Collectable Item Pickup Egg (5)",
+          "title": "Bay Gull Egg · Pharloom Bay",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": "Pharloom Bay",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:Hornet_icon_bay_egg",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "pick-Bay_02-Collectable Item Pickup Egg (3)",
+          "title": "Bay Gull Egg · Pharloom Bay",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": "Pharloom Bay",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:Hornet_icon_bay_egg",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "pick-Bay_02-Collectable Item Pickup Egg (4)",
+          "title": "Bay Gull Egg · Pharloom Bay",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": "Pharloom Bay",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:Hornet_icon_bay_egg",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "pick-Bay_02-Collectable Item Pickup Egg",
+          "title": "Bay Gull Egg · Pharloom Bay",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": "Pharloom Bay",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:Hornet_icon_bay_egg",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "pick-Bay_02-Collectable Item Pickup Egg (1)",
+          "title": "Bay Gull Egg · Pharloom Bay",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": "Pharloom Bay",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:Hornet_icon_bay_egg",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "pick-Bay_06-Collectable Item Pickup",
+          "title": "Fishing Hook · Pharloom Bay",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": "Pharloom Bay",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:reelbug_lure",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "pick-Bay_Cave_05-Collectable Item Pickup",
+          "title": "Rosary Set Huge Pearl · Kelp Forest",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": "Kelp Forest",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "pick-Bay_Cave_07-Collectable Item Pickup Snag",
+          "title": "Psalm Cylinder Bay Kelp Caves · Kelp Forest",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": "Kelp Forest",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:Hornet_icon_0000_R_psalm_cylinder",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "pick-Bay_Cave_10-Pickup Return",
+          "title": "Deep Pearl · Kelp Forest",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": "Kelp Forest",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:T_deeppearl",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "pick-Bay_Cave_11-Collectable Item Pickup Return",
+          "title": "Bay Wayfinder Stone · Kelp Forest",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": "Kelp Forest",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:Lodestone_kelptype",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "pick-Bay_Fort_07-Collectable Item Pickup",
+          "title": "Bone Record Bay Fort · Bay Fort",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": "Bay Fort",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:Hornet_icon_0002_R_bone_record",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "pick-Bay_Fort_07-BayFortMemoryLocket",
+          "title": "Crest Socket Unlocker · Bay Fort",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": "Bay Fort",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:Charm_Notch",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "pick-Bay_Fort_10-Collectable Item Pickup",
+          "title": "Shard Pouch · Bay Fort",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": "Bay Fort",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:Hornet_Tool_Metal_Pouch",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "pick-Bay_Fort_11-Collectable Item Pickup",
+          "title": "Dustpilo · Bay Fort",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": "Bay Fort",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:T_saltpilo",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "pick-Bay_Fort_Sub-BayFortMemoryLocket",
+          "title": "Crest Socket Unlocker · Bay Fort",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": "Bay Fort",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:Charm_Notch",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "pick-Bay_Island-Collectable Item Pickup",
+          "title": "Rosary Set Small · Undersea",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": "Undersea",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:I_rosary_necklace_0002_1",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "pick-Bay_Island_Clam-Collectable Item Pickup",
+          "title": "Fishing Hook · Undersea",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": "Undersea",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:reelbug_lure",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "pick-Bay_Island_Lab-Collectable Item Pickup",
+          "title": "Bay Island Lab Key · Undersea",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": "Undersea",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:Bay_Lab_Key",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "pick-Bay_Island_Pillars-Collectable Item Pickup",
+          "title": "Giant Gull Remains · Undersea",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": "Undersea",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:Bay_Groll_Plume",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "pick-Bay_Island_Test-Collectable Item Pickup Brig Key",
+          "title": "Fort Cell Key · Undersea",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": "Undersea",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:I_fort_cell_key",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "pick-Bay_Island_Test-Collectable Item Pickup Fishing Hook",
+          "title": "Fishing Hook · Undersea",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": "Undersea",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:reelbug_lure",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "pick-Bay_Island_Test-Collectable Item Pickup",
+          "title": "Shard Pouch · Undersea",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": "Undersea",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:Hornet_Tool_Metal_Pouch",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "pick-Bay_Island_Twins-Collectable Item Pickup",
+          "title": "Fishing Hook · Undersea",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": "Undersea",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:reelbug_lure",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "pick-Bay_Mansion-Collectable Item Pickup",
+          "title": "Rosary Set Large · Undersea",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": "Undersea",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:I_rosary_necklace_0000_3_old",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "pick-Bay_Mansion_Basement-Collectable Item Pickup",
+          "title": "Seal Chit Bay Mansion Basement · Undersea",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": "Undersea",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:Hornet_icon_0000_R_seal_chit",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "pick-Bay_Mansion_Interior_top-Collectable Item Pickup (1)",
+          "title": "Mansion Locket · Undersea",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": "Undersea",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:T_cast_reel_lure_locket",
+          "details": null,
+          "areas": []
+        }
+      ],
+      "tally": {
+        "done": 0,
+        "total": 28
+      }
+    },
+    {
+      "id": "sosRosaries",
+      "title": "Chapelets",
+      "group": "Sea of Sorrow",
+      "view": "list",
+      "optional": true,
+      "items": [
+        {
+          "id": "pick-Bay_05-rosary_cache_hang",
+          "title": "Cache de chapelets",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:I_rosary_icon_clean",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "pick-Bay_Fort_12-Geo Small Persistent",
+          "title": "Cache de chapelets · Bay Fort",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": "Bay Fort",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:I_rosary_icon_clean",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "pick-Bay_Fort_12-Geo Small Persistent (1)",
+          "title": "Cache de chapelets · Bay Fort",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": "Bay Fort",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:I_rosary_icon_clean",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "pick-Bay_Fort_12-Geo Small Persistent (2)",
+          "title": "Cache de chapelets · Bay Fort",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": "Bay Fort",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:I_rosary_icon_clean",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "pick-Bay_Fort_12-Geo Small Persistent (3)",
+          "title": "Cache de chapelets · Bay Fort",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": "Bay Fort",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:I_rosary_icon_clean",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "pick-Bay_Island_Twins-Geo Small Persistent",
+          "title": "Cache de chapelets · Undersea",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": "Undersea",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:I_rosary_icon_clean",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "pick-Bay_Island_Twins-Geo Small Persistent (1)",
+          "title": "Cache de chapelets · Undersea",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": "Undersea",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:I_rosary_icon_clean",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "pick-Bay_Island_Twins-Geo Small Persistent (2)",
+          "title": "Cache de chapelets · Undersea",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": "Undersea",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:I_rosary_icon_clean",
+          "details": null,
+          "areas": []
+        }
+      ],
+      "tally": {
+        "done": 0,
+        "total": 8
+      }
+    },
+    {
+      "id": "sosFossils",
+      "title": "Fossiles d'éclats",
+      "group": "Sea of Sorrow",
+      "view": "list",
+      "optional": true,
+      "items": [
+        {
+          "id": "pick-Bay_03-Shell Shard Fossil Barnacle",
+          "title": "Fossile d'éclats · Pharloom Bay",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": "Pharloom Bay",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:Shell_shard_icon",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "pick-Bay_03-Shell Shard Fossil Barnacle (1)",
+          "title": "Fossile d'éclats · Pharloom Bay",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": "Pharloom Bay",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:Shell_shard_icon",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "pick-Bay_05-Shell Shard Fossil Dustpen Tall (3)",
+          "title": "Fossile d'éclats",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:Shell_shard_icon",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "pick-Bay_Cave_01-Shell Shard Fossil Barnacle large Variant",
+          "title": "Fossile d'éclats · Kelp Forest",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": "Kelp Forest",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:Shell_shard_icon",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "pick-Bay_Cave_01-Shell Shard Fossil Barnacle Variant",
+          "title": "Fossile d'éclats · Kelp Forest",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": "Kelp Forest",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:Shell_shard_icon",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "pick-Bay_Cave_04-Shell Shard Fossil Barnacle large Variant",
+          "title": "Fossile d'éclats · Kelp Forest",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": "Kelp Forest",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:Shell_shard_icon",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "pick-Bay_Cave_04-Shell Shard Fossil Barnacle Variant",
+          "title": "Fossile d'éclats · Kelp Forest",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": "Kelp Forest",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:Shell_shard_icon",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "pick-Bay_Fort_06-Shell Shard Fossil Tiny Egg",
+          "title": "Fossile d'éclats · Bay Fort",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": "Bay Fort",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:Shell_shard_icon",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "pick-Bay_Fort_06-Shell Shard Fossil Mid Variant",
+          "title": "Fossile d'éclats · Bay Fort",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": "Bay Fort",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:Shell_shard_icon",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "pick-Bay_Fort_06-Shell Shard Fossil Barnacle Variant",
+          "title": "Fossile d'éclats · Bay Fort",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": "Bay Fort",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:Shell_shard_icon",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "pick-Bay_Fort_13-Shell Shard Fossil Barnacle large Variant",
+          "title": "Fossile d'éclats · Bay Fort",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": "Bay Fort",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:Shell_shard_icon",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "pick-Bay_Island-Shell Shard Fossil Tiny Egg (1)",
+          "title": "Fossile d'éclats · Undersea",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": "Undersea",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:Shell_shard_icon",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "pick-Bay_Island-Shell Shard Fossil Tiny Egg",
+          "title": "Fossile d'éclats · Undersea",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": "Undersea",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:Shell_shard_icon",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "pick-Bay_Island-Shell Shard Fossil Tiny Front",
+          "title": "Fossile d'éclats · Undersea",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": "Undersea",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:Shell_shard_icon",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "pick-Bay_Island_Clam-Shell Shard Fossil Clam Small Front Variant",
+          "title": "Fossile d'éclats · Undersea",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": "Undersea",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:Shell_shard_icon",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "pick-Bay_Island_Clam-Shell Shard Fossil Clam Large Variant",
+          "title": "Fossile d'éclats · Undersea",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": "Undersea",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:Shell_shard_icon",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "pick-Bay_Island_Clam-Shell Shard Fossil Clam Small Variant",
+          "title": "Fossile d'éclats · Undersea",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": "Undersea",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:Shell_shard_icon",
+          "details": null,
+          "areas": []
+        }
+      ],
+      "tally": {
+        "done": 0,
+        "total": 17
+      }
+    },
+    {
+      "id": "sosChests",
+      "title": "Coffres",
+      "group": "Sea of Sorrow",
+      "view": "list",
+      "optional": false,
+      "items": [
+        {
+          "id": "sos-chests-bay_fort_14-bay-chest",
+          "title": "Coffre · Bay Fort 1",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Bay Fort"
+          ]
+        },
+        {
+          "id": "sos-chests-bay_ship_02-bay-chest-variant",
+          "title": "Coffre · Galleon 1",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Galleon"
+          ]
+        }
+      ],
+      "tally": {
+        "done": 0,
+        "total": 2
+      }
+    },
+    {
+      "id": "sosCocoons",
+      "title": "Cocons de larves de soie",
+      "group": "Sea of Sorrow",
+      "view": "list",
+      "optional": false,
+      "items": [
+        {
+          "id": "sos-cocoons-bay_fort_04-silk-grub-large-cocoon",
+          "title": "Cocon · Bay Fort 1",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Bay Fort"
+          ]
+        },
+        {
+          "id": "sos-cocoons-bay_fort_04-silk-grub-small-cocoon-1",
+          "title": "Cocon · Bay Fort 2",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Bay Fort"
+          ]
+        },
+        {
+          "id": "sos-cocoons-bay_fort_04-silk-grub-small-cocoon-1-(1)",
+          "title": "Cocon · Bay Fort 3",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Bay Fort"
+          ]
+        }
+      ],
+      "tally": {
+        "done": 0,
+        "total": 3
+      }
+    },
+    {
+      "id": "sosArenas",
+      "title": "Arènes",
+      "group": "Sea of Sorrow",
+      "view": "list",
+      "optional": false,
+      "items": [
+        {
+          "id": "sos-arenas-bay_cave_11-battle-scene",
+          "title": "Arène · Kelp Forest 1",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Kelp Forest"
+          ]
+        },
+        {
+          "id": "sos-arenas-bay_fort_04-battle-scene",
+          "title": "Arène · Bay Fort 1",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Bay Fort"
+          ]
+        },
+        {
+          "id": "sos-arenas-bay_fort_08-battle-scene",
+          "title": "Arène · Bay Fort 2",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Bay Fort"
+          ]
+        },
+        {
+          "id": "sos-arenas-bay_island_test-battle-scene",
+          "title": "Arène · Undersea 1",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Undersea"
+          ]
+        },
+        {
+          "id": "sos-arenas-bay_raft-battle-scene",
+          "title": "Arène · Undersea 2",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Undersea"
+          ]
+        },
+        {
+          "id": "sos-arenas-bay_ship_06-battle-scene",
+          "title": "Arène · Galleon 1",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Galleon"
+          ]
+        },
+        {
+          "id": "sos-arenas-bay_ship_08-battle-scene",
+          "title": "Arène · Galleon 2",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Galleon"
+          ]
+        }
+      ],
+      "tally": {
+        "done": 0,
+        "total": 7
+      }
+    },
+    {
+      "id": "sosWalls",
+      "title": "Murs cassables",
+      "group": "Sea of Sorrow",
+      "view": "list",
+      "optional": true,
+      "items": [
+        {
+          "id": "sos-walls-bay_02-breakable-wall",
+          "title": "Mur cassable · Pharloom Bay 1",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Pharloom Bay"
+          ]
+        },
+        {
+          "id": "sos-walls-bay_04-bayreturnonewaywall",
+          "title": "Mur à sens unique · Pharloom Bay 1",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Pharloom Bay"
+          ]
+        },
+        {
+          "id": "sos-walls-bay_05-breakable-wall",
+          "title": "Mur cassable 1",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-walls-bay_05-breakable-wall-(2)",
+          "title": "Mur cassable 2",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-walls-bay_05-breakable-wall-(1)",
+          "title": "Mur cassable 3",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-walls-bay_cave_05-crust-wall-clam-tall-(1)",
+          "title": "Mur cassable · Kelp Forest 1",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Kelp Forest"
+          ]
+        },
+        {
+          "id": "sos-walls-bay_cave_05-crust-wall-clam-tall",
+          "title": "Mur cassable · Kelp Forest 2",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Kelp Forest"
+          ]
+        },
+        {
+          "id": "sos-walls-bay_cave_05-crust-wall-clam-tall-(2)",
+          "title": "Mur cassable · Kelp Forest 3",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Kelp Forest"
+          ]
+        },
+        {
+          "id": "sos-walls-bay_cave_05-crust-wall-clam-mid-(2)",
+          "title": "Mur cassable · Kelp Forest 4",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Kelp Forest"
+          ]
+        },
+        {
+          "id": "sos-walls-bay_cave_05-crust-wall-clam-mid-(1)",
+          "title": "Mur cassable · Kelp Forest 5",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Kelp Forest"
+          ]
+        },
+        {
+          "id": "sos-walls-bay_cave_05-crust-wall-clam-mid-(3)",
+          "title": "Mur cassable · Kelp Forest 6",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Kelp Forest"
+          ]
+        },
+        {
+          "id": "sos-walls-bay_cave_05-crust-wall-clam-mid",
+          "title": "Mur cassable · Kelp Forest 7",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Kelp Forest"
+          ]
+        },
+        {
+          "id": "sos-walls-bay_cave_05-breakable-wall",
+          "title": "Mur cassable · Kelp Forest 8",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Kelp Forest"
+          ]
+        },
+        {
+          "id": "sos-walls-bay_cave_05-baycave05breakwall",
+          "title": "Mur cassable · Kelp Forest 9",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Kelp Forest"
+          ]
+        },
+        {
+          "id": "sos-walls-bay_cave_06-baycave05breakwall",
+          "title": "Mur cassable · Kelp Forest 10",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Kelp Forest"
+          ]
+        },
+        {
+          "id": "sos-walls-bay_cave_11-breakable-wall",
+          "title": "Mur cassable · Kelp Forest 11",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Kelp Forest"
+          ]
+        },
+        {
+          "id": "sos-walls-bay_cave_12-breakable-wall",
+          "title": "Mur cassable · Kelp Forest 12",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Kelp Forest"
+          ]
+        },
+        {
+          "id": "sos-walls-bay_fort_03-fortstoreroombreakwall",
+          "title": "Mur cassable · Bay Fort 1",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Bay Fort"
+          ]
+        },
+        {
+          "id": "sos-walls-bay_fort_06-breakable-wall",
+          "title": "Mur cassable · Bay Fort 2",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Bay Fort"
+          ]
+        },
+        {
+          "id": "sos-walls-bay_fort_07-breakable-wall",
+          "title": "Mur cassable · Bay Fort 3",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Bay Fort"
+          ]
+        },
+        {
+          "id": "sos-walls-bay_fort_08-one-way-wall",
+          "title": "Mur à sens unique · Bay Fort 1",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Bay Fort"
+          ]
+        },
+        {
+          "id": "sos-walls-bay_island_basement-breakable-wall",
+          "title": "Mur cassable · BlueIsland 1",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "BlueIsland"
+          ]
+        },
+        {
+          "id": "sos-walls-bay_island_clam-crust-wall-clam-tall",
+          "title": "Mur cassable · Undersea 1",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Undersea"
+          ]
+        },
+        {
+          "id": "sos-walls-bay_island_clam-crust-wall-clam-tall-(4)",
+          "title": "Mur cassable · Undersea 2",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Undersea"
+          ]
+        },
+        {
+          "id": "sos-walls-bay_island_clam-crust-wall-clam-tall-(2)",
+          "title": "Mur cassable · Undersea 3",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Undersea"
+          ]
+        },
+        {
+          "id": "sos-walls-bay_island_clam-crust-wall-clam-tall-(1)",
+          "title": "Mur cassable · Undersea 4",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Undersea"
+          ]
+        },
+        {
+          "id": "sos-walls-bay_island_clam-crust-wall-clam-tall-(3)",
+          "title": "Mur cassable · Undersea 5",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Undersea"
+          ]
+        },
+        {
+          "id": "sos-walls-bay_island_clam-crust-wall-clam-tall-(5)",
+          "title": "Mur cassable · Undersea 6",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Undersea"
+          ]
+        },
+        {
+          "id": "sos-walls-bay_island_clam-crust-wall-clam-mid",
+          "title": "Mur cassable · Undersea 7",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Undersea"
+          ]
+        },
+        {
+          "id": "sos-walls-bay_island_clam-crust-wall-clam-mid-(1)",
+          "title": "Mur cassable · Undersea 8",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Undersea"
+          ]
+        },
+        {
+          "id": "sos-walls-bay_island_twins-breakable-wall",
+          "title": "Mur cassable · Undersea 9",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Undersea"
+          ]
+        },
+        {
+          "id": "sos-walls-bay_mansion-one-way-wall",
+          "title": "Mur à sens unique · Undersea 1",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Undersea"
+          ]
+        },
+        {
+          "id": "sos-walls-bay_mansion-reelbugroomoneway",
+          "title": "Mur à sens unique · Undersea 2",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Undersea"
+          ]
+        },
+        {
+          "id": "sos-walls-bay_mansion_interior-reelbugroomoneway",
+          "title": "Mur à sens unique · Undersea 3",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Undersea"
+          ]
+        },
+        {
+          "id": "sos-walls-bay_mansion_interior-breakable-wall",
+          "title": "Mur cassable · Undersea 10",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Undersea"
+          ]
+        },
+        {
+          "id": "sos-walls-bay_ship_01-one-way-wall-(3)",
+          "title": "Mur à sens unique · Galleon 1",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Galleon"
+          ]
+        },
+        {
+          "id": "sos-walls-bay_ship_02-one-way-wall-(1)",
+          "title": "Mur à sens unique · Galleon 2",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Galleon"
+          ]
+        },
+        {
+          "id": "sos-walls-bay_ship_05-one-way-wall-(2)",
+          "title": "Mur à sens unique · Galleon 3",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Galleon"
+          ]
+        },
+        {
+          "id": "sos-walls-bay_ship_08-one-way-wall-(4)",
+          "title": "Mur à sens unique · Galleon 4",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Galleon"
+          ]
+        },
+        {
+          "id": "sos-walls-bay_ship_08-one-way-wall-(1)",
+          "title": "Mur à sens unique · Galleon 5",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Galleon"
+          ]
+        },
+        {
+          "id": "sos-walls-bay_ship_08-breakable-wall-a",
+          "title": "Mur cassable · Galleon 1",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Galleon"
+          ]
+        },
+        {
+          "id": "sos-walls-bay_ship_08-breakable-wall-b",
+          "title": "Mur cassable · Galleon 2",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Galleon"
+          ]
+        }
+      ],
+      "tally": {
+        "done": 0,
+        "total": 42
+      }
+    },
+    {
+      "id": "sosLevers",
+      "title": "Leviers",
+      "group": "Sea of Sorrow",
+      "view": "list",
+      "optional": true,
+      "items": [
+        {
+          "id": "sos-levers-bay_cave_sub-bay-pirate-lever",
+          "title": "Levier · Kelp Forest 1",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Kelp Forest"
+          ]
+        },
+        {
+          "id": "sos-levers-bay_cave_sub-bay-pirate-lever-(1)",
+          "title": "Levier · Kelp Forest 2",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Kelp Forest"
+          ]
+        },
+        {
+          "id": "sos-levers-bay_fort_06-bay-pirate-lever",
+          "title": "Levier · Bay Fort 1",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Bay Fort"
+          ]
+        },
+        {
+          "id": "sos-levers-bay_fort_10-bay-pirate-lever",
+          "title": "Levier · Bay Fort 2",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Bay Fort"
+          ]
+        },
+        {
+          "id": "sos-levers-bay_island-cog_lever_1",
+          "title": "Levier · Undersea 1",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Undersea"
+          ]
+        },
+        {
+          "id": "sos-levers-bay_island-cog_lever_2",
+          "title": "Levier · Undersea 2",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Undersea"
+          ]
+        },
+        {
+          "id": "sos-levers-bay_island-cog_lever_3",
+          "title": "Levier · Undersea 3",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": null,
+          "details": null,
+          "areas": [
+            "Undersea"
+          ]
+        }
+      ],
+      "tally": {
+        "done": 0,
+        "total": 7
+      }
+    },
+    {
+      "id": "sosFishGear",
+      "title": "Matériel de pêche",
+      "group": "Pêche",
+      "view": "list",
+      "optional": false,
+      "items": [
+        {
+          "id": "sos-tool-linecaster",
+          "title": "Linecaster",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:T_cast_reel_lure",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-flag-haslavalure",
+          "title": "Lava Lure",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:T_cast_reel_lure_lava",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-flag-haslocketlure",
+          "title": "Mansion Locket",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:T_cast_reel_lure_locket",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-item-fishing-hook",
+          "title": "Fishing Hook",
+          "status": "todo",
+          "progress": null,
+          "hint": null,
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:reelbug_lure",
+          "details": null,
+          "areas": []
+        }
+      ],
+      "tally": {
+        "done": 0,
+        "total": 4
+      }
+    },
+    {
+      "id": "sosFish-basic",
+      "title": "Poissons · Leurre du Lancelignes",
+      "group": "Pêche",
+      "view": "gallery",
+      "optional": false,
+      "items": [
+        {
+          "id": "sos-reelbug-reelbug-gourd",
+          "title": "Gourd",
+          "status": "todo",
+          "progress": null,
+          "hint": "Leurre du Lancelignes · Rareté ★",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:RB_Swamp_Grey_Shellwood_gourd",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-reelbug-reelbug-mosquito-spit-larva",
+          "title": "Mosquito Spit Larva",
+          "status": "todo",
+          "progress": null,
+          "hint": "Leurre du Lancelignes",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:RB_swamp_mosquito_spit_larvae",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-reelbug-reelbug-angel",
+          "title": "Angel",
+          "status": "todo",
+          "progress": null,
+          "hint": "Leurre du Lancelignes · Rareté ★★",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:RB_Hang_angel",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-reelbug-reelbug-gold-spindle",
+          "title": "Gold Spindle",
+          "status": "todo",
+          "progress": null,
+          "hint": "Leurre du Lancelignes · Rareté ★",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:RB_goldspindle",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-reelbug-reelbug-deep-fly",
+          "title": "Deep Fly",
+          "status": "todo",
+          "progress": null,
+          "hint": "Leurre du Lancelignes · Rareté ★★",
+          "location": "Kelp Forest",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:RB_Baydeep_fly",
+          "details": "Où le pêcher, avec ce leurre :\n• Kelp Forest — parfois (1 pièce)",
+          "areas": [
+            "Kelp Forest"
+          ]
+        },
+        {
+          "id": "sos-reelbug-reelbug-grand-jelly",
+          "title": "Grand Jelly",
+          "status": "todo",
+          "progress": null,
+          "hint": "Leurre du Lancelignes · Rareté ★★",
+          "location": "Kelp Forest",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:RB_Bay_jelly_grand",
+          "details": "Où le pêcher, avec ce leurre :\n• Kelp Forest — parfois (1 pièce)",
+          "areas": [
+            "Kelp Forest"
+          ]
+        },
+        {
+          "id": "sos-reelbug-reelbug-chunky",
+          "title": "Chunky",
+          "status": "todo",
+          "progress": null,
+          "hint": "Leurre du Lancelignes · Rareté ★",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:RB_Generic_chunk",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-reelbug-reelbug-greyrag",
+          "title": "Greyrag",
+          "status": "todo",
+          "progress": null,
+          "hint": "Leurre du Lancelignes",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:RB_Grey_rag",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-reelbug-reelbug-redleaf",
+          "title": "Redleaf",
+          "status": "todo",
+          "progress": null,
+          "hint": "Leurre du Lancelignes",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:RB_Generic_redleaf",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-reelbug-reelbug-jelly",
+          "title": "Jelly",
+          "status": "todo",
+          "progress": null,
+          "hint": "Leurre du Lancelignes · Rareté ★",
+          "location": "Kelp Forest",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:RB_Bay_jelly",
+          "details": "Où le pêcher, avec ce leurre :\n• Kelp Forest — parfois (11 pièces)",
+          "areas": [
+            "Kelp Forest"
+          ]
+        },
+        {
+          "id": "sos-reelbug-reelbug-kelp-jelly",
+          "title": "Kelp Jelly",
+          "status": "todo",
+          "progress": null,
+          "hint": "Leurre du Lancelignes · Rareté ★",
+          "location": "Kelp Forest",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:_0000_RB_Kelp_Jelly",
+          "details": "Où le pêcher, avec ce leurre :\n• Kelp Forest — parfois (11 pièces)",
+          "areas": [
+            "Kelp Forest"
+          ]
+        },
+        {
+          "id": "sos-reelbug-reelbug-seahorse",
+          "title": "Seahorse",
+          "status": "todo",
+          "progress": null,
+          "hint": "Leurre du Lancelignes",
+          "location": "Kelp Forest",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:RB_Bay_seahorse",
+          "details": "Où le pêcher, avec ce leurre :\n• Kelp Forest — parfois (11 pièces)",
+          "areas": [
+            "Kelp Forest"
+          ]
+        },
+        {
+          "id": "sos-reelbug-reelbug-worm",
+          "title": "Worm",
+          "status": "todo",
+          "progress": null,
+          "hint": "Leurre du Lancelignes · Rareté ★",
+          "location": "Kelp Forest",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:RB_Bay_worm",
+          "details": "Où le pêcher, avec ce leurre :\n• Kelp Forest — parfois (11 pièces)",
+          "areas": [
+            "Kelp Forest"
+          ]
+        },
+        {
+          "id": "sos-reelbug-reelbug-bone-worm-tiny",
+          "title": "Bone Worm Tiny",
+          "status": "todo",
+          "progress": null,
+          "hint": "Leurre du Lancelignes",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:RB_bone_worm_long",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-reelbug-reelbug-dragonfly",
+          "title": "Dragonfly",
+          "status": "todo",
+          "progress": null,
+          "hint": "Leurre du Lancelignes",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:RB_Moss_Clover_dragonbaby",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-reelbug-reelbug-moss",
+          "title": "Moss",
+          "status": "todo",
+          "progress": null,
+          "hint": "Leurre du Lancelignes",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:RB_Moss_basic",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-reelbug-reelbug-grand-iceflake",
+          "title": "Grand Iceflake",
+          "status": "todo",
+          "progress": null,
+          "hint": "Leurre du Lancelignes · Rareté ★★",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:RB_Peak_iceflake_grand",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-reelbug-reelbug-iceflake",
+          "title": "Iceflake",
+          "status": "todo",
+          "progress": null,
+          "hint": "Leurre du Lancelignes · Rareté ★",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:RB_Peak_iceflake",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-reelbug-reelbug-iceshard",
+          "title": "Iceshard",
+          "status": "todo",
+          "progress": null,
+          "hint": "Leurre du Lancelignes",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:RB_iceshard",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-reelbug-reelbug-kite",
+          "title": "Kite",
+          "status": "todo",
+          "progress": null,
+          "hint": "Leurre du Lancelignes · Rareté ★",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:RB_Generic_Kite",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-reelbug-reelbug-pondskater",
+          "title": "Pondskater",
+          "status": "todo",
+          "progress": null,
+          "hint": "Leurre du Lancelignes",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:RB_Shell_pondbaby",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-reelbug-reelbug-stick-insect",
+          "title": "Stick Insect",
+          "status": "todo",
+          "progress": null,
+          "hint": "Leurre du Lancelignes",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:RB_Shell_stick",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-reelbug-reelbug-mucklip",
+          "title": "Mucklip",
+          "status": "todo",
+          "progress": null,
+          "hint": "Leurre du Lancelignes · Rareté ★",
+          "location": "Pharloom Bay",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:RB_swamp_mucklip",
+          "details": "Où le pêcher, avec ce leurre :\n• Pharloom Bay — rarement (1 pièce)",
+          "areas": [
+            "Pharloom Bay"
+          ]
+        },
+        {
+          "id": "sos-reelbug-reelbug-scuttler",
+          "title": "Scuttler",
+          "status": "todo",
+          "progress": null,
+          "hint": "Leurre du Lancelignes",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:RB_Generic_scuttler",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-reelbug-reelbug-coralnut",
+          "title": "Coralnut",
+          "status": "todo",
+          "progress": null,
+          "hint": "Leurre du Lancelignes",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:RB_Coral_nut",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-reelbug-reelbug-sail",
+          "title": "Sail",
+          "status": "todo",
+          "progress": null,
+          "hint": "Leurre du Lancelignes · Rareté ★★",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:RB_Generic_sail",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-reelbug-reelbug-goldsack",
+          "title": "Goldsack",
+          "status": "todo",
+          "progress": null,
+          "hint": "Leurre du Lancelignes · Rareté ★★",
+          "location": "Pharloom Bay",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:RB_Generic_goldsack",
+          "details": "Où le pêcher, avec ce leurre :\n• Pharloom Bay — rarement (1 pièce)",
+          "areas": [
+            "Pharloom Bay"
+          ]
+        },
+        {
+          "id": "sos-reelbug-reelbug-mosquito-larva",
+          "title": "Mosquito Larva",
+          "status": "todo",
+          "progress": null,
+          "hint": "Leurre du Lancelignes",
+          "location": "Pharloom Bay",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:RB_swamp_mosquito_larvae",
+          "details": "Où le pêcher, avec ce leurre :\n• Pharloom Bay — parfois (2 pièces)",
+          "areas": [
+            "Pharloom Bay"
+          ]
+        },
+        {
+          "id": "sos-reelbug-reelbug-muckbaby",
+          "title": "Muckbaby",
+          "status": "todo",
+          "progress": null,
+          "hint": "Leurre du Lancelignes · Rareté ★",
+          "location": "Pharloom Bay",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:RB_Swamp_muckbaby",
+          "details": "Où le pêcher, avec ce leurre :\n• Pharloom Bay — parfois (1 pièce)",
+          "areas": [
+            "Pharloom Bay"
+          ]
+        },
+        {
+          "id": "sos-reelbug-reelbug-swamp-worm",
+          "title": "Swamp Worm",
+          "status": "todo",
+          "progress": null,
+          "hint": "Leurre du Lancelignes",
+          "location": "Pharloom Bay",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:RB_Swamp_worm",
+          "details": "Où le pêcher, avec ce leurre :\n• Pharloom Bay — parfois (2 pièces)",
+          "areas": [
+            "Pharloom Bay"
+          ]
+        },
+        {
+          "id": "sos-reelbug-reelbug-cucumber",
+          "title": "Cucumber",
+          "status": "todo",
+          "progress": null,
+          "hint": "Leurre du Lancelignes",
+          "location": "Undersea",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:_0001_RB_Cucumber",
+          "details": "Où le pêcher, avec ce leurre :\n• Undersea — parfois (2 pièces)",
+          "areas": [
+            "Undersea"
+          ]
+        },
+        {
+          "id": "sos-reelbug-reelbug-flit",
+          "title": "Flit",
+          "status": "todo",
+          "progress": null,
+          "hint": "Leurre du Lancelignes · Rareté ★★",
+          "location": "Undersea",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:RB_Bay_flit",
+          "details": "Où le pêcher, avec ce leurre :\n• Undersea — souvent (4 pièces)\n• Bay Fort — parfois (2 pièces)",
+          "areas": [
+            "Undersea",
+            "Bay Fort"
+          ]
+        },
+        {
+          "id": "sos-reelbug-reelbug-hermit-basic",
+          "title": "Hermit Basic",
+          "status": "todo",
+          "progress": null,
+          "hint": "Leurre du Lancelignes",
+          "location": "Undersea",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:RB_Bay_hermitbasic",
+          "details": "Où le pêcher, avec ce leurre :\n• Undersea — souvent (1 pièce)",
+          "areas": [
+            "Undersea"
+          ]
+        },
+        {
+          "id": "sos-reelbug-reelbug-hermit-pod",
+          "title": "Hermit Pod",
+          "status": "todo",
+          "progress": null,
+          "hint": "Leurre du Lancelignes · Rareté ★",
+          "location": "Undersea",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:RB_Bay_hermitpod",
+          "details": "Où le pêcher, avec ce leurre :\n• Undersea — parfois (1 pièce)",
+          "areas": [
+            "Undersea"
+          ]
+        },
+        {
+          "id": "sos-reelbug-reelbug-hermit-point",
+          "title": "Hermit Point",
+          "status": "todo",
+          "progress": null,
+          "hint": "Leurre du Lancelignes · Rareté ★",
+          "location": "Undersea",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:RB_Bay_hermitpoint",
+          "details": "Où le pêcher, avec ce leurre :\n• Undersea — souvent (1 pièce)",
+          "areas": [
+            "Undersea"
+          ]
+        },
+        {
+          "id": "sos-reelbug-reelbug-prawn-baby",
+          "title": "Prawn Baby",
+          "status": "todo",
+          "progress": null,
+          "hint": "Leurre du Lancelignes",
+          "location": "Bay Fort",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:RB_Bay_prawn_baby",
+          "details": "Où le pêcher, avec ce leurre :\n• Bay Fort — souvent (3 pièces)\n• Pharloom Bay — parfois (3 pièces)\n• Undersea — parfois (2 pièces)",
+          "areas": [
+            "Bay Fort",
+            "Pharloom Bay",
+            "Undersea"
+          ]
+        },
+        {
+          "id": "sos-reelbug-reelbug-red-crab",
+          "title": "Red Crab",
+          "status": "todo",
+          "progress": null,
+          "hint": "Leurre du Lancelignes · Rareté ★",
+          "location": "Undersea",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:_0002_RB_Red_Crab",
+          "details": "Où le pêcher, avec ce leurre :\n• Undersea — parfois (3 pièces)",
+          "areas": [
+            "Undersea"
+          ]
+        },
+        {
+          "id": "sos-reelbug-reelbug-sea-crab",
+          "title": "Sea Crab",
+          "status": "todo",
+          "progress": null,
+          "hint": "Leurre du Lancelignes",
+          "location": "Undersea",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:_0003_RB_Sea_Crab",
+          "details": "Où le pêcher, avec ce leurre :\n• Undersea — parfois (1 pièce)\n• Pharloom Bay — parfois (1 pièce)",
+          "areas": [
+            "Undersea",
+            "Pharloom Bay"
+          ]
+        },
+        {
+          "id": "sos-reelbug-reelbug-sea-slug",
+          "title": "Sea Slug",
+          "status": "todo",
+          "progress": null,
+          "hint": "Leurre du Lancelignes",
+          "location": "Pharloom Bay",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:Reelbug__0000_sea_slug",
+          "details": "Où le pêcher, avec ce leurre :\n• Pharloom Bay — parfois (3 pièces)\n• Undersea — parfois (2 pièces)\n• Kelp Forest — parfois (1 pièce)\n• Bay Fort — parfois (3 pièces)",
+          "areas": [
+            "Pharloom Bay",
+            "Undersea",
+            "Kelp Forest",
+            "Bay Fort"
+          ]
+        },
+        {
+          "id": "sos-reelbug-reelbug-spindle",
+          "title": "Spindle",
+          "status": "todo",
+          "progress": null,
+          "hint": "Leurre du Lancelignes",
+          "location": "Undersea",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:Reelbug__0001_sea_spindle",
+          "details": "Où le pêcher, avec ce leurre :\n• Undersea — parfois (3 pièces)",
+          "areas": [
+            "Undersea"
+          ]
+        },
+        {
+          "id": "sos-reelbug-reelbug-urchin",
+          "title": "Urchin",
+          "status": "todo",
+          "progress": null,
+          "hint": "Leurre du Lancelignes",
+          "location": "Undersea",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:RB_Bay_Urchin",
+          "details": "Où le pêcher, avec ce leurre :\n• Undersea — parfois (2 pièces)",
+          "areas": [
+            "Undersea"
+          ]
+        },
+        {
+          "id": "sos-reelbug-reelbug-cloverleaf",
+          "title": "Cloverleaf",
+          "status": "todo",
+          "progress": null,
+          "hint": "Leurre du Lancelignes · Rareté ★",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:RB_Clover_leaf",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-reelbug-reelbug-servitor",
+          "title": "Servitor",
+          "status": "todo",
+          "progress": null,
+          "hint": "Leurre du Lancelignes · Rareté ★★",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:RB_Servitor",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-reelbug-reelbug-long-kite",
+          "title": "Long Kite",
+          "status": "todo",
+          "progress": null,
+          "hint": "Leurre du Lancelignes · Rareté ★★",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:RB_Generic_kite_long",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-reelbug-reelbug-redwing",
+          "title": "Redwing",
+          "status": "todo",
+          "progress": null,
+          "hint": "Leurre du Lancelignes",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:RB_Generic_redwing",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-reelbug-reelbug-white-flit",
+          "title": "White Flit",
+          "status": "todo",
+          "progress": null,
+          "hint": "Leurre du Lancelignes · Rareté ★",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:RB_Whitelake_flit",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-reelbug-reelbug-wispcroak",
+          "title": "Wispcroak",
+          "status": "todo",
+          "progress": null,
+          "hint": "Leurre du Lancelignes · Rareté ★★",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:RB_wispcroak",
+          "details": null,
+          "areas": []
+        }
+      ],
+      "tally": {
+        "done": 0,
+        "total": 47
+      }
+    },
+    {
+      "id": "sosFish-lava",
+      "title": "Poissons · Leurre de lave",
+      "group": "Pêche",
+      "view": "gallery",
+      "optional": false,
+      "items": [
+        {
+          "id": "sos-reelbug-reelbug-rock-glow",
+          "title": "Rock Glow",
+          "status": "todo",
+          "progress": null,
+          "hint": "Leurre de lave · Rareté ★★",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:RB_Bone_rock_hot",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-reelbug-reelbug-tar-slug",
+          "title": "Tar Slug",
+          "status": "todo",
+          "progress": null,
+          "hint": "Leurre de lave",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:RB_Bone_tarslugbaby",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-reelbug-reelbug-bone-urchin",
+          "title": "Bone Urchin",
+          "status": "todo",
+          "progress": null,
+          "hint": "Leurre de lave",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:RB_Bone_urchin",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-reelbug-reelbug-bone-basic",
+          "title": "Bone Basic",
+          "status": "todo",
+          "progress": null,
+          "hint": "Leurre de lave",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:RB_Bone_basic",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-reelbug-reelbug-bone-worm",
+          "title": "Bone Worm",
+          "status": "todo",
+          "progress": null,
+          "hint": "Leurre de lave · Rareté ★",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:RB_Bone_worm",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-reelbug-reelbug-rock",
+          "title": "Rock",
+          "status": "todo",
+          "progress": null,
+          "hint": "Leurre de lave · Rareté ★",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:RB_Bone_rock",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-reelbug-reelbug-cauldron-bug",
+          "title": "Cauldron Bug",
+          "status": "todo",
+          "progress": null,
+          "hint": "Leurre de lave",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:Reelbug__0001_cauldron_bug",
+          "details": null,
+          "areas": []
+        },
+        {
+          "id": "sos-reelbug-reelbug-shardswimmer",
+          "title": "Shardswimmer",
+          "status": "todo",
+          "progress": null,
+          "hint": "Leurre de lave · Rareté ★",
+          "location": null,
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:Reelbug__0001_shardswimmer",
+          "details": null,
+          "areas": []
+        }
+      ],
+      "tally": {
+        "done": 0,
+        "total": 8
+      }
+    },
+    {
+      "id": "sosFish-locket",
+      "title": "Poissons · Leurre médaillon",
+      "group": "Pêche",
+      "view": "gallery",
+      "optional": false,
+      "items": [
+        {
+          "id": "sos-reelbug-reelbug-blue-prawn",
+          "title": "Blue Prawn",
+          "status": "todo",
+          "progress": null,
+          "hint": "Leurre médaillon · Rareté ★",
+          "location": "Undersea",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:RB_Bay_blueblood_prawn",
+          "details": "Où le pêcher, avec ce leurre :\n• Undersea — souvent (5 pièces)\n• BlueIsland — parfois (2 pièces)",
+          "areas": [
+            "Undersea",
+            "BlueIsland"
+          ]
+        },
+        {
+          "id": "sos-reelbug-reelbug-blue-tock",
+          "title": "Blue Tock",
+          "status": "todo",
+          "progress": null,
+          "hint": "Leurre médaillon · Rareté ★★",
+          "location": "Undersea",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:RB_Bay_blueblood_tock",
+          "details": "Où le pêcher, avec ce leurre :\n• Undersea — parfois (1 pièce)\n• BlueIsland — rarement (2 pièces)",
+          "areas": [
+            "Undersea",
+            "BlueIsland"
+          ]
+        },
+        {
+          "id": "sos-reelbug-reelbug-deep-jelly",
+          "title": "Deep Jelly",
+          "status": "todo",
+          "progress": null,
+          "hint": "Leurre médaillon · Rareté ★★",
+          "location": "Undersea",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:RB_Baydeep_jelly",
+          "details": "Où le pêcher, avec ce leurre :\n• Undersea — parfois (1 pièce)\n• BlueIsland — rarement (2 pièces)",
+          "areas": [
+            "Undersea",
+            "BlueIsland"
+          ]
+        },
+        {
+          "id": "sos-reelbug-reelbug-blue-jelly",
+          "title": "Blue Jelly",
+          "status": "todo",
+          "progress": null,
+          "hint": "Leurre médaillon · Rareté ★★",
+          "location": "Kelp Forest",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:RB_Bay_blueblood_jelly",
+          "details": "Où le pêcher, avec ce leurre :\n• Kelp Forest — parfois (11 pièces)",
+          "areas": [
+            "Kelp Forest"
+          ]
+        },
+        {
+          "id": "sos-reelbug-reelbug-deep-worm",
+          "title": "Deep Worm",
+          "status": "todo",
+          "progress": null,
+          "hint": "Leurre médaillon · Rareté ★",
+          "location": "Kelp Forest",
+          "spoiler": "major",
+          "link": null,
+          "dlc": "sea-of-sorrow",
+          "image": "game:RB_Baydeep_worm",
+          "details": "Où le pêcher, avec ce leurre :\n• Kelp Forest — parfois (12 pièces)",
+          "areas": [
+            "Kelp Forest"
+          ]
+        }
+      ],
+      "tally": {
+        "done": 0,
+        "total": 5
+      }
     }
   ],
   "maps": [],
   "warnings": [],
   "tally": {
     "done": 607,
-    "total": 948
+    "total": 1173
   }
 }

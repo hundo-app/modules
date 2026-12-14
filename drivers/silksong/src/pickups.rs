@@ -521,15 +521,25 @@ pub fn taken(scenes: Option<&Value>, p: &P) -> bool {
     }
 }
 
-/// The save's flag for having a key item got elsewhere than where it lies:
-/// had, every place of it counts as taken (a Slab key is found in one of
-/// two places, the Ward Key is also sold).
-pub const KEY_FLAGS: [(&str, &str); 4] = [
+/// The save's flag for having a key item got, wherever and whenever: had,
+/// every place of it counts as taken (a Slab key is found in one of two
+/// places, the Ward Key is also sold, a heart leaves the inventory once
+/// handed over for The Old Hearts).
+pub const KEY_FLAGS: [(&str, &str); 8] = [
     ("Slab Key A", "HasSlabKeyA"),
     ("Slab Key B", "HasSlabKeyB"),
     ("Slab Key C", "HasSlabKeyC"),
     ("Ward Key", "collectedWardKey"),
+    ("Flower Heart", "CollectedHeartFlower"),
+    ("Coral Heart", "CollectedHeartCoral"),
+    ("Hunter Heart", "CollectedHeartHunter"),
+    ("Clover Heart", "CollectedHeartClover"),
 ];
+
+/// The flag that says a key item was got, if the save has one for it.
+pub fn key_flag(gives: &str) -> Option<&'static str> {
+    KEY_FLAGS.iter().find(|(g, _)| *g == gives).map(|(_, f)| *f)
+}
 
 /// Every pickup of one kind as an item, named after what it gives. `has`
 /// reads a flag of the save; `held`, whether a one-of-a-kind thing it gives
@@ -545,7 +555,7 @@ pub fn items(kind: Kind, scenes: Option<&Value>, has: &dyn Fn(&str) -> bool, hel
                 Some(a) => format!("{what} · {a}"),
                 None => what,
             };
-            let had = KEY_FLAGS.iter().any(|(gives, flag)| *gives == p.gives && has(flag)) || (!p.gives.is_empty() && held(p.gives));
+            let had = key_flag(p.gives).is_some_and(has) || (!p.gives.is_empty() && held(p.gives));
             let mut item = Item::new(item_id(p), title, if had || taken(scenes, p) { Status::Done } else { Status::Todo });
             // The inventory's own picture of what it gives.
             let picture = match kind {

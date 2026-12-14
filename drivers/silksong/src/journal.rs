@@ -271,12 +271,7 @@ const ENTRIES: &[E] = &[
 /// The journal's entries: those completing it needs, then the others.
 pub fn items(pd: &Map<String, Value>, words: &crate::Words, fr: bool) -> (Vec<Item>, Vec<Item>) {
     let act3 = act3(pd);
-    let kills: HashMap<&str, u32> = pd["EnemyJournalKillData"]["list"]
-        .as_array()
-        .into_iter()
-        .flatten()
-        .filter_map(|e| Some((e["Name"].as_str()?, e["Record"]["Kills"].as_u64().unwrap_or(0) as u32)))
-        .collect();
+    let kills = kills(pd);
     ENTRIES
         .iter()
         .map(|e| {
@@ -339,6 +334,28 @@ pub fn items(pd: &Map<String, Value>, words: &crate::Words, fr: bool) -> (Vec<It
             if e.required { needed.push(item) } else { extra.push(item) }
             (needed, extra)
         })
+}
+
+/// The base game's entries' keys, for the tests.
+#[cfg(test)]
+pub const ENTRY_KEYS: &[&str] = &{
+    let mut keys = [""; ENTRIES.len()];
+    let mut i = 0;
+    while i < ENTRIES.len() {
+        keys[i] = ENTRIES[i].key;
+        i += 1;
+    }
+    keys
+};
+
+/// The kills of each creature met, by its journal key.
+pub fn kills(pd: &Map<String, Value>) -> HashMap<&str, u32> {
+    pd.get("EnemyJournalKillData")
+        .and_then(|j| j["list"].as_array())
+        .into_iter()
+        .flatten()
+        .filter_map(|e| Some((e["Name"].as_str()?, e["Record"]["Kills"].as_u64().unwrap_or(0) as u32)))
+        .collect()
 }
 
 /// A creature's portrait by its journal name's key (`NAME_BONE_BEAST`), for

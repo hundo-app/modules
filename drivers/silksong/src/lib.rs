@@ -1,6 +1,7 @@
 //! Hollow Knight: Silksong: same save format as Hollow Knight, checked
 //! against the 100 % list in `data/checks.json`.
 
+mod dlc;
 mod gear;
 mod hints;
 mod icons;
@@ -98,7 +99,7 @@ pub fn analyze(input: &Input) -> Result<Report, DriverError> {
     // The game's own words, in the reader's language, English filling the gaps.
     let mut text = HashMap::new();
     for l in ["EN", if fr { "FR" } else { "EN" }] {
-        for sheet in ["Journal", "Map Zones", "Tools", "UI", "Quests", "Belltown", "Inspect", "Titles", "Wanderers", "Prompts", "Fast Travel"] {
+        for sheet in ["Journal", "Map Zones", "Tools", "UI", "Quests", "Belltown", "Inspect", "Titles", "Wanderers", "Prompts", "Fast Travel", "Bay"] {
             if let Ok(f) = input.file(&format!("@texts/{l}_{sheet}")) {
                 text.extend(save::sheet(&f.bytes));
             }
@@ -270,7 +271,7 @@ pub fn analyze(input: &Input) -> Result<Report, DriverError> {
         .map(|(n, w)| {
             let bought = if w.flag.is_empty() { s.passes(&Check::Tool { names: vec![w.gives.to_string()] }) } else { s.passes(&Check::Flag { keys: vec![w.flag.to_string()] }) };
             // A key got elsewhere needs no buying.
-            let bought = bought || pickups::KEY_FLAGS.iter().any(|(gives, flag)| *gives == w.gives && s.passes(&Check::Flag { keys: vec![flag.to_string()] }));
+            let bought = bought || pickups::key_flag(w.gives).is_some_and(|flag| s.passes(&Check::Flag { keys: vec![flag.to_string()] }));
             let id = format!("shop-{}-{n}", w.merchant);
             spots.push((id.clone(), w.scene, w.x, w.y));
             let title = words.get(w.text).unwrap_or_else(|| w.gives.to_string());
@@ -295,19 +296,34 @@ pub fn analyze(input: &Input) -> Result<Report, DriverError> {
     let scene_areas: HashMap<String, String> =
         map_world.iter().flat_map(|w| w.rooms.iter()).map(|r| (r.scene.to_ascii_lowercase(), r.area.clone())).collect();
     let scene_area = |scene: &str| -> Option<String> {
-        let mut sc = scene.to_ascii_lowercase();
+        // A room the map does not draw stands in the one it is entered from.
+        let lower = scene.to_ascii_lowercase();
+        let mut sc = spawns::ENTRANCES.iter().find(|(from, _)| lower.starts_with(&from.to_ascii_lowercase())).map_or(lower, |e| e.1.to_ascii_lowercase());
+        if let Some(a) = scene_areas.get(&sc) {
+            return Some(words.zone(a));
+        }
+        // A scene the map draws only in parts (`_Main`, `_Left`); not an
+        // area's bare name (`Hang`), which every room of it would match.
+        if let Some(r) = map_world.iter().flat_map(|w| &w.rooms).find(|r| sc.contains('_') && part_of(&r.scene, &sc)) {
+            return Some(words.zone(&r.area));
+        }
+        // One of the Sea of Sorrow's rooms, by the pack's own list.
+        if let Some(a) = dlc::tracker().area_of_room(scene) {
+            return Some(words.zone(a));
+        }
+        // A variant of a room (`_boss`, `_Festival`) is in the room's area.
         loop {
+            sc = sc.rsplit_once('_')?.0.to_string();
             if let Some(a) = scene_areas.get(&sc) {
                 return Some(words.zone(a));
             }
-            sc = sc.rsplit_once('_')?.0.to_string();
         }
     };
     // Bosses, wishes, relics, maps, benches, rooms…: what the tracker adds.
     let (extra, placed) = tracker::sections(
         &tracked,
         &index,
-        &tracker::Ctx { words: &words, fr, max_act, act_now, steel: index.steel(), area_of_scene: &scene_area },
+        &tracker::Ctx { words: &words, fr, max_act, act_now, steel: index.steel(), area_of_scene: &scene_area, pack: None },
     );
     for (group, section) in extra {
         let group = match group.as_str() {
@@ -319,6 +335,28 @@ pub fn analyze(input: &Input) -> Result<Report, DriverError> {
         };
         report.sections.push(section.group(group));
     }
+    // The Sea of Sorrow expansion: a tab of its own.
+    let sea = t("Sea of Sorrow", "Sea of Sorrow");
+    let (pack, pack_placed) = dlc::sections(pd, scene_data, &index, &words, fr, index.steel(), &scene_area);
+    // Its fishing, a tab of its own: the gear, then the reelbugs by lure.
+    let fishing = t("Pêche", "Fishing");
+    report.sections.extend(pack.into_iter().map(|s| if s.id.starts_with("sosFish") { s.group(fishing) } else { s.group(sea) }));
+    let dlc_data = dlc::data();
+    for p in &pack_placed {
+        if let (Some(scene), Some((x, y))) = (&p.scene, p.spot) {
+            spots.push((p.id.clone(), dlc_scene(scene), x, y));
+        }
+    }
+    for c in &dlc_data.journal {
+        if let Some((scene, x, y)) = &c.spot {
+            spots.push((format!("journal-{}", c.key), scene.as_str(), *x, *y));
+        }
+    }
+    spots.extend(dlc_data.pickups.iter().map(|p| (dlc::pickup_id(p), p.scene.as_str(), p.x, p.y)));
+    spots.extend(dlc::reelbug_spots());
+    spots.extend(dlc_data.wares.iter().enumerate().filter(|(_, w)| !w.scene.is_empty()).map(|(n, w)| (dlc::ware_id(n, w), w.scene.as_str(), w.x, w.y)));
+    let mut placed = placed;
+    placed.extend(pack_placed);
     if let Some(w) = &map_world {
         // Everything else lying in the rooms, on the map for completeness.
         let area_of_scene = |scene: &str| w.rooms.iter().find(|r| r.scene.eq_ignore_ascii_case(scene)).map(|r| words.zone(&r.area));
@@ -387,7 +425,7 @@ pub fn analyze(input: &Input) -> Result<Report, DriverError> {
     }
     // The parts of the game in the order a player meets them: the tabs follow.
     let rank = |g: Option<&str>| {
-        [complete, t("Boss", "Bosses"), t("Vœux", "Wishes"), beyond, t("Exploration", "Exploration"), bestiary, t("Trouvailles", "Finds")]
+        [complete, t("Boss", "Bosses"), t("Vœux", "Wishes"), beyond, t("Exploration", "Exploration"), bestiary, t("Trouvailles", "Finds"), sea]
             .iter()
             .position(|x| Some(*x) == g)
             .unwrap_or(99)
@@ -403,6 +441,11 @@ pub fn analyze(input: &Input) -> Result<Report, DriverError> {
         }
     }
     Ok(report)
+}
+
+/// A room of the Sea of Sorrow, as the pack's data has it for all time.
+fn dlc_scene(scene: &str) -> &'static str {
+    dlc::tracker().scene(scene).unwrap_or("")
 }
 
 #[derive(Deserialize)]
@@ -422,6 +465,9 @@ struct Room {
     y: f32,
     w: f32,
     h: f32,
+    /// The group the game shows on its own (an island), laid out apart.
+    #[serde(default)]
+    group: Option<String>,
 }
 
 #[derive(Deserialize)]
@@ -489,9 +535,20 @@ impl Words {
         (!parts.is_empty()).then(|| parts.join(" "))
     }
 
+    /// A group's name as the game words it (an island), else its area's.
+    pub fn group(&self, group: &str, area: &str) -> String {
+        dlc::group_key(group).and_then(|k| self.get(k)).unwrap_or_else(|| self.zone(area))
+    }
+
     /// A map area's name as the game words it, from its id (`Bone`).
     pub fn zone(&self, area: &str) -> String {
-        ZONE_KEYS.iter().find(|(a, _)| *a == area).and_then(|(_, k)| self.get(k)).unwrap_or_else(|| area.replace('_', " "))
+        ZONE_KEYS
+            .iter()
+            .find(|(a, _)| *a == area)
+            .map(|(_, k)| *k)
+            .or_else(|| dlc::zone_key(area))
+            .and_then(|k| self.get(k))
+            .unwrap_or_else(|| area.replace('_', " "))
     }
 }
 
@@ -581,17 +638,22 @@ fn pharloom(
     words: &Words,
 ) -> GameMap {
     let mut map = GameMap::new("pharloom", "Pharloom", w.width, w.height);
-    let mut areas: Vec<&str> = w.rooms.iter().map(|r| r.area.as_str()).collect();
+    // An area, or a group of it laid apart (an island): each its region.
+    let mut areas: Vec<(&str, Option<&str>)> = w.rooms.iter().map(|r| (r.area.as_str(), r.group.as_deref())).collect();
     areas.sort();
     areas.dedup();
-    for area in &areas {
-        let rooms: Vec<&Room> = w.rooms.iter().filter(|r| r.area == *area).collect();
+    for (area, group) in &areas {
+        let rooms: Vec<&Room> = w.rooms.iter().filter(|r| r.area == *area && r.group.as_deref() == *group).collect();
         let x0 = rooms.iter().map(|r| r.x).fold(f32::MAX, f32::min);
         let y0 = rooms.iter().map(|r| r.y).fold(f32::MAX, f32::min);
         let x1 = rooms.iter().map(|r| r.x + r.w).fold(f32::MIN, f32::max);
         let y1 = rooms.iter().map(|r| r.y + r.h).fold(f32::MIN, f32::max);
-        // The game's own name for the area, as it spells it.
-        map = map.region(&format!("area:{area}"), words.zone(area), &[(x0, y0), (x1, y0), (x1, y1), (x0, y1)]);
+        // The game's own name for the area or the group, as it spells it.
+        let (id, name) = match group {
+            Some(g) => (format!("area:{area}:{g}"), words.group(g, area)),
+            None => (format!("area:{area}"), words.zone(area)),
+        };
+        map = map.region(&id, name, &[(x0, y0), (x1, y0), (x1, y1), (x0, y1)]);
     }
     // A scene's whole box: some rooms are drawn in several pieces.
     let scene_box = |scene: &str| -> Option<(f32, f32, f32, f32)> {
@@ -603,6 +665,11 @@ fn pharloom(
             let rooms: Vec<&Room> = w.rooms.iter().filter(|r| r.scene.eq_ignore_ascii_case(scene)).collect();
             if !rooms.is_empty() {
                 break rooms;
+            }
+            // A scene the map draws only in parts (`_Left`, `_Right`).
+            let parts: Vec<&Room> = w.rooms.iter().filter(|r| part_of(&r.scene, scene)).collect();
+            if !parts.is_empty() {
+                break parts;
             }
             scene = scene.rsplit_once('_')?.0;
         };
@@ -617,7 +684,7 @@ fn pharloom(
     let drawn = |scene: &'static str| -> Option<&str> {
         let mut s = spawns::ENTRANCES.iter().find(|(from, _)| scene.to_ascii_lowercase().starts_with(&from.to_ascii_lowercase())).map_or(scene, |e| e.1);
         loop {
-            if let Some(r) = w.rooms.iter().find(|r| r.scene.eq_ignore_ascii_case(s)) {
+            if let Some(r) = w.rooms.iter().find(|r| r.scene.eq_ignore_ascii_case(s)).or_else(|| w.rooms.iter().find(|r| part_of(&r.scene, s))) {
                 return Some(r.scene.as_str());
             }
             s = s.rsplit_once('_')?.0;
@@ -633,10 +700,9 @@ fn pharloom(
     let frame = calibrate(&ats, &scenes, &scene_box);
     let mut used_pins: Vec<usize> = Vec::new();
     for section in sections {
+        let category = layer(section);
         for item in &section.items {
-            let marker = |x: f32, y: f32| {
-                MapMarker::at(format!("m-{}", item.id), item.title.clone(), x, y).item(item.id.clone()).category(section.title.clone())
-            };
+            let marker = |x: f32, y: f32| MapMarker::at(format!("m-{}", item.id), item.title.clone(), x, y).item(item.id.clone()).category(category.clone());
             // A station: the game's own pin for it, in the area it is named after.
             if let Some(kind) = match section.id.as_str() {
                 "bellways" => Some("pin_stag_station"),
@@ -726,8 +792,15 @@ fn pharloom(
         }
     }
     // On the map for completeness, shown on demand.
-    for section in sections.iter().filter(|s| ["items", "rosaries", "rocks", "fossils", "journal", "journal-optional", "walls", "coralWalls", "levers", "roomsAll", "benches", "arenas", "voidMasses"].contains(&s.id.as_str())) {
-        map = map.hide_layer(section.title.clone());
+    for section in sections.iter().filter(|s| {
+        [
+            "items", "rosaries", "rocks", "fossils", "journal", "journal-optional", "walls", "coralWalls", "levers", "roomsAll", "benches", "arenas", "voidMasses",
+            // The Sea of Sorrow's, likewise.
+            "sosJournal", "sosRosaries", "sosFossils", "sosWalls", "sosLevers", "sosRoomsAll", "sosBenches", "sosArenas", "sosChests", "sosCocoons",
+        ]
+        .contains(&s.id.as_str())
+    }) {
+        map = map.hide_layer(layer(section));
     }
     // The game's own places: benches, Bellways, merchants. They never count.
     for (i, p) in w.pins.iter().enumerate() {
@@ -740,6 +813,22 @@ fn pharloom(
         }
     }
     map
+}
+
+/// Whether the map's room `room` is a part of scene `scene` (`Bay_01_Main`
+/// of `Bay_01`): the game draws some rooms only in parts.
+fn part_of(room: &str, scene: &str) -> bool {
+    room.len() > scene.len() + 1 && room.as_bytes()[scene.len()] == b'_' && room[..scene.len()].eq_ignore_ascii_case(scene)
+}
+
+/// A section's layer on the map: its title, and for the Sea of Sorrow's the
+/// pack's name before it, so that its bosses or benches are not the base
+/// game's.
+fn layer(section: &Section) -> String {
+    match &section.group {
+        Some(g) if section.id.starts_with("sos") => format!("{g} · {}", section.title),
+        _ => section.title.clone(),
+    }
 }
 
 /// The name of one piece of a numbered collection, in the reader's language.
@@ -815,6 +904,15 @@ impl State<'_> {
 
 #[cfg(test)]
 mod tests {
+    #[test]
+    fn a_scene_drawn_in_parts() {
+        assert!(super::part_of("Bay_01_Main", "Bay_01"));
+        assert!(super::part_of("bay_island_twins_left", "Bay_Island_Twins"));
+        assert!(!super::part_of("Bay_01", "Bay_01"));
+        assert!(!super::part_of("Bay_01b", "Bay_01"));
+        assert!(!super::part_of("Bay_0", "Bay_01"));
+    }
+
     #[test]
     fn checks_add_up_to_one_hundred() {
         let data: super::Data = serde_json::from_str(super::CHECKS).unwrap();

@@ -122,5 +122,21 @@
   "STEEL_SOUL": {
     "en": "Steel Soul mode opens once the game is finished; a single death ends the save.",
     "fr": "Le mode Âme d'acier s'ouvre une fois le jeu fini ; une seule mort efface la partie."
+  },
+  "BAY_DEFEAT_BLUEBLOOD": {
+    "en": "Sea of Sorrow: Captain Blueblood is one of the expansion's bosses; the Sea of Sorrow tab follows the fight in its Bosses list.",
+    "fr": "Sea of Sorrow : le capitaine Sang-Bleu est l'un des boss de l'extension ; l'onglet Sea of Sorrow suit le combat dans sa liste Boss."
+  },
+  "BAY_DEFEAT_ANGEL": {
+    "en": "Sea of Sorrow: Plasmidia is one of the expansion's bosses; the Sea of Sorrow tab follows the fight in its Bosses list.",
+    "fr": "Sea of Sorrow : Plasmidia est l'un des boss de l'extension ; l'onglet Sea of Sorrow suit le combat dans sa liste Boss."
+  },
+  "BAY_GET_SUB": {
+    "en": "Sea of Sorrow: the Seaswimmer takes you to the region's farther places; the Sea of Sorrow tab lists the places found in its Places list.",
+    "fr": "Sea of Sorrow : le Marinaute mène aux lieux les plus éloignés de la région ; l'onglet Sea of Sorrow liste les lieux trouvés dans sa liste Lieux."
+  },
+  "BAY_GET_MEMENTO": {
+    "en": "Sea of Sorrow: the Reeler's Memento rewards fishing. Catch reelbugs with the Linecaster all over Pharloom and hang them on the board; the Sea of Sorrow tab lists all 60, where each bites and which are caught or hung.",
+    "fr": "Sea of Sorrow : le souvenir du Maître Ligneur récompense la pêche. Pêche les insectes aquatiques avec le Tisse-ligne dans tout Pharloom et accroche-les au tableau ; l'onglet Sea of Sorrow liste les 60, où chacun mord et lesquels sont pêchés ou accrochés."
   }
 }

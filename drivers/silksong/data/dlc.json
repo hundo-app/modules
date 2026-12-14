@@ -1,0 +1,8619 @@
+{
+"areas": {
+"Bay_Fort": "Map Zones/BAY_FORT",
+"BlueIsland": "Bay/BAY_LOCATION_BLUEISLAND",
+"Galleon": "Bay/AREA_PIRATE_FLAGSHIP",
+"Kelp_Forest": "Map Zones/KELP_FOREST",
+"Pharloom_Bay": "Map Zones/PHARLOOM_BAY",
+"Undersea": "Map Zones/UNDERSEA"
+},
+"groups": {
+"Bay_Fort": "Fast Travel/BAY_LOCATION_FORT",
+"Bay_Island": "Fast Travel/BAY_LOCATION_BLUEISLAND",
+"Bay_Island_Clam": "Fast Travel/BAY_LOCATION_CLAM",
+"Bay_Island_Pillars": "Fast Travel/BAY_LOCATION_PILLARS",
+"Bay_Island_Tavern": "Fast Travel/BAY_LOCATION_TAVERN",
+"Bay_Island_Test": "Fast Travel/BAY_LOCATION_REEF",
+"Bay_Island_Twins": "Fast Travel/BAY_LOCATION_TWINS",
+"Bay_Mansion": "Fast Travel/BAY_LOCATION_MANSION",
+"Galleon": "Bay/AREA_PIRATE_FLAGSHIP",
+"Kelp_Forest": "Bay/BAY_DEEPCAVE"
+},
+"journal": [
+{
+"areas": [
+"Undersea",
+"Galleon",
+"Bay_Fort"
+],
+"image": "pirate-cannonball",
+"key": "Pirate Cannonball",
+"kills": 12,
+"required": false,
+"spot": [
+"Bay_Armada",
+0.821,
+0.193
+],
+"text": "PIRATE_CANNONBALL"
+},
+{
+"areas": [
+"Bay_Fort",
+"Undersea",
+"Galleon",
+"Kelp_Forest"
+],
+"image": "pirate-crab",
+"key": "Pirate Crab",
+"kills": 12,
+"required": false,
+"spot": [
+"Bay_Fort_09",
+0.711,
+0.274
+],
+"text": "PIRATE_CRAB"
+},
+{
+"areas": [
+"Pharloom_Bay",
+"Undersea",
+"Bay_Fort"
+],
+"image": "saltspore",
+"key": "Saltspore",
+"kills": 30,
+"required": false,
+"spot": [
+"Bay_02",
+0.205,
+0.233
+],
+"text": "SALTSPORE"
+},
+{
+"areas": [
+"Kelp_Forest"
+],
+"image": "jelly_giant",
+"key": "Jelly Giant",
+"kills": 4,
+"required": false,
+"spot": [
+"Bay_Cave_06",
+0.524,
+0.892
+],
+"text": "JELLY_GIANT"
+},
+{
+"areas": [
+"Undersea",
+"BlueIsland"
+],
+"image": "woodtock-small",
+"key": "Woodtock Small",
+"kills": 8,
+"required": false,
+"spot": [
+"Bay_Island",
+0.596,
+0.08
+],
+"text": "WOODTOCK_SMALL"
+},
+{
+"areas": [
+"Bay_Fort",
+"Undersea",
+"Pharloom_Bay"
+],
+"image": "prawn",
+"key": "Prawn",
+"kills": 12,
+"required": false,
+"spot": [
+"Bay_Fort_07",
+0.026,
+0.246
+],
+"text": "PRAWN"
+},
+{
+"areas": [
+"Undersea",
+"Kelp_Forest"
+],
+"image": "clam_goomba",
+"key": "Clam Goomba",
+"kills": 8,
+"required": false,
+"spot": [
+"Bay_Island_Clam",
+0.663,
+0.512
+],
+"text": "CLAM_GOOMBA"
+},
+{
+"areas": [
+"Undersea"
+],
+"image": "catcher",
+"key": "Catcher",
+"kills": 12,
+"required": false,
+"spot": [
+"Bay_Island_Test",
+0.382,
+0.066
+],
+"text": "CATCHER"
+},
+{
+"areas": [
+"Undersea",
+"Bay_Fort"
+],
+"image": "pirate-huge",
+"key": "Pirate Huge",
+"kills": 2,
+"required": false,
+"spot": [
+"Bay_Armada",
+0.428,
+0.136
+],
+"text": "PIRATE_HUGE"
+},
+{
+"areas": [
+"Undersea"
+],
+"image": "clam_air",
+"key": "Clam Air",
+"kills": 8,
+"required": false,
+"spot": [
+"Bay_Island_Clam",
+0.65,
+0.122
+],
+"text": "CLAM_AIR"
+},
+{
+"areas": [
+"Undersea",
+"Bay_Fort",
+"Pharloom_Bay"
+],
+"image": "squid",
+"key": "Squid",
+"kills": 10,
+"required": false,
+"spot": [
+"Bay_Island_Twins",
+0.341,
+0.199
+],
+"text": "SQUID"
+},
+{
+"areas": [
+"BlueIsland"
+],
+"image": "blueblood whale",
+"key": "Blueblood Whale",
+"kills": 1,
+"required": false,
+"text": "BLUEBLOOD_WHALE"
+},
+{
+"areas": [],
+"image": "blueblood angel",
+"key": "Blueblood Angel",
+"kills": 1,
+"required": false,
+"text": "BLUEBLOOD_ANGEL"
+},
+{
+"areas": [
+"Undersea"
+],
+"image": "catcher-fly",
+"key": "Catcher Fly",
+"kills": 8,
+"required": false,
+"spot": [
+"Bay_Raft",
+0.633,
+0.037
+],
+"text": "CATCHER_FLY"
+},
+{
+"areas": [
+"Undersea"
+],
+"image": "squid-blueblood",
+"key": "Squid Blueblood",
+"kills": 8,
+"required": false,
+"spot": [
+"Bay_Island",
+0.606,
+0.158
+],
+"text": "SQUID_BLUEBLOOD"
+},
+{
+"areas": [
+"Undersea",
+"Bay_Fort",
+"Kelp_Forest",
+"Galleon"
+],
+"image": "pirate-hookfly",
+"key": "Pirate Hookfly",
+"kills": 15,
+"required": false,
+"spot": [
+"Bay_Armada",
+0.155,
+0.144
+],
+"text": "PIRATE_HOOKFLY"
+},
+{
+"areas": [
+"Undersea"
+],
+"image": "catcher-long",
+"key": "Catcher Long",
+"kills": 10,
+"required": false,
+"spot": [
+"Bay_Island_Test",
+0.363,
+0.098
+],
+"text": "CATCHER_LONG"
+},
+{
+"areas": [
+"Pharloom_Bay",
+"Bay_Fort",
+"Undersea"
+],
+"image": "gull-small",
+"key": "Gull Small",
+"kills": 25,
+"required": false,
+"spot": [
+"Bay_02",
+0.235,
+0.051
+],
+"text": "GULL_SMALL"
+},
+{
+"areas": [
+"Undersea"
+],
+"image": "gull-boss",
+"key": "Gull Boss",
+"kills": 1,
+"required": false,
+"spot": [
+"Bay_Island_Pillars",
+0.275,
+0.796
+],
+"text": "GULL_BOSS"
+},
+{
+"areas": [
+"Kelp_Forest"
+],
+"image": "pirate-boss-kelp",
+"key": "Pirate Boss Kelp",
+"kills": 1,
+"required": false,
+"spot": [
+"Bay_Cave_11",
+0.936,
+0.781
+],
+"text": "PIRATE_BOSS_KELP"
+},
+{
+"areas": [
+"Pharloom_Bay",
+"Undersea",
+"Bay_Fort"
+],
+"image": "gull-mid",
+"key": "Gull Mid",
+"kills": 10,
+"required": false,
+"spot": [
+"Bay_02",
+0.518,
+0.941
+],
+"text": "GULL_MID"
+},
+{
+"areas": [
+"Undersea",
+"Bay_Fort",
+"Kelp_Forest",
+"Galleon"
+],
+"image": "pirate-fly",
+"key": "Pirate Fly",
+"kills": 32,
+"required": false,
+"spot": [
+"Bay_Armada",
+0.761,
+0.23
+],
+"text": "PIRATE_FLY"
+},
+{
+"areas": [
+"Undersea",
+"BlueIsland"
+],
+"image": "woodtock-large",
+"key": "Woodtock Large",
+"kills": 6,
+"required": false,
+"spot": [
+"Bay_Island",
+0.445,
+0.109
+],
+"text": "WOODTOCK_LARGE"
+},
+{
+"areas": [],
+"image": "flying_reelbug",
+"key": "Flying Reelbug",
+"kills": 40,
+"required": false,
+"text": "FLYING_REELBUG"
+},
+{
+"areas": [
+"Kelp_Forest"
+],
+"image": "jelly_tiny",
+"key": "Jelly Tiny",
+"kills": 40,
+"required": false,
+"spot": [
+"Bay_Cave_02",
+0.548,
+0.739
+],
+"text": "JELLY_TINY"
+},
+{
+"areas": [
+"Kelp_Forest"
+],
+"image": "prawn_kelp",
+"key": "Prawn Kelp",
+"kills": 10,
+"required": false,
+"spot": [
+"Bay_Cave_04",
+0.357,
+0.493
+],
+"text": "PRAWN_KELP"
+},
+{
+"areas": [],
+"image": "pirate-boss",
+"key": "Pirate Boss",
+"kills": 1,
+"required": false,
+"text": "PIRATE_BOSS"
+},
+{
+"areas": [
+"Undersea",
+"Bay_Fort",
+"Galleon",
+"Kelp_Forest"
+],
+"image": "pirate-hookshot",
+"key": "Pirate Hookshot",
+"kills": 32,
+"required": false,
+"spot": [
+"Bay_Armada",
+0.369,
+0.269
+],
+"text": "PIRATE_HOOKSHOT"
+}
+],
+"pickups": [
+{
+"gives": "Rosary_Set_Medium",
+"id": "Collectable Item Pickup",
+"int": false,
+"kind": "item",
+"scene": "Bay_02",
+"text": "INV_NAME_COIN_SET_M",
+"x": 0.076,
+"y": 0.228
+},
+{
+"gives": "Bay Gull Egg",
+"id": "Collectable Item Pickup Egg (2)",
+"int": false,
+"kind": "item",
+"scene": "Bay_02",
+"text": "INV_NAME_GULLEGG",
+"x": 0.388,
+"y": 0.712
+},
+{
+"gives": "Bay Gull Egg",
+"id": "Collectable Item Pickup Egg (5)",
+"int": false,
+"kind": "item",
+"scene": "Bay_02",
+"text": "INV_NAME_GULLEGG",
+"x": 0.51,
+"y": 0.937
+},
+{
+"gives": "Bay Gull Egg",
+"id": "Collectable Item Pickup Egg (3)",
+"int": false,
+"kind": "item",
+"scene": "Bay_02",
+"text": "INV_NAME_GULLEGG",
+"x": 0.524,
+"y": 0.934
+},
+{
+"gives": "Bay Gull Egg",
+"id": "Collectable Item Pickup Egg (4)",
+"int": false,
+"kind": "item",
+"scene": "Bay_02",
+"text": "INV_NAME_GULLEGG",
+"x": 0.229,
+"y": 0.05
+},
+{
+"gives": "Bay Gull Egg",
+"id": "Collectable Item Pickup Egg",
+"int": false,
+"kind": "item",
+"scene": "Bay_02",
+"text": "INV_NAME_GULLEGG",
+"x": 0.049,
+"y": 0.735
+},
+{
+"gives": "Bay Gull Egg",
+"id": "Collectable Item Pickup Egg (1)",
+"int": false,
+"kind": "item",
+"scene": "Bay_02",
+"text": "INV_NAME_GULLEGG",
+"x": 0.329,
+"y": 0.344
+},
+{
+"gives": "",
+"id": "Shell Shard Fossil Barnacle",
+"int": true,
+"kind": "fossil",
+"scene": "Bay_03",
+"text": "",
+"x": 0.825,
+"y": 0.217
+},
+{
+"gives": "",
+"id": "Shell Shard Fossil Barnacle (1)",
+"int": true,
+"kind": "fossil",
+"scene": "Bay_03",
+"text": "",
+"x": 0.851,
+"y": 0.244
+},
+{
+"gives": "",
+"id": "Shell Shard Fossil Dustpen Tall (3)",
+"int": true,
+"kind": "fossil",
+"scene": "Bay_05",
+"text": "",
+"x": 0.074,
+"y": 0.389
+},
+{
+"gives": "",
+"id": "rosary_cache_hang",
+"int": true,
+"kind": "rosary",
+"scene": "Bay_05",
+"text": "",
+"x": 0.316,
+"y": 0.121
+},
+{
+"gives": "Fishing Hook",
+"id": "Collectable Item Pickup",
+"int": false,
+"kind": "item",
+"scene": "Bay_06",
+"text": "INV_NAME_LURE",
+"x": 0.451,
+"y": 0.869
+},
+{
+"gives": "",
+"id": "Shell Shard Fossil Barnacle large Variant",
+"int": true,
+"kind": "fossil",
+"scene": "Bay_Cave_01",
+"text": "",
+"x": 0.664,
+"y": 0.871
+},
+{
+"gives": "",
+"id": "Shell Shard Fossil Barnacle Variant",
+"int": true,
+"kind": "fossil",
+"scene": "Bay_Cave_01",
+"text": "",
+"x": 0.684,
+"y": 0.877
+},
+{
+"gives": "",
+"id": "Shell Shard Fossil Barnacle large Variant",
+"int": true,
+"kind": "fossil",
+"scene": "Bay_Cave_04",
+"text": "",
+"x": 0.685,
+"y": 0.786
+},
+{
+"gives": "",
+"id": "Shell Shard Fossil Barnacle Variant",
+"int": true,
+"kind": "fossil",
+"scene": "Bay_Cave_04",
+"text": "",
+"x": 0.697,
+"y": 0.732
+},
+{
+"gives": "Rosary_Set_Huge_Pearl",
+"id": "Collectable Item Pickup",
+"int": false,
+"kind": "item",
+"scene": "Bay_Cave_05",
+"text": "INV_NAME_COIN_SET_PEARL",
+"x": 0.305,
+"y": 0.873
+},
+{
+"gives": "Psalm Cylinder Bay Kelp Caves",
+"id": "Collectable Item Pickup Snag",
+"int": false,
+"kind": "item",
+"scene": "Bay_Cave_07",
+"text": "RELIC_PSALM_CYLINDER_BAY",
+"x": -1.0,
+"y": -1.0
+},
+{
+"gives": "Deep Pearl",
+"id": "Pickup Return",
+"int": false,
+"kind": "tool",
+"scene": "Bay_Cave_10",
+"text": "DEEP_PEARL_NAME",
+"x": 0.44,
+"y": 0.095
+},
+{
+"gives": "Bay Wayfinder Stone",
+"id": "Collectable Item Pickup Return",
+"int": false,
+"kind": "item",
+"scene": "Bay_Cave_11",
+"text": "INV_NAME_BAY_WAYSTONE",
+"x": 0.897,
+"y": 0.74
+},
+{
+"gives": "",
+"id": "Shell Shard Fossil Tiny Egg",
+"int": true,
+"kind": "fossil",
+"scene": "Bay_Fort_06",
+"text": "",
+"x": 0.861,
+"y": 0.048
+},
+{
+"gives": "",
+"id": "Shell Shard Fossil Mid Variant",
+"int": true,
+"kind": "fossil",
+"scene": "Bay_Fort_06",
+"text": "",
+"x": 0.863,
+"y": 0.028
+},
+{
+"gives": "",
+"id": "Shell Shard Fossil Barnacle Variant",
+"int": true,
+"kind": "fossil",
+"scene": "Bay_Fort_06",
+"text": "",
+"x": 0.838,
+"y": 0.046
+},
+{
+"gives": "Bone Record Bay Fort",
+"id": "Collectable Item Pickup",
+"int": false,
+"kind": "item",
+"scene": "Bay_Fort_07",
+"text": "RELIC_BONE_RECORD_BAY_FORT",
+"x": 0.174,
+"y": 0.789
+},
+{
+"gives": "Crest Socket Unlocker",
+"id": "BayFortMemoryLocket",
+"int": false,
+"kind": "item",
+"scene": "Bay_Fort_07",
+"text": "INV_NAME_CREST_SOCKET",
+"x": 0.011,
+"y": 0.147
+},
+{
+"gives": "Shard Pouch",
+"id": "Collectable Item Pickup",
+"int": false,
+"kind": "item",
+"scene": "Bay_Fort_10",
+"text": "INV_NAME_SHARD_POUCH",
+"x": 0.189,
+"y": 0.663
+},
+{
+"gives": "Dustpilo",
+"id": "Collectable Item Pickup",
+"int": false,
+"kind": "tool",
+"scene": "Bay_Fort_11",
+"text": "BAY_TOOL_SALTPILO_NAME",
+"x": 0.963,
+"y": 0.584
+},
+{
+"gives": "",
+"id": "Geo Small Persistent",
+"int": false,
+"kind": "rosary",
+"scene": "Bay_Fort_12",
+"text": "",
+"x": 0.725,
+"y": 0.508
+},
+{
+"gives": "",
+"id": "Geo Small Persistent (1)",
+"int": false,
+"kind": "rosary",
+"scene": "Bay_Fort_12",
+"text": "",
+"x": 0.708,
+"y": 0.508
+},
+{
+"gives": "",
+"id": "Geo Small Persistent (2)",
+"int": false,
+"kind": "rosary",
+"scene": "Bay_Fort_12",
+"text": "",
+"x": 0.624,
+"y": 0.508
+},
+{
+"gives": "",
+"id": "Geo Small Persistent (3)",
+"int": false,
+"kind": "rosary",
+"scene": "Bay_Fort_12",
+"text": "",
+"x": 0.671,
+"y": 0.508
+},
+{
+"gives": "",
+"id": "Shell Shard Fossil Barnacle large Variant",
+"int": true,
+"kind": "fossil",
+"scene": "Bay_Fort_13",
+"text": "",
+"x": 0.503,
+"y": 0.774
+},
+{
+"gives": "Crest Socket Unlocker",
+"id": "BayFortMemoryLocket",
+"int": false,
+"kind": "item",
+"scene": "Bay_Fort_Sub",
+"text": "INV_NAME_CREST_SOCKET",
+"x": 0.313,
+"y": 0.36
+},
+{
+"gives": "Rosary_Set_Small",
+"id": "Collectable Item Pickup",
+"int": false,
+"kind": "item",
+"scene": "Bay_Island",
+"text": "INV_NAME_COIN_SET_S",
+"x": 0.43,
+"y": 0.148
+},
+{
+"gives": "",
+"id": "Shell Shard Fossil Tiny Egg (1)",
+"int": true,
+"kind": "fossil",
+"scene": "Bay_Island",
+"text": "",
+"x": 0.482,
+"y": 0.321
+},
+{
+"gives": "",
+"id": "Shell Shard Fossil Tiny Egg",
+"int": true,
+"kind": "fossil",
+"scene": "Bay_Island",
+"text": "",
+"x": 0.482,
+"y": 0.312
+},
+{
+"gives": "",
+"id": "Shell Shard Fossil Tiny Front",
+"int": true,
+"kind": "fossil",
+"scene": "Bay_Island",
+"text": "",
+"x": 0.487,
+"y": 0.333
+},
+{
+"gives": "",
+"id": "Shell Shard Fossil Clam Small Front Variant",
+"int": true,
+"kind": "fossil",
+"scene": "Bay_Island_Clam",
+"text": "",
+"x": 0.67,
+"y": 0.571
+},
+{
+"gives": "Fishing Hook",
+"id": "Collectable Item Pickup",
+"int": false,
+"kind": "item",
+"scene": "Bay_Island_Clam",
+"text": "INV_NAME_LURE",
+"x": 0.717,
+"y": 0.027
+},
+{
+"gives": "",
+"id": "Shell Shard Fossil Clam Large Variant",
+"int": true,
+"kind": "fossil",
+"scene": "Bay_Island_Clam",
+"text": "",
+"x": 0.674,
+"y": 0.57
+},
+{
+"gives": "",
+"id": "Shell Shard Fossil Clam Small Variant",
+"int": true,
+"kind": "fossil",
+"scene": "Bay_Island_Clam",
+"text": "",
+"x": 0.677,
+"y": 0.571
+},
+{
+"gives": "Bay Island Lab Key",
+"id": "Collectable Item Pickup",
+"int": false,
+"kind": "item",
+"scene": "Bay_Island_Lab",
+"text": "INV_NAME_BAY_LAB_KEY",
+"x": 0.615,
+"y": 0.22
+},
+{
+"gives": "Giant Gull Remains",
+"id": "Collectable Item Pickup",
+"int": false,
+"kind": "item",
+"scene": "Bay_Island_Pillars",
+"text": "INV_NAME_GIANT_GULL_REMAINS",
+"x": 0.276,
+"y": 0.796
+},
+{
+"gives": "Fort Cell Key",
+"id": "Collectable Item Pickup Brig Key",
+"int": false,
+"kind": "item",
+"scene": "Bay_Island_Test",
+"text": "INV_NAME_FORT_CELL_KEY",
+"x": 0.688,
+"y": 0.056
+},
+{
+"gives": "Fishing Hook",
+"id": "Collectable Item Pickup Fishing Hook",
+"int": false,
+"kind": "item",
+"scene": "Bay_Island_Test",
+"text": "INV_NAME_LURE",
+"x": 0.294,
+"y": 0.063
+},
+{
+"gives": "Shard Pouch",
+"id": "Collectable Item Pickup",
+"int": false,
+"kind": "item",
+"scene": "Bay_Island_Test",
+"text": "INV_NAME_SHARD_POUCH",
+"x": 0.505,
+"y": 0.173
+},
+{
+"gives": "",
+"id": "Geo Small Persistent",
+"int": false,
+"kind": "rosary",
+"scene": "Bay_Island_Twins",
+"text": "",
+"x": 0.27,
+"y": 0.588
+},
+{
+"gives": "",
+"id": "Geo Small Persistent (1)",
+"int": false,
+"kind": "rosary",
+"scene": "Bay_Island_Twins",
+"text": "",
+"x": 0.271,
+"y": 0.588
+},
+{
+"gives": "",
+"id": "Geo Small Persistent (2)",
+"int": false,
+"kind": "rosary",
+"scene": "Bay_Island_Twins",
+"text": "",
+"x": 0.276,
+"y": 0.588
+},
+{
+"gives": "Fishing Hook",
+"id": "Collectable Item Pickup",
+"int": false,
+"kind": "item",
+"scene": "Bay_Island_Twins",
+"text": "INV_NAME_LURE",
+"x": 0.322,
+"y": 0.343
+},
+{
+"gives": "Rosary_Set_Large",
+"id": "Collectable Item Pickup",
+"int": false,
+"kind": "item",
+"scene": "Bay_Mansion",
+"text": "INV_NAME_COIN_SET_M2",
+"x": 0.593,
+"y": 0.66
+},
+{
+"gives": "Seal Chit Bay Mansion Basement",
+"id": "Collectable Item Pickup",
+"int": false,
+"kind": "item",
+"scene": "Bay_Mansion_Basement",
+"text": "RELIC_SEAL_CHIT_MANSION_BASEMENT",
+"x": 0.945,
+"y": 0.329
+},
+{
+"gives": "Mansion Locket",
+"id": "Collectable Item Pickup (1)",
+"int": false,
+"kind": "item",
+"scene": "Bay_Mansion_Interior_top",
+"text": "INV_NAME_LOCKET_LURE",
+"x": 0.977,
+"y": 0.831
+}
+],
+"reelbugs": [
+{
+"desc": "Bay/INV_DESC_RB_GOURD",
+"lure": "basic",
+"name": "Reelbug Gourd",
+"region": "Bay/RB_HINT_AQUEDUCT",
+"regionName": "Aqueduct",
+"spots": [
+{
+"at": [
+0.583,
+0.058
+],
+"scene": "Aqueduct_01",
+"share": 0.231
+},
+{
+"at": [
+0.087,
+0.059
+],
+"scene": "Aqueduct_05",
+"share": 0.231
+},
+{
+"at": [
+0.839,
+0.038
+],
+"scene": "Aqueduct_06",
+"share": 0.231
+},
+{
+"at": [
+0.415,
+0.055
+],
+"scene": "Aqueduct_03",
+"share": 0.208
+},
+{
+"at": [
+0.359,
+0.133
+],
+"scene": "Aqueduct_04",
+"share": 0.208
+},
+{
+"at": [
+0.464,
+0.07
+],
+"scene": "Aqueduct_08",
+"share": 0.208
+}
+],
+"sprite": "RB_Swamp_Grey_Shellwood_gourd",
+"text": "Bay/INV_NAME_RB_GOURD",
+"tier": 1
+},
+{
+"desc": "Bay/INV_DESC_RB_MOSQUITO_SPIT",
+"lure": "basic",
+"name": "Reelbug Mosquito Spit Larva",
+"region": "Bay/RB_HINT_AQUEDUCT",
+"regionName": "Aqueduct",
+"spots": [
+{
+"at": [
+0.583,
+0.058
+],
+"scene": "Aqueduct_01",
+"share": 0.385
+},
+{
+"at": [
+0.087,
+0.059
+],
+"scene": "Aqueduct_05",
+"share": 0.385
+},
+{
+"at": [
+0.839,
+0.038
+],
+"scene": "Aqueduct_06",
+"share": 0.385
+},
+{
+"at": [
+0.415,
+0.055
+],
+"scene": "Aqueduct_03",
+"share": 0.333
+},
+{
+"at": [
+0.359,
+0.133
+],
+"scene": "Aqueduct_04",
+"share": 0.333
+},
+{
+"at": [
+0.464,
+0.07
+],
+"scene": "Aqueduct_08",
+"share": 0.333
+}
+],
+"sprite": "RB_swamp_mosquito_spit_larvae",
+"text": "Bay/INV_NAME_RB_MOSQUITO_SPIT",
+"tier": 0
+},
+{
+"desc": "Bay/INV_DESC_RB_ANGEL",
+"lure": "basic",
+"name": "Reelbug Angel",
+"region": "Bay/RB_HINT_CITADEL",
+"regionName": "Citadel",
+"spots": [
+{
+"at": [
+0.531,
+0.275
+],
+"scene": "Hang_09",
+"share": 0.242
+},
+{
+"at": [
+0.159,
+0.025
+],
+"scene": "Hang_13",
+"share": 0.242
+},
+{
+"at": [
+0.738,
+0.476
+],
+"scene": "Hang_02",
+"share": 0.086
+},
+{
+"at": [
+0.628,
+0.043
+],
+"scene": "Hang_03",
+"share": 0.086
+},
+{
+"at": [
+0.553,
+0.089
+],
+"scene": "Hang_10",
+"share": 0.086
+}
+],
+"sprite": "RB_Hang_angel",
+"text": "Bay/INV_NAME_RB_ANGEL",
+"tier": 2
+},
+{
+"desc": "Bay/INV_DESC_RB_GOLDSPINDLE",
+"lure": "basic",
+"name": "Reelbug Gold Spindle",
+"region": "Bay/RB_HINT_CITADEL",
+"regionName": "Citadel",
+"spots": [
+{
+"at": [
+0.531,
+0.275
+],
+"scene": "Hang_09",
+"share": 0.303
+},
+{
+"at": [
+0.159,
+0.025
+],
+"scene": "Hang_13",
+"share": 0.303
+},
+{
+"at": [
+0.738,
+0.476
+],
+"scene": "Hang_02",
+"share": 0.286
+},
+{
+"at": [
+0.628,
+0.043
+],
+"scene": "Hang_03",
+"share": 0.286
+},
+{
+"at": [
+0.553,
+0.089
+],
+"scene": "Hang_10",
+"share": 0.286
+}
+],
+"sprite": "RB_goldspindle",
+"text": "Bay/INV_NAME_RB_GOLDSPINDLE",
+"tier": 1
+},
+{
+"desc": "Bay/INV_DESC_RB_DEEPFLY",
+"lure": "basic",
+"name": "Reelbug Deep Fly",
+"region": "Bay/RB_HINT_DEEPCAVE",
+"regionName": "Deep Cave",
+"spots": [
+{
+"at": [
+0.357,
+0.064
+],
+"scene": "Bay_Cave_10",
+"share": 0.364
+}
+],
+"sprite": "RB_Baydeep_fly",
+"text": "Bay/INV_NAME_RB_DEEPFLY",
+"tier": 2
+},
+{
+"desc": "Bay/INV_DESC_RB_JELLYGRAND",
+"lure": "basic",
+"name": "Reelbug Grand Jelly",
+"region": "Bay/RB_HINT_DEEPCAVE",
+"regionName": "Deep Cave",
+"spots": [
+{
+"at": [
+0.357,
+0.064
+],
+"scene": "Bay_Cave_10",
+"share": 0.227
+}
+],
+"sprite": "RB_Bay_jelly_grand",
+"text": "Bay/INV_NAME_RB_JELLYGRAND",
+"tier": 2
+},
+{
+"desc": "Bay/INV_DESC_RB_ROCKGLOW",
+"lure": "lava",
+"name": "Reelbug Rock Glow",
+"region": "Bay/RB_HINT_DOCKS",
+"regionName": "Docks",
+"spots": [
+{
+"at": [
+0.207,
+0.206
+],
+"scene": "Abyss_09",
+"share": 0.286
+},
+{
+"at": [
+0.273,
+0.008
+],
+"scene": "Dock_11",
+"share": 0.286
+},
+{
+"at": [
+0.759,
+0.278
+],
+"scene": "Dock_12",
+"share": 0.286
+},
+{
+"at": [
+0.359,
+0.035
+],
+"scene": "Dock_13",
+"share": 0.286
+},
+{
+"at": [
+0.513,
+0.053
+],
+"scene": "Dock_15",
+"share": 0.286
+},
+{
+"at": [
+0.804,
+0.025
+],
+"scene": "Dock_02",
+"share": 0.132
+},
+{
+"at": [
+0.484,
+0.016
+],
+"scene": "Dock_02b",
+"share": 0.132
+},
+{
+"at": [
+0.488,
+0.029
+],
+"scene": "Dock_03c",
+"share": 0.132
+},
+{
+"at": [
+0.353,
+0.036
+],
+"scene": "Dock_04",
+"share": 0.132
+},
+{
+"at": [
+0.954,
+0.072
+],
+"scene": "Room_Forge",
+"share": 0.132
+},
+{
+"at": [
+0.0,
+0.728
+],
+"scene": "Abyss_03",
+"share": 0.111
+},
+{
+"at": [
+0.603,
+0.008
+],
+"scene": "Bone_East_LavaChallenge",
+"share": 0.111
+},
+{
+"at": [
+0.724,
+0.032
+],
+"scene": "Dock_03d",
+"share": 0.111
+},
+{
+"at": [
+-1.0,
+-1.0
+],
+"scene": "Dock_05",
+"share": 0.111
+},
+{
+"at": [
+0.884,
+0.097
+],
+"scene": "Dock_08",
+"share": 0.111
+},
+{
+"at": [
+0.447,
+0.175
+],
+"scene": "Dock_09",
+"share": 0.111
+},
+{
+"at": [
+-1.0,
+-1.0
+],
+"scene": "Weave_08",
+"share": 0.111
+},
+{
+"at": [
+0.922,
+0.031
+],
+"scene": "Weave_05b",
+"share": 0.045
+}
+],
+"sprite": "RB_Bone_rock_hot",
+"text": "Bay/INV_NAME_RB_ROCKGLOW",
+"tier": 2
+},
+{
+"desc": "Bay/INV_DESC_RB_TARSLUG",
+"lure": "lava",
+"name": "Reelbug Tar Slug",
+"region": "Bay/RB_HINT_DOCKS",
+"regionName": "Docks",
+"spots": [
+{
+"at": [
+0.207,
+0.206
+],
+"scene": "Abyss_09",
+"share": 0.286
+},
+{
+"at": [
+0.273,
+0.008
+],
+"scene": "Dock_11",
+"share": 0.286
+},
+{
+"at": [
+0.759,
+0.278
+],
+"scene": "Dock_12",
+"share": 0.286
+},
+{
+"at": [
+0.359,
+0.035
+],
+"scene": "Dock_13",
+"share": 0.286
+},
+{
+"at": [
+0.513,
+0.053
+],
+"scene": "Dock_15",
+"share": 0.286
+},
+{
+"at": [
+0.804,
+0.025
+],
+"scene": "Dock_02",
+"share": 0.263
+},
+{
+"at": [
+0.484,
+0.016
+],
+"scene": "Dock_02b",
+"share": 0.263
+},
+{
+"at": [
+0.488,
+0.029
+],
+"scene": "Dock_03c",
+"share": 0.263
+},
+{
+"at": [
+0.353,
+0.036
+],
+"scene": "Dock_04",
+"share": 0.263
+},
+{
+"at": [
+0.954,
+0.072
+],
+"scene": "Room_Forge",
+"share": 0.263
+},
+{
+"at": [
+0.452,
+0.046
+],
+"scene": "Bone_East_01",
+"share": 0.2
+},
+{
+"at": [
+0.54,
+0.107
+],
+"scene": "Bone_East_12",
+"share": 0.2
+},
+{
+"at": [
+0.0,
+0.728
+],
+"scene": "Abyss_03",
+"share": 0.111
+},
+{
+"at": [
+0.603,
+0.008
+],
+"scene": "Bone_East_LavaChallenge",
+"share": 0.111
+},
+{
+"at": [
+0.724,
+0.032
+],
+"scene": "Dock_03d",
+"share": 0.111
+},
+{
+"at": [
+-1.0,
+-1.0
+],
+"scene": "Dock_05",
+"share": 0.111
+},
+{
+"at": [
+0.884,
+0.097
+],
+"scene": "Dock_08",
+"share": 0.111
+},
+{
+"at": [
+0.447,
+0.175
+],
+"scene": "Dock_09",
+"share": 0.111
+},
+{
+"at": [
+-1.0,
+-1.0
+],
+"scene": "Weave_08",
+"share": 0.111
+},
+{
+"at": [
+0.427,
+0.061
+],
+"scene": "Bone_East_02",
+"share": 0.056
+},
+{
+"at": [
+0.209,
+0.048
+],
+"scene": "Bone_East_02b",
+"share": 0.056
+},
+{
+"at": [
+0.474,
+0.026
+],
+"scene": "Bone_East_07",
+"share": 0.056
+}
+],
+"sprite": "RB_Bone_tarslugbaby",
+"text": "Bay/INV_NAME_RB_TARSLUG",
+"tier": 0
+},
+{
+"desc": "Bay/INV_DESC_RB_BONEURCHIN",
+"lure": "lava",
+"name": "Reelbug Bone Urchin",
+"region": "Bay/RB_HINT_FARFIELDS",
+"regionName": "Far Fields",
+"spots": [
+{
+"at": [
+0.418,
+0.1
+],
+"scene": "Bone_East_08",
+"share": 0.238
+},
+{
+"at": [
+0.391,
+0.041
+],
+"scene": "Bone_East_09",
+"share": 0.238
+},
+{
+"at": [
+-1.0,
+-1.0
+],
+"scene": "Bone_East_14",
+"share": 0.238
+},
+{
+"at": [
+0.016,
+0.068
+],
+"scene": "Bone_East_14b",
+"share": 0.238
+},
+{
+"at": [
+0.427,
+0.061
+],
+"scene": "Bone_East_02",
+"share": 0.139
+},
+{
+"at": [
+0.209,
+0.048
+],
+"scene": "Bone_East_02b",
+"share": 0.139
+},
+{
+"at": [
+0.474,
+0.026
+],
+"scene": "Bone_East_07",
+"share": 0.139
+},
+{
+"at": [
+0.0,
+0.728
+],
+"scene": "Abyss_03",
+"share": 0.111
+},
+{
+"at": [
+0.603,
+0.008
+],
+"scene": "Bone_East_LavaChallenge",
+"share": 0.111
+},
+{
+"at": [
+0.724,
+0.032
+],
+"scene": "Dock_03d",
+"share": 0.111
+},
+{
+"at": [
+-1.0,
+-1.0
+],
+"scene": "Dock_05",
+"share": 0.111
+},
+{
+"at": [
+0.884,
+0.097
+],
+"scene": "Dock_08",
+"share": 0.111
+},
+{
+"at": [
+0.447,
+0.175
+],
+"scene": "Dock_09",
+"share": 0.111
+},
+{
+"at": [
+-1.0,
+-1.0
+],
+"scene": "Weave_08",
+"share": 0.111
+}
+],
+"sprite": "RB_Bone_urchin",
+"text": "Bay/INV_NAME_RB_BONEURCHIN",
+"tier": 0
+},
+{
+"desc": "Bay/INV_DESC_RB_BLUEPRAWN",
+"lure": "locket",
+"name": "Reelbug Blue Prawn",
+"region": "Bay/RB_HINT_GAMORGA",
+"regionName": "Gamorga",
+"spots": [
+{
+"at": [
+0.163,
+0.263
+],
+"scene": "Bay_Mansion_Basement",
+"share": 0.5
+},
+{
+"at": [
+-1.0,
+-1.0
+],
+"scene": "Bay_Raft",
+"share": 0.357
+},
+{
+"at": [
+-1.0,
+-1.0
+],
+"scene": "Bay_Island",
+"share": 0.333
+},
+{
+"at": [
+-1.0,
+-1.0
+],
+"scene": "Bay_Treasure_Island",
+"share": 0.294
+},
+{
+"at": [
+0.89,
+0.02
+],
+"scene": "Bay_Island_Basement",
+"share": 0.263
+},
+{
+"at": [
+-1.0,
+-1.0
+],
+"scene": "Bay_Island_Basement_03",
+"share": 0.263
+},
+{
+"at": [
+-1.0,
+-1.0
+],
+"scene": "Bay_Mansion",
+"share": 0.042
+}
+],
+"sprite": "RB_Bay_blueblood_prawn",
+"text": "Bay/INV_NAME_RB_BLUEPRAWN",
+"tier": 1
+},
+{
+"desc": "Bay/INV_DESC_RB_BLUETOCK",
+"lure": "locket",
+"name": "Reelbug Blue Tock",
+"region": "Bay/RB_HINT_GAMORGA",
+"regionName": "Gamorga",
+"spots": [
+{
+"at": [
+-1.0,
+-1.0
+],
+"scene": "Bay_Island",
+"share": 0.357
+},
+{
+"at": [
+0.89,
+0.02
+],
+"scene": "Bay_Island_Basement",
+"share": 0.132
+},
+{
+"at": [
+-1.0,
+-1.0
+],
+"scene": "Bay_Island_Basement_03",
+"share": 0.132
+}
+],
+"sprite": "RB_Bay_blueblood_tock",
+"text": "Bay/INV_NAME_RB_BLUETOCK",
+"tier": 2
+},
+{
+"desc": "Bay/INV_DESC_RB_DEEPJELLY",
+"lure": "locket",
+"name": "Reelbug Deep Jelly",
+"region": "Bay/RB_HINT_GAMORGA",
+"regionName": "Gamorga",
+"spots": [
+{
+"at": [
+0.461,
+0.023
+],
+"scene": "Bay_Island",
+"share": 0.241
+},
+{
+"at": [
+0.89,
+0.02
+],
+"scene": "Bay_Island_Basement",
+"share": 0.079
+},
+{
+"at": [
+-1.0,
+-1.0
+],
+"scene": "Bay_Island_Basement_03",
+"share": 0.079
+}
+],
+"sprite": "RB_Baydeep_jelly",
+"text": "Bay/INV_NAME_RB_DEEPJELLY",
+"tier": 2
+},
+{
+"desc": "Bay/INV_DESC_RB_CHUNKY",
+"lure": "basic",
+"name": "Reelbug Chunky",
+"region": "Bay/RB_HINT_GREYMOOR",
+"regionName": "Greymoor",
+"spots": [
+{
+"at": [
+0.627,
+0.083
+],
+"scene": "Greymoor_15",
+"share": 0.417
+},
+{
+"at": [
+0.682,
+0.05
+],
+"scene": "Greymoor_15b",
+"share": 0.417
+},
+{
+"at": [
+0.946,
+0.781
+],
+"scene": "Room_CrowCourt_02",
+"share": 0.417
+},
+{
+"at": [
+0.866,
+0.047
+],
+"scene": "Greymoor_08",
+"share": 0.033
+},
+{
+"at": [
+0.385,
+0.081
+],
+"scene": "Greymoor_16",
+"share": 0.033
+},
+{
+"at": [
+0.547,
+0.283
+],
+"scene": "Greymoor_21",
+"share": 0.033
+}
+],
+"sprite": "RB_Generic_chunk",
+"text": "Bay/INV_NAME_RB_CHUNKY",
+"tier": 1
+},
+{
+"desc": "Bay/INV_DESC_RB_GREYRAG",
+"lure": "basic",
+"name": "Reelbug Greyrag",
+"region": "Bay/RB_HINT_GREYMOOR",
+"regionName": "Greymoor",
+"spots": [
+{
+"at": [
+0.866,
+0.047
+],
+"scene": "Greymoor_08",
+"share": 0.333
+},
+{
+"at": [
+0.385,
+0.081
+],
+"scene": "Greymoor_16",
+"share": 0.333
+},
+{
+"at": [
+0.547,
+0.283
+],
+"scene": "Greymoor_21",
+"share": 0.333
+},
+{
+"at": [
+0.273,
+0.058
+],
+"scene": "Greymoor_03",
+"share": 0.286
+},
+{
+"at": [
+0.608,
+0.099
+],
+"scene": "Greymoor_12",
+"share": 0.286
+},
+{
+"at": [
+0.669,
+0.135
+],
+"scene": "Greymoor_13",
+"share": 0.286
+},
+{
+"at": [
+0.369,
+0.369
+],
+"scene": "Greymoor_24",
+"share": 0.286
+},
+{
+"at": [
+0.627,
+0.083
+],
+"scene": "Greymoor_15",
+"share": 0.208
+},
+{
+"at": [
+0.682,
+0.05
+],
+"scene": "Greymoor_15b",
+"share": 0.208
+},
+{
+"at": [
+-1.0,
+-1.0
+],
+"scene": "Room_CrowCourt_02",
+"share": 0.208
+}
+],
+"sprite": "RB_Grey_rag",
+"text": "Bay/INV_NAME_RB_GREYRAG",
+"tier": 0
+},
+{
+"desc": "Bay/INV_DESC_RB_REDLEAF",
+"lure": "basic",
+"name": "Reelbug Redleaf",
+"region": "Bay/RB_HINT_GREYMOOR",
+"regionName": "Greymoor",
+"spots": [
+{
+"at": [
+0.273,
+0.058
+],
+"scene": "Greymoor_03",
+"share": 0.286
+},
+{
+"at": [
+0.608,
+0.099
+],
+"scene": "Greymoor_12",
+"share": 0.286
+},
+{
+"at": [
+0.669,
+0.135
+],
+"scene": "Greymoor_13",
+"share": 0.286
+},
+{
+"at": [
+0.369,
+0.369
+],
+"scene": "Greymoor_24",
+"share": 0.286
+},
+{
+"at": [
+0.866,
+0.047
+],
+"scene": "Greymoor_08",
+"share": 0.267
+},
+{
+"at": [
+0.385,
+0.081
+],
+"scene": "Greymoor_16",
+"share": 0.267
+},
+{
+"at": [
+0.547,
+0.283
+],
+"scene": "Greymoor_21",
+"share": 0.267
+},
+{
+"at": [
+0.627,
+0.083
+],
+"scene": "Greymoor_15",
+"share": 0.208
+},
+{
+"at": [
+0.682,
+0.05
+],
+"scene": "Greymoor_15b",
+"share": 0.208
+},
+{
+"at": [
+0.541,
+0.233
+],
+"scene": "Wisp_02",
+"share": 0.087
+}
+],
+"sprite": "RB_Generic_redleaf",
+"text": "Bay/INV_NAME_RB_REDLEAF",
+"tier": 0
+},
+{
+"desc": "Bay/INV_DESC_RB_JELLY",
+"lure": "basic",
+"name": "Reelbug Jelly",
+"region": "Bay/RB_HINT_KELPCAVES",
+"regionName": "Kelp Caves",
+"spots": [
+{
+"at": [
+0.652,
+0.444
+],
+"scene": "Bay_Cave_01",
+"share": 0.208
+},
+{
+"at": [
+0.82,
+0.036
+],
+"scene": "Bay_Cave_04",
+"share": 0.208
+},
+{
+"at": [
+0.886,
+0.311
+],
+"scene": "Bay_Cave_05",
+"share": 0.208
+},
+{
+"at": [
+0.566,
+0.176
+],
+"scene": "Bay_Cave_02",
+"share": 0.136
+},
+{
+"at": [
+0.356,
+0.528
+],
+"scene": "Bay_Cave_11",
+"share": 0.136
+},
+{
+"at": [
+0.322,
+0.148
+],
+"scene": "Bay_Cave_03",
+"share": 0.098
+},
+{
+"at": [
+0.328,
+0.014
+],
+"scene": "Bay_Cave_06",
+"share": 0.098
+},
+{
+"at": [
+0.002,
+0.305
+],
+"scene": "Bay_Cave_08",
+"share": 0.098
+},
+{
+"at": [
+0.953,
+0.648
+],
+"scene": "Bay_Cave_07",
+"share": 0.094
+},
+{
+"at": [
+0.169,
+0.676
+],
+"scene": "Bay_Cave_12",
+"share": 0.094
+},
+{
+"at": [
+0.152,
+0.19
+],
+"scene": "Bay_Cave_Sub",
+"share": 0.094
+}
+],
+"sprite": "RB_Bay_jelly",
+"text": "Bay/INV_NAME_RB_JELLY",
+"tier": 1
+},
+{
+"desc": "Bay/INV_DESC_RB_KELP_JELLY",
+"lure": "basic",
+"name": "Reelbug Kelp Jelly",
+"region": "Bay/RB_HINT_KELPCAVES",
+"regionName": "Kelp Caves",
+"spots": [
+{
+"at": [
+0.322,
+0.148
+],
+"scene": "Bay_Cave_03",
+"share": 0.196
+},
+{
+"at": [
+0.328,
+0.014
+],
+"scene": "Bay_Cave_06",
+"share": 0.196
+},
+{
+"at": [
+0.002,
+0.305
+],
+"scene": "Bay_Cave_08",
+"share": 0.196
+},
+{
+"at": [
+0.566,
+0.176
+],
+"scene": "Bay_Cave_02",
+"share": 0.169
+},
+{
+"at": [
+0.19,
+0.071
+],
+"scene": "Bay_Cave_11",
+"share": 0.169
+},
+{
+"at": [
+0.652,
+0.444
+],
+"scene": "Bay_Cave_01",
+"share": 0.083
+},
+{
+"at": [
+0.82,
+0.036
+],
+"scene": "Bay_Cave_04",
+"share": 0.083
+},
+{
+"at": [
+0.886,
+0.311
+],
+"scene": "Bay_Cave_05",
+"share": 0.083
+},
+{
+"at": [
+0.953,
+0.648
+],
+"scene": "Bay_Cave_07",
+"share": 0.075
+},
+{
+"at": [
+0.169,
+0.676
+],
+"scene": "Bay_Cave_12",
+"share": 0.075
+},
+{
+"at": [
+0.152,
+0.19
+],
+"scene": "Bay_Cave_Sub",
+"share": 0.075
+}
+],
+"sprite": "_0000_RB_Kelp_Jelly",
+"text": "Bay/INV_NAME_RB_KELP_JELLY",
+"tier": 1
+},
+{
+"desc": "Bay/INV_DESC_RB_SEAHORSE",
+"lure": "basic",
+"name": "Reelbug Seahorse",
+"region": "Bay/RB_HINT_KELPCAVES",
+"regionName": "Kelp Caves",
+"spots": [
+{
+"at": [
+0.103,
+0.464
+],
+"scene": "Bay_Cave_01",
+"share": 0.217
+},
+{
+"at": [
+0.82,
+0.036
+],
+"scene": "Bay_Cave_04",
+"share": 0.208
+},
+{
+"at": [
+0.886,
+0.311
+],
+"scene": "Bay_Cave_05",
+"share": 0.208
+},
+{
+"at": [
+0.322,
+0.148
+],
+"scene": "Bay_Cave_03",
+"share": 0.196
+},
+{
+"at": [
+0.328,
+0.014
+],
+"scene": "Bay_Cave_06",
+"share": 0.196
+},
+{
+"at": [
+0.002,
+0.305
+],
+"scene": "Bay_Cave_08",
+"share": 0.196
+},
+{
+"at": [
+0.727,
+0.072
+],
+"scene": "Bay_Cave_07",
+"share": 0.189
+},
+{
+"at": [
+0.478,
+0.055
+],
+"scene": "Bay_Cave_12",
+"share": 0.189
+},
+{
+"at": [
+0.152,
+0.19
+],
+"scene": "Bay_Cave_Sub",
+"share": 0.189
+},
+{
+"at": [
+0.566,
+0.176
+],
+"scene": "Bay_Cave_02",
+"share": 0.169
+},
+{
+"at": [
+0.19,
+0.071
+],
+"scene": "Bay_Cave_11",
+"share": 0.169
+}
+],
+"sprite": "RB_Bay_seahorse",
+"text": "Bay/INV_NAME_RB_SEAHORSE",
+"tier": 0
+},
+{
+"desc": "Bay/INV_DESC_RB_WORM",
+"lure": "basic",
+"name": "Reelbug Worm",
+"region": "Bay/RB_HINT_KELPCAVES",
+"regionName": "Kelp Caves",
+"spots": [
+{
+"at": [
+0.103,
+0.464
+],
+"scene": "Bay_Cave_01",
+"share": 0.217
+},
+{
+"at": [
+0.82,
+0.036
+],
+"scene": "Bay_Cave_04",
+"share": 0.208
+},
+{
+"at": [
+0.886,
+0.311
+],
+"scene": "Bay_Cave_05",
+"share": 0.208
+},
+{
+"at": [
+0.727,
+0.072
+],
+"scene": "Bay_Cave_07",
+"share": 0.189
+},
+{
+"at": [
+0.478,
+0.055
+],
+"scene": "Bay_Cave_12",
+"share": 0.189
+},
+{
+"at": [
+0.152,
+0.19
+],
+"scene": "Bay_Cave_Sub",
+"share": 0.189
+},
+{
+"at": [
+0.566,
+0.176
+],
+"scene": "Bay_Cave_02",
+"share": 0.169
+},
+{
+"at": [
+0.19,
+0.071
+],
+"scene": "Bay_Cave_11",
+"share": 0.169
+},
+{
+"at": [
+0.322,
+0.148
+],
+"scene": "Bay_Cave_03",
+"share": 0.098
+},
+{
+"at": [
+0.328,
+0.014
+],
+"scene": "Bay_Cave_06",
+"share": 0.098
+},
+{
+"at": [
+0.002,
+0.305
+],
+"scene": "Bay_Cave_08",
+"share": 0.098
+}
+],
+"sprite": "RB_Bay_worm",
+"text": "Bay/INV_NAME_RB_WORM",
+"tier": 1
+},
+{
+"desc": "Bay/INV_DESC_RB_BLUEJELLY",
+"lure": "locket",
+"name": "Reelbug Blue Jelly",
+"region": "Bay/RB_HINT_KELPCAVES_PLASMIUM",
+"regionName": "Kelp Caves Plasmified",
+"spots": [
+{
+"at": [
+0.322,
+0.148
+],
+"scene": "Bay_Cave_03",
+"share": 0.196
+},
+{
+"at": [
+0.328,
+0.014
+],
+"scene": "Bay_Cave_06",
+"share": 0.196
+},
+{
+"at": [
+0.002,
+0.305
+],
+"scene": "Bay_Cave_08",
+"share": 0.196
+},
+{
+"at": [
+0.727,
+0.072
+],
+"scene": "Bay_Cave_07",
+"share": 0.189
+},
+{
+"at": [
+0.478,
+0.055
+],
+"scene": "Bay_Cave_12",
+"share": 0.189
+},
+{
+"at": [
+0.152,
+0.19
+],
+"scene": "Bay_Cave_Sub",
+"share": 0.189
+},
+{
+"at": [
+0.566,
+0.176
+],
+"scene": "Bay_Cave_02",
+"share": 0.169
+},
+{
+"at": [
+0.19,
+0.071
+],
+"scene": "Bay_Cave_11",
+"share": 0.169
+},
+{
+"at": [
+0.103,
+0.464
+],
+"scene": "Bay_Cave_01",
+"share": 0.109
+},
+{
+"at": [
+0.82,
+0.036
+],
+"scene": "Bay_Cave_04",
+"share": 0.104
+},
+{
+"at": [
+0.886,
+0.311
+],
+"scene": "Bay_Cave_05",
+"share": 0.104
+}
+],
+"sprite": "RB_Bay_blueblood_jelly",
+"text": "Bay/INV_NAME_RB_BLUEJELLY",
+"tier": 2
+},
+{
+"desc": "Bay/INV_DESC_RB_DEEPWORM",
+"lure": "locket",
+"name": "Reelbug Deep Worm",
+"region": "Bay/RB_HINT_KELPCAVES_PLASMIUM",
+"regionName": "Kelp Caves Plasmified",
+"spots": [
+{
+"at": [
+0.727,
+0.072
+],
+"scene": "Bay_Cave_07",
+"share": 0.151
+},
+{
+"at": [
+0.478,
+0.055
+],
+"scene": "Bay_Cave_12",
+"share": 0.151
+},
+{
+"at": [
+0.152,
+0.19
+],
+"scene": "Bay_Cave_Sub",
+"share": 0.151
+},
+{
+"at": [
+0.357,
+0.064
+],
+"scene": "Bay_Cave_10",
+"share": 0.136
+},
+{
+"at": [
+0.322,
+0.148
+],
+"scene": "Bay_Cave_03",
+"share": 0.098
+},
+{
+"at": [
+0.328,
+0.014
+],
+"scene": "Bay_Cave_06",
+"share": 0.098
+},
+{
+"at": [
+0.002,
+0.305
+],
+"scene": "Bay_Cave_08",
+"share": 0.098
+},
+{
+"at": [
+0.566,
+0.176
+],
+"scene": "Bay_Cave_02",
+"share": 0.085
+},
+{
+"at": [
+0.356,
+0.528
+],
+"scene": "Bay_Cave_11",
+"share": 0.085
+},
+{
+"at": [
+0.103,
+0.464
+],
+"scene": "Bay_Cave_01",
+"share": 0.065
+},
+{
+"at": [
+0.82,
+0.036
+],
+"scene": "Bay_Cave_04",
+"share": 0.063
+},
+{
+"at": [
+0.277,
+0.351
+],
+"scene": "Bay_Cave_05",
+"share": 0.063
+}
+],
+"sprite": "RB_Baydeep_worm",
+"text": "Bay/INV_NAME_RB_DEEPWORM",
+"tier": 1
+},
+{
+"desc": "Bay/INV_DESC_RB_BONEBASIC",
+"lure": "lava",
+"name": "Reelbug Bone Basic",
+"region": "Bay/RB_HINT_LAVA",
+"regionName": "Marrow",
+"spots": [
+{
+"at": [
+0.422,
+0.081
+],
+"scene": "Bone_02",
+"share": 0.286
+},
+{
+"at": [
+0.461,
+0.116
+],
+"scene": "Bone_16",
+"share": 0.286
+},
+{
+"at": [
+0.0,
+0.728
+],
+"scene": "Abyss_03",
+"share": 0.111
+},
+{
+"at": [
+0.491,
+0.033
+],
+"scene": "Bone_09",
+"share": 0.111
+},
+{
+"at": [
+0.603,
+0.008
+],
+"scene": "Bone_East_LavaChallenge",
+"share": 0.111
+},
+{
+"at": [
+0.724,
+0.032
+],
+"scene": "Dock_03d",
+"share": 0.111
+},
+{
+"at": [
+-1.0,
+-1.0
+],
+"scene": "Dock_05",
+"share": 0.111
+},
+{
+"at": [
+0.884,
+0.097
+],
+"scene": "Dock_08",
+"share": 0.111
+},
+{
+"at": [
+0.447,
+0.175
+],
+"scene": "Dock_09",
+"share": 0.111
+},
+{
+"at": [
+0.427,
+0.116
+],
+"scene": "Dock_16",
+"share": 0.111
+},
+{
+"at": [
+-1.0,
+-1.0
+],
+"scene": "Weave_08",
+"share": 0.111
+},
+{
+"at": [
+0.452,
+0.046
+],
+"scene": "Bone_East_01",
+"share": 0.075
+},
+{
+"at": [
+0.54,
+0.107
+],
+"scene": "Bone_East_12",
+"share": 0.075
+}
+],
+"sprite": "RB_Bone_basic",
+"text": "Bay/INV_NAME_RB_BONEBASIC",
+"tier": 0
+},
+{
+"desc": "Bay/INV_DESC_RB_BONEWORM",
+"lure": "lava",
+"name": "Reelbug Bone Worm",
+"region": "Bay/RB_HINT_LAVA",
+"regionName": "Marrow",
+"spots": [
+{
+"at": [
+0.491,
+0.033
+],
+"scene": "Bone_09",
+"share": 0.222
+},
+{
+"at": [
+0.427,
+0.116
+],
+"scene": "Dock_16",
+"share": 0.222
+},
+{
+"at": [
+0.422,
+0.081
+],
+"scene": "Bone_02",
+"share": 0.179
+},
+{
+"at": [
+0.461,
+0.116
+],
+"scene": "Bone_16",
+"share": 0.179
+},
+{
+"at": [
+0.922,
+0.031
+],
+"scene": "Weave_05b",
+"share": 0.136
+},
+{
+"at": [
+0.0,
+0.728
+],
+"scene": "Abyss_03",
+"share": 0.111
+},
+{
+"at": [
+0.603,
+0.008
+],
+"scene": "Bone_East_LavaChallenge",
+"share": 0.111
+},
+{
+"at": [
+0.724,
+0.032
+],
+"scene": "Dock_03d",
+"share": 0.111
+},
+{
+"at": [
+-1.0,
+-1.0
+],
+"scene": "Dock_05",
+"share": 0.111
+},
+{
+"at": [
+0.884,
+0.097
+],
+"scene": "Dock_08",
+"share": 0.111
+},
+{
+"at": [
+0.447,
+0.175
+],
+"scene": "Dock_09",
+"share": 0.111
+},
+{
+"at": [
+-1.0,
+-1.0
+],
+"scene": "Weave_08",
+"share": 0.111
+},
+{
+"at": [
+0.452,
+0.046
+],
+"scene": "Bone_East_01",
+"share": 0.075
+},
+{
+"at": [
+0.54,
+0.107
+],
+"scene": "Bone_East_12",
+"share": 0.075
+}
+],
+"sprite": "RB_Bone_worm",
+"text": "Bay/INV_NAME_RB_BONEWORM",
+"tier": 1
+},
+{
+"desc": "Bay/INV_DESC_RB_BONEWORM_TINY",
+"lure": "basic",
+"name": "Reelbug Bone Worm Tiny",
+"region": "Bay/RB_HINT_LAVA",
+"regionName": "Marrow",
+"spots": [
+{
+"at": [
+0.391,
+0.012
+],
+"scene": "Crawl_02",
+"share": 0.296
+},
+{
+"at": [
+0.491,
+0.033
+],
+"scene": "Bone_09",
+"share": 0.222
+},
+{
+"at": [
+0.427,
+0.116
+],
+"scene": "Dock_16",
+"share": 0.222
+},
+{
+"at": [
+0.422,
+0.081
+],
+"scene": "Bone_02",
+"share": 0.143
+},
+{
+"at": [
+0.461,
+0.116
+],
+"scene": "Bone_16",
+"share": 0.143
+},
+{
+"at": [
+0.922,
+0.031
+],
+"scene": "Weave_05b",
+"share": 0.136
+},
+{
+"at": [
+0.0,
+0.728
+],
+"scene": "Abyss_03",
+"share": 0.111
+},
+{
+"at": [
+0.427,
+0.061
+],
+"scene": "Bone_East_02",
+"share": 0.111
+},
+{
+"at": [
+0.209,
+0.048
+],
+"scene": "Bone_East_02b",
+"share": 0.111
+},
+{
+"at": [
+0.474,
+0.026
+],
+"scene": "Bone_East_07",
+"share": 0.111
+},
+{
+"at": [
+0.603,
+0.008
+],
+"scene": "Bone_East_LavaChallenge",
+"share": 0.111
+},
+{
+"at": [
+0.724,
+0.032
+],
+"scene": "Dock_03d",
+"share": 0.111
+},
+{
+"at": [
+-1.0,
+-1.0
+],
+"scene": "Dock_05",
+"share": 0.111
+},
+{
+"at": [
+0.884,
+0.097
+],
+"scene": "Dock_08",
+"share": 0.111
+},
+{
+"at": [
+0.447,
+0.175
+],
+"scene": "Dock_09",
+"share": 0.111
+},
+{
+"at": [
+-1.0,
+-1.0
+],
+"scene": "Weave_08",
+"share": 0.111
+},
+{
+"at": [
+0.245,
+0.162
+],
+"scene": "Tut_02",
+"share": 0.097
+},
+{
+"at": [
+0.644,
+0.093
+],
+"scene": "Weave_11",
+"share": 0.083
+},
+{
+"at": [
+0.837,
+0.061
+],
+"scene": "Bonegrave",
+"share": 0.077
+}
+],
+"sprite": "RB_bone_worm_long",
+"text": "Bay/INV_NAME_RB_BONEWORM_TINY",
+"tier": 0
+},
+{
+"desc": "Bay/INV_DESC_RB_ROCK",
+"lure": "lava",
+"name": "Reelbug Rock",
+"region": "Bay/RB_HINT_LAVA",
+"regionName": "Marrow",
+"spots": [
+{
+"at": [
+0.922,
+0.031
+],
+"scene": "Weave_05b",
+"share": 0.227
+},
+{
+"at": [
+0.804,
+0.025
+],
+"scene": "Dock_02",
+"share": 0.211
+},
+{
+"at": [
+0.484,
+0.016
+],
+"scene": "Dock_02b",
+"share": 0.211
+},
+{
+"at": [
+0.488,
+0.029
+],
+"scene": "Dock_03c",
+"share": 0.211
+},
+{
+"at": [
+0.353,
+0.036
+],
+"scene": "Dock_04",
+"share": 0.211
+},
+{
+"at": [
+0.954,
+0.072
+],
+"scene": "Room_Forge",
+"share": 0.211
+},
+{
+"at": [
+0.207,
+0.206
+],
+"scene": "Abyss_09",
+"share": 0.143
+},
+{
+"at": [
+0.273,
+0.008
+],
+"scene": "Dock_11",
+"share": 0.143
+},
+{
+"at": [
+0.759,
+0.278
+],
+"scene": "Dock_12",
+"share": 0.143
+},
+{
+"at": [
+0.359,
+0.035
+],
+"scene": "Dock_13",
+"share": 0.143
+},
+{
+"at": [
+0.513,
+0.053
+],
+"scene": "Dock_15",
+"share": 0.143
+},
+{
+"at": [
+0.427,
+0.061
+],
+"scene": "Bone_East_02",
+"share": 0.139
+},
+{
+"at": [
+0.209,
+0.048
+],
+"scene": "Bone_East_02b",
+"share": 0.139
+},
+{
+"at": [
+0.474,
+0.026
+],
+"scene": "Bone_East_07",
+"share": 0.139
+},
+{
+"at": [
+0.452,
+0.046
+],
+"scene": "Bone_East_01",
+"share": 0.125
+},
+{
+"at": [
+0.54,
+0.107
+],
+"scene": "Bone_East_12",
+"share": 0.125
+},
+{
+"at": [
+0.0,
+0.728
+],
+"scene": "Abyss_03",
+"share": 0.111
+},
+{
+"at": [
+0.603,
+0.008
+],
+"scene": "Bone_East_LavaChallenge",
+"share": 0.111
+},
+{
+"at": [
+0.724,
+0.032
+],
+"scene": "Dock_03d",
+"share": 0.111
+},
+{
+"at": [
+-1.0,
+-1.0
+],
+"scene": "Dock_05",
+"share": 0.111
+},
+{
+"at": [
+0.884,
+0.097
+],
+"scene": "Dock_08",
+"share": 0.111
+},
+{
+"at": [
+0.447,
+0.175
+],
+"scene": "Dock_09",
+"share": 0.111
+},
+{
+"at": [
+-1.0,
+-1.0
+],
+"scene": "Weave_08",
+"share": 0.111
+},
+{
+"at": [
+0.491,
+0.033
+],
+"scene": "Bone_09",
+"share": 0.083
+},
+{
+"at": [
+0.427,
+0.116
+],
+"scene": "Dock_16",
+"share": 0.083
+},
+{
+"at": [
+0.418,
+0.1
+],
+"scene": "Bone_East_08",
+"share": 0.048
+},
+{
+"at": [
+0.391,
+0.041
+],
+"scene": "Bone_East_09",
+"share": 0.048
+},
+{
+"at": [
+-1.0,
+-1.0
+],
+"scene": "Bone_East_14",
+"share": 0.048
+},
+{
+"at": [
+-1.0,
+-1.0
+],
+"scene": "Bone_East_14b",
+"share": 0.048
+},
+{
+"at": [
+0.422,
+0.081
+],
+"scene": "Bone_02",
+"share": 0.036
+},
+{
+"at": [
+0.461,
+0.116
+],
+"scene": "Bone_16",
+"share": 0.036
+}
+],
+"sprite": "RB_Bone_rock",
+"text": "Bay/INV_NAME_RB_ROCK",
+"tier": 1
+},
+{
+"desc": "Bay/INV_DESC_RB_DRAGONFLY",
+"lure": "basic",
+"name": "Reelbug Dragonfly",
+"region": "Bay/RB_HINT_MOSS",
+"regionName": "Moss",
+"spots": [
+{
+"at": [
+0.168,
+0.126
+],
+"scene": "Weave_03",
+"share": 0.364
+},
+{
+"at": [
+0.369,
+0.85
+],
+"scene": "Weave_07",
+"share": 0.364
+},
+{
+"at": [
+0.245,
+0.162
+],
+"scene": "Tut_02",
+"share": 0.323
+},
+{
+"at": [
+0.12,
+0.109
+],
+"scene": "Weave_11",
+"share": 0.278
+},
+{
+"at": [
+0.837,
+0.061
+],
+"scene": "Bonegrave",
+"share": 0.256
+},
+{
+"at": [
+0.805,
+0.704
+],
+"scene": "Arborium_09",
+"share": 0.238
+},
+{
+"at": [
+0.391,
+0.012
+],
+"scene": "Crawl_02",
+"share": 0.111
+}
+],
+"sprite": "RB_Moss_Clover_dragonbaby",
+"text": "Bay/INV_NAME_RB_DRAGONFLY",
+"tier": 0
+},
+{
+"desc": "Bay/INV_DESC_RB_MOSS",
+"lure": "basic",
+"name": "Reelbug Moss",
+"region": "Bay/RB_HINT_MOSS",
+"regionName": "Moss",
+"spots": [
+{
+"at": [
+0.391,
+0.012
+],
+"scene": "Crawl_02",
+"share": 0.222
+},
+{
+"at": [
+0.245,
+0.162
+],
+"scene": "Tut_02",
+"share": 0.194
+},
+{
+"at": [
+0.12,
+0.109
+],
+"scene": "Weave_11",
+"share": 0.167
+},
+{
+"at": [
+0.837,
+0.061
+],
+"scene": "Bonegrave",
+"share": 0.128
+}
+],
+"sprite": "RB_Moss_basic",
+"text": "Bay/INV_NAME_RB_MOSS",
+"tier": 0
+},
+{
+"desc": "Bay/INV_DESC_RB_ICEFLAKEGRAND",
+"lure": "basic",
+"name": "Reelbug Grand Iceflake",
+"region": "Bay/RB_HINT_PEAK",
+"regionName": "Peak",
+"spots": [
+{
+"at": [
+0.675,
+0.015
+],
+"scene": "Peak_06",
+"share": 0.417
+},
+{
+"at": [
+0.906,
+0.63
+],
+"scene": "Peak_05e",
+"share": 0.098
+}
+],
+"sprite": "RB_Peak_iceflake_grand",
+"text": "Bay/INV_NAME_RB_ICEFLAKEGRAND",
+"tier": 2
+},
+{
+"desc": "Bay/INV_DESC_RB_ICEFLAKE",
+"lure": "basic",
+"name": "Reelbug Iceflake",
+"region": "Bay/RB_HINT_PEAK",
+"regionName": "Peak",
+"spots": [
+{
+"at": [
+0.906,
+0.63
+],
+"scene": "Peak_05e",
+"share": 0.392
+},
+{
+"at": [
+0.731,
+0.282
+],
+"scene": "Peak_04",
+"share": 0.217
+},
+{
+"at": [
+0.878,
+0.201
+],
+"scene": "Peak_05c",
+"share": 0.217
+},
+{
+"at": [
+0.675,
+0.015
+],
+"scene": "Peak_06",
+"share": 0.208
+},
+{
+"at": [
+0.236,
+0.022
+],
+"scene": "Peak_02",
+"share": 0.091
+}
+],
+"sprite": "RB_Peak_iceflake",
+"text": "Bay/INV_NAME_RB_ICEFLAKE",
+"tier": 1
+},
+{
+"desc": "Bay/INV_DESC_RB_ICESHARD",
+"lure": "basic",
+"name": "Reelbug Iceshard",
+"region": "Bay/RB_HINT_PEAK",
+"regionName": "Peak",
+"spots": [
+{
+"at": [
+0.236,
+0.022
+],
+"scene": "Peak_02",
+"share": 0.455
+},
+{
+"at": [
+0.731,
+0.282
+],
+"scene": "Peak_04",
+"share": 0.348
+},
+{
+"at": [
+0.878,
+0.201
+],
+"scene": "Peak_05c",
+"share": 0.348
+},
+{
+"at": [
+0.533,
+0.068
+],
+"scene": "Peak_05e",
+"share": 0.348
+},
+{
+"at": [
+0.675,
+0.015
+],
+"scene": "Peak_06",
+"share": 0.208
+}
+],
+"sprite": "RB_iceshard",
+"text": "Bay/INV_NAME_RB_ICESHARD",
+"tier": 0
+},
+{
+"desc": "Bay/INV_DESC_RB_KITE",
+"lure": "basic",
+"name": "Reelbug Kite",
+"region": "Bay/RB_HINT_SHELLWOOD",
+"regionName": "Shellwood",
+"spots": [
+{
+"at": [
+0.722,
+0.079
+],
+"scene": "Shellwood_11",
+"share": 0.286
+},
+{
+"at": [
+0.252,
+0.034
+],
+"scene": "Shellwood_13",
+"share": 0.286
+},
+{
+"at": [
+0.165,
+0.149
+],
+"scene": "Shellwood_14",
+"share": 0.286
+},
+{
+"at": [
+0.813,
+0.165
+],
+"scene": "Shellwood_18",
+"share": 0.286
+},
+{
+"at": [
+0.282,
+0.185
+],
+"scene": "Shellwood_19",
+"share": 0.286
+},
+{
+"at": [
+0.572,
+0.131
+],
+"scene": "Shellwood_20",
+"share": 0.286
+},
+{
+"at": [
+0.202,
+0.745
+],
+"scene": "Shellwood_26",
+"share": 0.286
+},
+{
+"at": [
+0.499,
+0.029
+],
+"scene": "Shellwood_01",
+"share": 0.185
+},
+{
+"at": [
+0.57,
+0.035
+],
+"scene": "Shellwood_02",
+"share": 0.185
+},
+{
+"at": [
+0.688,
+0.092
+],
+"scene": "Shellwood_04b",
+"share": 0.185
+},
+{
+"at": [
+0.298,
+0.074
+],
+"scene": "Shellwood_16",
+"share": 0.185
+}
+],
+"sprite": "RB_Generic_Kite",
+"text": "Bay/INV_NAME_RB_KITE",
+"tier": 1
+},
+{
+"desc": "Bay/INV_DESC_RB_PONDSKATER",
+"lure": "basic",
+"name": "Reelbug Pondskater",
+"region": "Bay/RB_HINT_SHELLWOOD",
+"regionName": "Shellwood",
+"spots": [
+{
+"at": [
+0.499,
+0.029
+],
+"scene": "Shellwood_01",
+"share": 0.37
+},
+{
+"at": [
+0.57,
+0.035
+],
+"scene": "Shellwood_02",
+"share": 0.37
+},
+{
+"at": [
+0.688,
+0.092
+],
+"scene": "Shellwood_04b",
+"share": 0.37
+},
+{
+"at": [
+0.298,
+0.074
+],
+"scene": "Shellwood_16",
+"share": 0.37
+},
+{
+"at": [
+0.178,
+0.205
+],
+"scene": "Arborium_05",
+"share": 0.348
+},
+{
+"at": [
+0.78,
+0.219
+],
+"scene": "Shellwood_25",
+"share": 0.345
+}
+],
+"sprite": "RB_Shell_pondbaby",
+"text": "Bay/INV_NAME_RB_PONDSKATER",
+"tier": 0
+},
+{
+"desc": "Bay/INV_DESC_RB_STICKINSECT",
+"lure": "basic",
+"name": "Reelbug Stick Insect",
+"region": "Bay/RB_HINT_SHELLWOOD",
+"regionName": "Shellwood",
+"spots": [
+{
+"at": [
+0.78,
+0.219
+],
+"scene": "Shellwood_25",
+"share": 0.345
+},
+{
+"at": [
+0.722,
+0.079
+],
+"scene": "Shellwood_11",
+"share": 0.286
+},
+{
+"at": [
+0.252,
+0.034
+],
+"scene": "Shellwood_13",
+"share": 0.286
+},
+{
+"at": [
+0.165,
+0.149
+],
+"scene": "Shellwood_14",
+"share": 0.286
+},
+{
+"at": [
+0.813,
+0.165
+],
+"scene": "Shellwood_18",
+"share": 0.286
+},
+{
+"at": [
+0.282,
+0.185
+],
+"scene": "Shellwood_19",
+"share": 0.286
+},
+{
+"at": [
+0.572,
+0.131
+],
+"scene": "Shellwood_20",
+"share": 0.286
+},
+{
+"at": [
+0.202,
+0.745
+],
+"scene": "Shellwood_26",
+"share": 0.286
+},
+{
+"at": [
+0.369,
+0.205
+],
+"scene": "Arborium_05",
+"share": 0.217
+},
+{
+"at": [
+0.499,
+0.029
+],
+"scene": "Shellwood_01",
+"share": 0.074
+},
+{
+"at": [
+0.57,
+0.035
+],
+"scene": "Shellwood_02",
+"share": 0.074
+},
+{
+"at": [
+0.688,
+0.092
+],
+"scene": "Shellwood_04b",
+"share": 0.074
+},
+{
+"at": [
+0.298,
+0.074
+],
+"scene": "Shellwood_16",
+"share": 0.074
+}
+],
+"sprite": "RB_Shell_stick",
+"text": "Bay/INV_NAME_RB_STICKINSECT",
+"tier": 0
+},
+{
+"desc": "Bay/INV_DESC_RB_MUCKLIP",
+"lure": "basic",
+"name": "Reelbug Mucklip",
+"region": "Bay/RB_HINT_SINNERSROAD",
+"regionName": "Sinners Road",
+"spots": [
+{
+"at": [
+0.44,
+0.017
+],
+"scene": "Dust_02",
+"share": 0.303
+},
+{
+"at": [
+0.236,
+0.284
+],
+"scene": "Dust_11",
+"share": 0.303
+},
+{
+"at": [
+0.391,
+0.072
+],
+"scene": "Dust_Barb",
+"share": 0.303
+},
+{
+"at": [
+0.172,
+0.214
+],
+"scene": "Dust_04",
+"share": 0.286
+},
+{
+"at": [
+0.91,
+0.445
+],
+"scene": "Dust_10",
+"share": 0.286
+},
+{
+"at": [
+0.974,
+0.305
+],
+"scene": "Dust_05",
+"share": 0.235
+},
+{
+"at": [
+0.553,
+0.051
+],
+"scene": "Dust_06",
+"share": 0.235
+},
+{
+"at": [
+0.899,
+0.099
+],
+"scene": "Wisp_07",
+"share": 0.235
+},
+{
+"at": [
+0.322,
+0.161
+],
+"scene": "Bay_04",
+"share": 0.109
+},
+{
+"at": [
+0.606,
+0.079
+],
+"scene": "Dust_09",
+"share": 0.109
+},
+{
+"at": [
+0.551,
+0.101
+],
+"scene": "Shadow_02",
+"share": 0.109
+},
+{
+"at": [
+0.621,
+0.161
+],
+"scene": "Shadow_03",
+"share": 0.109
+},
+{
+"at": [
+0.449,
+0.046
+],
+"scene": "Shadow_04",
+"share": 0.109
+},
+{
+"at": [
+0.89,
+0.67
+],
+"scene": "Shadow_04b",
+"share": 0.109
+},
+{
+"at": [
+0.682,
+0.197
+],
+"scene": "Shadow_05",
+"share": 0.109
+},
+{
+"at": [
+0.67,
+0.376
+],
+"scene": "Shadow_09",
+"share": 0.109
+},
+{
+"at": [
+0.684,
+0.407
+],
+"scene": "Shadow_20",
+"share": 0.109
+},
+{
+"at": [
+0.128,
+0.076
+],
+"scene": "Shadow_21",
+"share": 0.109
+},
+{
+"at": [
+0.827,
+0.086
+],
+"scene": "Shadow_28",
+"share": 0.109
+}
+],
+"sprite": "RB_swamp_mucklip",
+"text": "Bay/INV_NAME_RB_MUCKLIP",
+"tier": 1
+},
+{
+"desc": "Bay/INV_DESC_RB_SCUTTLER",
+"lure": "basic",
+"name": "Reelbug Scuttler",
+"region": "Bay/RB_HINT_SINNERSROAD",
+"regionName": "Sinners Road",
+"spots": [
+{
+"at": [
+0.541,
+0.233
+],
+"scene": "Wisp_02",
+"share": 0.348
+},
+{
+"at": [
+0.491,
+0.009
+],
+"scene": "Slab_03",
+"share": 0.2
+},
+{
+"at": [
+0.618,
+0.098
+],
+"scene": "Slab_07",
+"share": 0.2
+},
+{
+"at": [
+0.261,
+0.324
+],
+"scene": "Slab_12",
+"share": 0.2
+},
+{
+"at": [
+0.178,
+0.205
+],
+"scene": "Arborium_05",
+"share": 0.174
+},
+{
+"at": [
+0.368,
+0.294
+],
+"scene": "Shellwood_25",
+"share": 0.172
+},
+{
+"at": [
+0.12,
+0.109
+],
+"scene": "Weave_11",
+"share": 0.139
+},
+{
+"at": [
+0.273,
+0.058
+],
+"scene": "Greymoor_03",
+"share": 0.086
+},
+{
+"at": [
+0.608,
+0.099
+],
+"scene": "Greymoor_12",
+"share": 0.086
+},
+{
+"at": [
+0.669,
+0.135
+],
+"scene": "Greymoor_13",
+"share": 0.086
+},
+{
+"at": [
+0.369,
+0.369
+],
+"scene": "Greymoor_24",
+"share": 0.086
+},
+{
+"at": [
+0.722,
+0.079
+],
+"scene": "Shellwood_11",
+"share": 0.086
+},
+{
+"at": [
+0.252,
+0.034
+],
+"scene": "Shellwood_13",
+"share": 0.086
+},
+{
+"at": [
+0.165,
+0.149
+],
+"scene": "Shellwood_14",
+"share": 0.086
+},
+{
+"at": [
+0.813,
+0.165
+],
+"scene": "Shellwood_18",
+"share": 0.086
+},
+{
+"at": [
+0.282,
+0.185
+],
+"scene": "Shellwood_19",
+"share": 0.086
+},
+{
+"at": [
+0.572,
+0.131
+],
+"scene": "Shellwood_20",
+"share": 0.086
+},
+{
+"at": [
+0.202,
+0.745
+],
+"scene": "Shellwood_26",
+"share": 0.086
+},
+{
+"at": [
+0.499,
+0.029
+],
+"scene": "Shellwood_01",
+"share": 0.074
+},
+{
+"at": [
+0.57,
+0.035
+],
+"scene": "Shellwood_02",
+"share": 0.074
+},
+{
+"at": [
+0.688,
+0.092
+],
+"scene": "Shellwood_04b",
+"share": 0.074
+},
+{
+"at": [
+0.298,
+0.074
+],
+"scene": "Shellwood_16",
+"share": 0.074
+},
+{
+"at": [
+0.866,
+0.047
+],
+"scene": "Greymoor_08",
+"share": 0.067
+},
+{
+"at": [
+0.385,
+0.081
+],
+"scene": "Greymoor_16",
+"share": 0.067
+},
+{
+"at": [
+0.547,
+0.283
+],
+"scene": "Greymoor_21",
+"share": 0.067
+},
+{
+"at": [
+0.44,
+0.017
+],
+"scene": "Dust_02",
+"share": 0.061
+},
+{
+"at": [
+0.236,
+0.284
+],
+"scene": "Dust_11",
+"share": 0.061
+},
+{
+"at": [
+0.391,
+0.072
+],
+"scene": "Dust_Barb",
+"share": 0.061
+},
+{
+"at": [
+0.172,
+0.214
+],
+"scene": "Dust_04",
+"share": 0.036
+},
+{
+"at": [
+0.91,
+0.445
+],
+"scene": "Dust_10",
+"share": 0.036
+},
+{
+"at": [
+0.974,
+0.305
+],
+"scene": "Dust_05",
+"share": 0.029
+},
+{
+"at": [
+0.553,
+0.051
+],
+"scene": "Dust_06",
+"share": 0.029
+},
+{
+"at": [
+0.899,
+0.099
+],
+"scene": "Wisp_07",
+"share": 0.029
+}
+],
+"sprite": "RB_Generic_scuttler",
+"text": "Bay/INV_NAME_RB_SCUTTLER",
+"tier": 0
+},
+{
+"desc": "Bay/INV_DESC_RB_CORALNUT",
+"lure": "basic",
+"name": "Reelbug Coralnut",
+"region": "Bay/RB_HINT_SLAB",
+"regionName": "Slab",
+"spots": [
+{
+"at": [
+0.491,
+0.009
+],
+"scene": "Slab_03",
+"share": 0.4
+},
+{
+"at": [
+0.618,
+0.098
+],
+"scene": "Slab_07",
+"share": 0.4
+},
+{
+"at": [
+0.261,
+0.324
+],
+"scene": "Slab_12",
+"share": 0.4
+}
+],
+"sprite": "RB_Coral_nut",
+"text": "Bay/INV_NAME_RB_CORALNUT",
+"tier": 0
+},
+{
+"desc": "Bay/INV_DESC_RB_SAIL",
+"lure": "basic",
+"name": "Reelbug Sail",
+"region": "Bay/RB_HINT_SPRINTMASTER_CAVE",
+"regionName": "Sprintmaster Cave",
+"spots": [
+{
+"at": [
+0.444,
+0.166
+],
+"scene": "Sprintmaster_Cave",
+"share": 0.556
+}
+],
+"sprite": "RB_Generic_sail",
+"text": "Bay/INV_NAME_RB_SAIL",
+"tier": 2
+},
+{
+"desc": "Bay/INV_DESC_RB_GOLDSACK",
+"lure": "basic",
+"name": "Reelbug Goldsack",
+"region": "Bay/RB_HINT_SWAMP",
+"regionName": "Swamp",
+"spots": [
+{
+"at": [
+0.532,
+0.016
+],
+"scene": "Shadow_01",
+"share": 0.143
+},
+{
+"at": [
+0.866,
+0.027
+],
+"scene": "Shadow_10",
+"share": 0.143
+},
+{
+"at": [
+0.5,
+0.22
+],
+"scene": "Shadow_12",
+"share": 0.143
+},
+{
+"at": [
+0.591,
+0.079
+],
+"scene": "Shadow_15",
+"share": 0.143
+},
+{
+"at": [
+0.566,
+0.128
+],
+"scene": "Shadow_16",
+"share": 0.143
+},
+{
+"at": [
+0.609,
+0.176
+],
+"scene": "Shadow_18",
+"share": 0.143
+},
+{
+"at": [
+0.607,
+0.057
+],
+"scene": "Shadow_19",
+"share": 0.143
+},
+{
+"at": [
+0.414,
+0.054
+],
+"scene": "Shadow_22",
+"share": 0.143
+},
+{
+"at": [
+0.415,
+0.055
+],
+"scene": "Aqueduct_03",
+"share": 0.083
+},
+{
+"at": [
+0.359,
+0.133
+],
+"scene": "Aqueduct_04",
+"share": 0.083
+},
+{
+"at": [
+0.464,
+0.07
+],
+"scene": "Aqueduct_08",
+"share": 0.083
+},
+{
+"at": [
+0.583,
+0.058
+],
+"scene": "Aqueduct_01",
+"share": 0.038
+},
+{
+"at": [
+0.087,
+0.059
+],
+"scene": "Aqueduct_05",
+"share": 0.038
+},
+{
+"at": [
+0.839,
+0.038
+],
+"scene": "Aqueduct_06",
+"share": 0.038
+},
+{
+"at": [
+0.322,
+0.161
+],
+"scene": "Bay_04",
+"share": 0.018
+},
+{
+"at": [
+0.606,
+0.079
+],
+"scene": "Dust_09",
+"share": 0.018
+},
+{
+"at": [
+0.551,
+0.101
+],
+"scene": "Shadow_02",
+"share": 0.018
+},
+{
+"at": [
+0.621,
+0.161
+],
+"scene": "Shadow_03",
+"share": 0.018
+},
+{
+"at": [
+0.449,
+0.046
+],
+"scene": "Shadow_04",
+"share": 0.018
+},
+{
+"at": [
+0.89,
+0.67
+],
+"scene": "Shadow_04b",
+"share": 0.018
+},
+{
+"at": [
+0.682,
+0.197
+],
+"scene": "Shadow_05",
+"share": 0.018
+},
+{
+"at": [
+0.67,
+0.376
+],
+"scene": "Shadow_09",
+"share": 0.018
+},
+{
+"at": [
+0.684,
+0.407
+],
+"scene": "Shadow_20",
+"share": 0.018
+},
+{
+"at": [
+0.128,
+0.076
+],
+"scene": "Shadow_21",
+"share": 0.018
+},
+{
+"at": [
+0.827,
+0.086
+],
+"scene": "Shadow_28",
+"share": 0.018
+}
+],
+"sprite": "RB_Generic_goldsack",
+"text": "Bay/INV_NAME_RB_GOLDSACK",
+"tier": 2
+},
+{
+"desc": "Bay/INV_DESC_RB_MOSQUITO",
+"lure": "basic",
+"name": "Reelbug Mosquito Larva",
+"region": "Bay/RB_HINT_SWAMP",
+"regionName": "Swamp",
+"spots": [
+{
+"at": [
+0.084,
+0.161
+],
+"scene": "Bay_04",
+"share": 0.364
+},
+{
+"at": [
+0.132,
+0.601
+],
+"scene": "Dust_09",
+"share": 0.364
+},
+{
+"at": [
+0.551,
+0.101
+],
+"scene": "Shadow_02",
+"share": 0.364
+},
+{
+"at": [
+0.326,
+0.233
+],
+"scene": "Shadow_03",
+"share": 0.364
+},
+{
+"at": [
+0.449,
+0.046
+],
+"scene": "Shadow_04",
+"share": 0.364
+},
+{
+"at": [
+0.423,
+0.804
+],
+"scene": "Shadow_04b",
+"share": 0.364
+},
+{
+"at": [
+0.268,
+0.053
+],
+"scene": "Shadow_05",
+"share": 0.364
+},
+{
+"at": [
+0.67,
+0.376
+],
+"scene": "Shadow_09",
+"share": 0.364
+},
+{
+"at": [
+0.031,
+0.03
+],
+"scene": "Shadow_20",
+"share": 0.364
+},
+{
+"at": [
+0.666,
+0.063
+],
+"scene": "Shadow_21",
+"share": 0.364
+},
+{
+"at": [
+0.827,
+0.086
+],
+"scene": "Shadow_28",
+"share": 0.364
+},
+{
+"at": [
+0.532,
+0.016
+],
+"scene": "Shadow_01",
+"share": 0.357
+},
+{
+"at": [
+0.389,
+0.063
+],
+"scene": "Shadow_10",
+"share": 0.357
+},
+{
+"at": [
+0.92,
+0.108
+],
+"scene": "Shadow_12",
+"share": 0.357
+},
+{
+"at": [
+0.591,
+0.079
+],
+"scene": "Shadow_15",
+"share": 0.357
+},
+{
+"at": [
+0.18,
+0.065
+],
+"scene": "Shadow_16",
+"share": 0.357
+},
+{
+"at": [
+0.609,
+0.176
+],
+"scene": "Shadow_18",
+"share": 0.357
+},
+{
+"at": [
+0.607,
+0.057
+],
+"scene": "Shadow_19",
+"share": 0.357
+},
+{
+"at": [
+0.414,
+0.054
+],
+"scene": "Shadow_22",
+"share": 0.357
+},
+{
+"at": [
+0.414,
+0.517
+],
+"scene": "Shadow_Weavehome",
+"share": 0.276
+},
+{
+"at": [
+0.53,
+0.077
+],
+"scene": "Bay_06",
+"share": 0.13
+},
+{
+"at": [
+0.805,
+0.048
+],
+"scene": "Shadow_08",
+"share": 0.13
+},
+{
+"at": [
+0.556,
+0.048
+],
+"scene": "Shadow_11",
+"share": 0.13
+},
+{
+"at": [
+0.442,
+0.254
+],
+"scene": "Shadow_27",
+"share": 0.13
+}
+],
+"sprite": "RB_swamp_mosquito_larvae",
+"text": "Bay/INV_NAME_RB_MOSQUITO",
+"tier": 0
+},
+{
+"desc": "Bay/INV_DESC_RB_MUCKBABY",
+"lure": "basic",
+"name": "Reelbug Muckbaby",
+"region": "Bay/RB_HINT_SWAMP",
+"regionName": "Swamp",
+"spots": [
+{
+"at": [
+0.477,
+0.193
+],
+"scene": "Shadow_13",
+"share": 0.625
+},
+{
+"at": [
+0.53,
+0.077
+],
+"scene": "Bay_06",
+"share": 0.261
+},
+{
+"at": [
+0.805,
+0.048
+],
+"scene": "Shadow_08",
+"share": 0.261
+},
+{
+"at": [
+0.556,
+0.048
+],
+"scene": "Shadow_11",
+"share": 0.261
+},
+{
+"at": [
+0.887,
+0.254
+],
+"scene": "Shadow_27",
+"share": 0.261
+}
+],
+"sprite": "RB_Swamp_muckbaby",
+"text": "Bay/INV_NAME_RB_MUCKBABY",
+"tier": 1
+},
+{
+"desc": "Bay/INV_DESC_RB_SWAMPWORM",
+"lure": "basic",
+"name": "Reelbug Swamp Worm",
+"region": "Bay/RB_HINT_SWAMP",
+"regionName": "Swamp",
+"spots": [
+{
+"at": [
+0.537,
+0.242
+],
+"scene": "Dust_04",
+"share": 0.357
+},
+{
+"at": [
+0.688,
+0.514
+],
+"scene": "Dust_10",
+"share": 0.357
+},
+{
+"at": [
+0.974,
+0.305
+],
+"scene": "Dust_05",
+"share": 0.294
+},
+{
+"at": [
+0.553,
+0.051
+],
+"scene": "Dust_06",
+"share": 0.294
+},
+{
+"at": [
+0.899,
+0.099
+],
+"scene": "Wisp_07",
+"share": 0.294
+},
+{
+"at": [
+0.53,
+0.077
+],
+"scene": "Bay_06",
+"share": 0.217
+},
+{
+"at": [
+0.805,
+0.048
+],
+"scene": "Shadow_08",
+"share": 0.217
+},
+{
+"at": [
+0.556,
+0.048
+],
+"scene": "Shadow_11",
+"share": 0.217
+},
+{
+"at": [
+0.442,
+0.254
+],
+"scene": "Shadow_27",
+"share": 0.217
+},
+{
+"at": [
+0.084,
+0.161
+],
+"scene": "Bay_04",
+"share": 0.182
+},
+{
+"at": [
+0.44,
+0.017
+],
+"scene": "Dust_02",
+"share": 0.182
+},
+{
+"at": [
+0.132,
+0.601
+],
+"scene": "Dust_09",
+"share": 0.182
+},
+{
+"at": [
+0.236,
+0.284
+],
+"scene": "Dust_11",
+"share": 0.182
+},
+{
+"at": [
+0.391,
+0.072
+],
+"scene": "Dust_Barb",
+"share": 0.182
+},
+{
+"at": [
+0.551,
+0.101
+],
+"scene": "Shadow_02",
+"share": 0.182
+},
+{
+"at": [
+0.326,
+0.233
+],
+"scene": "Shadow_03",
+"share": 0.182
+},
+{
+"at": [
+0.449,
+0.046
+],
+"scene": "Shadow_04",
+"share": 0.182
+},
+{
+"at": [
+0.423,
+0.804
+],
+"scene": "Shadow_04b",
+"share": 0.182
+},
+{
+"at": [
+0.268,
+0.053
+],
+"scene": "Shadow_05",
+"share": 0.182
+},
+{
+"at": [
+0.67,
+0.376
+],
+"scene": "Shadow_09",
+"share": 0.182
+},
+{
+"at": [
+0.031,
+0.03
+],
+"scene": "Shadow_20",
+"share": 0.182
+},
+{
+"at": [
+0.666,
+0.063
+],
+"scene": "Shadow_21",
+"share": 0.182
+},
+{
+"at": [
+0.827,
+0.086
+],
+"scene": "Shadow_28",
+"share": 0.182
+},
+{
+"at": [
+0.532,
+0.016
+],
+"scene": "Shadow_01",
+"share": 0.179
+},
+{
+"at": [
+0.866,
+0.027
+],
+"scene": "Shadow_10",
+"share": 0.179
+},
+{
+"at": [
+0.5,
+0.22
+],
+"scene": "Shadow_12",
+"share": 0.179
+},
+{
+"at": [
+0.591,
+0.079
+],
+"scene": "Shadow_15",
+"share": 0.179
+},
+{
+"at": [
+0.566,
+0.128
+],
+"scene": "Shadow_16",
+"share": 0.179
+},
+{
+"at": [
+0.609,
+0.176
+],
+"scene": "Shadow_18",
+"share": 0.179
+},
+{
+"at": [
+0.607,
+0.057
+],
+"scene": "Shadow_19",
+"share": 0.179
+},
+{
+"at": [
+0.414,
+0.054
+],
+"scene": "Shadow_22",
+"share": 0.179
+},
+{
+"at": [
+0.414,
+0.517
+],
+"scene": "Shadow_Weavehome",
+"share": 0.172
+},
+{
+"at": [
+0.415,
+0.055
+],
+"scene": "Aqueduct_03",
+"share": 0.125
+},
+{
+"at": [
+0.359,
+0.133
+],
+"scene": "Aqueduct_04",
+"share": 0.125
+},
+{
+"at": [
+0.464,
+0.07
+],
+"scene": "Aqueduct_08",
+"share": 0.125
+},
+{
+"at": [
+0.583,
+0.058
+],
+"scene": "Aqueduct_01",
+"share": 0.115
+},
+{
+"at": [
+0.087,
+0.059
+],
+"scene": "Aqueduct_05",
+"share": 0.115
+},
+{
+"at": [
+0.839,
+0.038
+],
+"scene": "Aqueduct_06",
+"share": 0.115
+}
+],
+"sprite": "RB_Swamp_worm",
+"text": "Bay/INV_NAME_RB_SWAMPWORM",
+"tier": 0
+},
+{
+"desc": "Bay/INV_DESC_RB_CUCUMBER",
+"lure": "basic",
+"name": "Reelbug Cucumber",
+"region": "Bay/RB_HINT_UNDERSEA",
+"regionName": "Undersea",
+"spots": [
+{
+"at": [
+-1.0,
+-1.0
+],
+"scene": "Bay_Mansion",
+"share": 0.282
+},
+{
+"at": [
+-1.0,
+-1.0
+],
+"scene": "Bay_Island_Pillars",
+"share": 0.25
+}
+],
+"sprite": "_0001_RB_Cucumber",
+"text": "Bay/INV_NAME_RB_CUCUMBER",
+"tier": 0
+},
+{
+"desc": "Bay/INV_DESC_RB_FLIT",
+"lure": "basic",
+"name": "Reelbug Flit",
+"region": "Bay/RB_HINT_UNDERSEA",
+"regionName": "Undersea",
+"spots": [
+{
+"at": [
+-1.0,
+-1.0
+],
+"scene": "Bay_Open_Sea",
+"share": 1.0
+},
+{
+"at": [
+-1.0,
+-1.0
+],
+"scene": "Bay_Mansion",
+"share": 0.282
+},
+{
+"at": [
+-1.0,
+-1.0
+],
+"scene": "Bay_Raft",
+"share": 0.214
+},
+{
+"at": [
+-1.0,
+-1.0
+],
+"scene": "Bay_Fort_01",
+"share": 0.207
+},
+{
+"at": [
+-1.0,
+-1.0
+],
+"scene": "Bay_Fort_07",
+"share": 0.207
+},
+{
+"at": [
+-1.0,
+-1.0
+],
+"scene": "Bay_Treasure_Island",
+"share": 0.059
+}
+],
+"sprite": "RB_Bay_flit",
+"text": "Bay/INV_NAME_RB_FLIT",
+"tier": 2
+},
+{
+"desc": "Bay/INV_DESC_RB_HERMITBASIC",
+"lure": "basic",
+"name": "Reelbug Hermit Basic",
+"region": "Bay/RB_HINT_UNDERSEA",
+"regionName": "Undersea",
+"spots": [
+{
+"at": [
+-1.0,
+-1.0
+],
+"scene": "Bay_Island_Test",
+"share": 0.526
+}
+],
+"sprite": "RB_Bay_hermitbasic",
+"text": "Bay/INV_NAME_RB_HERMITBASIC",
+"tier": 0
+},
+{
+"desc": "Bay/INV_DESC_RB_HERMITPOD",
+"lure": "basic",
+"name": "Reelbug Hermit Pod",
+"region": "Bay/RB_HINT_UNDERSEA",
+"regionName": "Undersea",
+"spots": [
+{
+"at": [
+-1.0,
+-1.0
+],
+"scene": "Bay_Island_Test",
+"share": 0.238
+}
+],
+"sprite": "RB_Bay_hermitpod",
+"text": "Bay/INV_NAME_RB_HERMITPOD",
+"tier": 1
+},
+{
+"desc": "Bay/INV_DESC_RB_HERMITPOINT",
+"lure": "basic",
+"name": "Reelbug Hermit Point",
+"region": "Bay/RB_HINT_UNDERSEA",
+"regionName": "Undersea",
+"spots": [
+{
+"at": [
+-1.0,
+-1.0
+],
+"scene": "Bay_Island_Test",
+"share": 0.476
+}
+],
+"sprite": "RB_Bay_hermitpoint",
+"text": "Bay/INV_NAME_RB_HERMITPOINT",
+"tier": 1
+},
+{
+"desc": "Bay/INV_DESC_RB_PRAWNBABY",
+"lure": "basic",
+"name": "Reelbug Prawn Baby",
+"region": "Bay/RB_HINT_UNDERSEA",
+"regionName": "Undersea",
+"spots": [
+{
+"at": [
+0.622,
+0.076
+],
+"scene": "Bay_Fort_02",
+"share": 0.4
+},
+{
+"at": [
+-1.0,
+-1.0
+],
+"scene": "Bay_01",
+"share": 0.385
+},
+{
+"at": [
+0.593,
+0.178
+],
+"scene": "Bay_03",
+"share": 0.385
+},
+{
+"at": [
+0.531,
+0.252
+],
+"scene": "Bay_04",
+"share": 0.385
+},
+{
+"at": [
+-1.0,
+-1.0
+],
+"scene": "Bay_Fort_01",
+"share": 0.345
+},
+{
+"at": [
+-1.0,
+-1.0
+],
+"scene": "Bay_Fort_07",
+"share": 0.345
+},
+{
+"at": [
+-1.0,
+-1.0
+],
+"scene": "Bay_Mansion",
+"share": 0.282
+},
+{
+"at": [
+0.946,
+0.515
+],
+"scene": "Shadow_Weavehome",
+"share": 0.227
+},
+{
+"at": [
+-1.0,
+-1.0
+],
+"scene": "Bay_Island_Twins",
+"share": 0.222
+}
+],
+"sprite": "RB_Bay_prawn_baby",
+"text": "Bay/INV_NAME_RB_PRAWNBABY",
+"tier": 0
+},
+{
+"desc": "Bay/INV_DESC_RB_RED_CRAB",
+"lure": "basic",
+"name": "Reelbug Red Crab",
+"region": "Bay/RB_HINT_UNDERSEA",
+"regionName": "Undersea",
+"spots": [
+{
+"at": [
+-1.0,
+-1.0
+],
+"scene": "Bay_Treasure_Island",
+"share": 0.294
+},
+{
+"at": [
+-1.0,
+-1.0
+],
+"scene": "Bay_Island_Pillars",
+"share": 0.25
+},
+{
+"at": [
+-1.0,
+-1.0
+],
+"scene": "Bay_Island_Clam",
+"share": 0.161
+}
+],
+"sprite": "_0002_RB_Red_Crab",
+"text": "Bay/INV_NAME_RB_RED_CRAB",
+"tier": 1
+},
+{
+"desc": "Bay/INV_DESC_RB_SEA_CRAB",
+"lure": "basic",
+"name": "Reelbug Sea Crab",
+"region": "Bay/RB_HINT_UNDERSEA",
+"regionName": "Undersea",
+"spots": [
+{
+"at": [
+-1.0,
+-1.0
+],
+"scene": "Bay_Island_Clam",
+"share": 0.323
+},
+{
+"at": [
+-1.0,
+-1.0
+],
+"scene": "Bay_01",
+"share": 0.161
+}
+],
+"sprite": "_0003_RB_Sea_Crab",
+"text": "Bay/INV_NAME_RB_SEA_CRAB",
+"tier": 0
+},
+{
+"desc": "Bay/INV_DESC_RB_SEASLUG",
+"lure": "basic",
+"name": "Reelbug Sea Slug",
+"region": "Bay/RB_HINT_UNDERSEA",
+"regionName": "Undersea",
+"spots": [
+{
+"at": [
+-1.0,
+-1.0
+],
+"scene": "Bay_01",
+"share": 0.385
+},
+{
+"at": [
+0.593,
+0.178
+],
+"scene": "Bay_03",
+"share": 0.385
+},
+{
+"at": [
+0.531,
+0.252
+],
+"scene": "Bay_04",
+"share": 0.385
+},
+{
+"at": [
+-1.0,
+-1.0
+],
+"scene": "Bay_Island_Tavern",
+"share": 0.303
+},
+{
+"at": [
+0.946,
+0.515
+],
+"scene": "Shadow_Weavehome",
+"share": 0.227
+},
+{
+"at": [
+-1.0,
+-1.0
+],
+"scene": "Bay_Island_Twins",
+"share": 0.222
+},
+{
+"at": [
+0.103,
+0.464
+],
+"scene": "Bay_Cave_01",
+"share": 0.217
+},
+{
+"at": [
+0.622,
+0.076
+],
+"scene": "Bay_Fort_02",
+"share": 0.2
+},
+{
+"at": [
+-1.0,
+-1.0
+],
+"scene": "Bay_Fort_01",
+"share": 0.103
+},
+{
+"at": [
+-1.0,
+-1.0
+],
+"scene": "Bay_Fort_07",
+"share": 0.103
+}
+],
+"sprite": "Reelbug__0000_sea_slug",
+"text": "Bay/INV_NAME_RB_SEASLUG",
+"tier": 0
+},
+{
+"desc": "Bay/INV_DESC_RB_SPINDLE",
+"lure": "basic",
+"name": "Reelbug Spindle",
+"region": "Bay/RB_HINT_UNDERSEA",
+"regionName": "Undersea",
+"spots": [
+{
+"at": [
+-1.0,
+-1.0
+],
+"scene": "Bay_Island_Twins",
+"share": 0.278
+},
+{
+"at": [
+-1.0,
+-1.0
+],
+"scene": "Bay_Island_Pillars",
+"share": 0.25
+},
+{
+"at": [
+-1.0,
+-1.0
+],
+"scene": "Bay_Island_Tavern",
+"share": 0.152
+}
+],
+"sprite": "Reelbug__0001_sea_spindle",
+"text": "Bay/INV_NAME_RB_SPINDLE",
+"tier": 0
+},
+{
+"desc": "Bay/INV_DESC_RB_URCHIN",
+"lure": "basic",
+"name": "Reelbug Urchin",
+"region": "Bay/RB_HINT_UNDERSEA",
+"regionName": "Undersea",
+"spots": [
+{
+"at": [
+-1.0,
+-1.0
+],
+"scene": "Bay_Island_Clam",
+"share": 0.323
+},
+{
+"at": [
+-1.0,
+-1.0
+],
+"scene": "Bay_Island_Tavern",
+"share": 0.303
+}
+],
+"sprite": "RB_Bay_Urchin",
+"text": "Bay/INV_NAME_RB_URCHIN",
+"tier": 0
+},
+{
+"desc": "Bay/INV_DESC_RB_CAULDRONBUG",
+"lure": "lava",
+"name": "Reelbug Cauldron Bug",
+"region": "Bay/RB_HINT_UNDERSTORE",
+"regionName": "Understore",
+"spots": [
+{
+"at": [
+0.314,
+0.188
+],
+"scene": "Under_18",
+"share": 0.294
+},
+{
+"at": [
+0.612,
+0.062
+],
+"scene": "Under_13",
+"share": 0.132
+},
+{
+"at": [
+0.402,
+0.335
+],
+"scene": "Under_19",
+"share": 0.132
+},
+{
+"at": [
+0.744,
+0.233
+],
+"scene": "Under_19b",
+"share": 0.132
+}
+],
+"sprite": "Reelbug__0001_cauldron_bug",
+"text": "Bay/INV_NAME_RB_CAULDRONBUG",
+"tier": 0
+},
+{
+"desc": "Bay/INV_DESC_RB_SHARDSWIMMER",
+"lure": "lava",
+"name": "Reelbug Shardswimmer",
+"region": "Bay/RB_HINT_UNDERSTORE",
+"regionName": "Understore",
+"spots": [
+{
+"at": [
+0.314,
+0.188
+],
+"scene": "Under_18",
+"share": 0.294
+},
+{
+"at": [
+0.418,
+0.1
+],
+"scene": "Bone_East_08",
+"share": 0.238
+},
+{
+"at": [
+0.391,
+0.041
+],
+"scene": "Bone_East_09",
+"share": 0.238
+},
+{
+"at": [
+-1.0,
+-1.0
+],
+"scene": "Bone_East_14",
+"share": 0.238
+},
+{
+"at": [
+0.016,
+0.068
+],
+"scene": "Bone_East_14b",
+"share": 0.238
+},
+{
+"at": [
+0.612,
+0.062
+],
+"scene": "Under_13",
+"share": 0.132
+},
+{
+"at": [
+0.402,
+0.335
+],
+"scene": "Under_19",
+"share": 0.132
+},
+{
+"at": [
+0.744,
+0.233
+],
+"scene": "Under_19b",
+"share": 0.132
+}
+],
+"sprite": "Reelbug__0001_shardswimmer",
+"text": "Bay/INV_NAME_RB_SHARDSWIMMER",
+"tier": 1
+},
+{
+"desc": "Bay/INV_DESC_RB_CLOVERLEAF",
+"lure": "basic",
+"name": "Reelbug Cloverleaf",
+"region": "Bay/RB_HINT_VERDANIA",
+"regionName": "Verdania",
+"spots": [
+{
+"at": [
+0.805,
+0.704
+],
+"scene": "Arborium_09",
+"share": 0.476
+}
+],
+"sprite": "RB_Clover_leaf",
+"text": "Bay/INV_NAME_RB_CLOVERLEAF",
+"tier": 1
+},
+{
+"desc": "Bay/INV_DESC_RB_SERVITOR",
+"lure": "basic",
+"name": "Reelbug Servitor",
+"region": "Bay/RB_HINT_WEAVE",
+"regionName": "Weave",
+"spots": [
+{
+"at": [
+0.168,
+0.126
+],
+"scene": "Weave_03",
+"share": 0.455
+},
+{
+"at": [
+0.369,
+0.85
+],
+"scene": "Weave_07",
+"share": 0.455
+},
+{
+"at": [
+0.946,
+0.515
+],
+"scene": "Shadow_Weavehome",
+"share": 0.364
+}
+],
+"sprite": "RB_Servitor",
+"text": "Bay/INV_NAME_RB_SERVITOR",
+"tier": 2
+},
+{
+"desc": "Bay/INV_DESC_RB_LONGKITE",
+"lure": "basic",
+"name": "Reelbug Long Kite",
+"region": "Bay/RB_HINT_WHITELAKE",
+"regionName": "White Lake",
+"spots": [
+{
+"at": [
+0.635,
+0.149
+],
+"scene": "Shadow_24",
+"share": 0.353
+},
+{
+"at": [
+0.058,
+0.358
+],
+"scene": "Bay_05",
+"share": 0.32
+},
+{
+"at": [
+0.816,
+0.051
+],
+"scene": "Aqueduct_05",
+"share": 0.227
+},
+{
+"at": [
+-1.0,
+-1.0
+],
+"scene": "Aqueduct_05_festival",
+"share": 0.227
+}
+],
+"sprite": "RB_Generic_kite_long",
+"text": "Bay/INV_NAME_RB_LONGKITE",
+"tier": 2
+},
+{
+"desc": "Bay/INV_DESC_RB_REDWING",
+"lure": "basic",
+"name": "Reelbug Redwing",
+"region": "Bay/RB_HINT_WHITELAKE",
+"regionName": "White Lake",
+"spots": [
+{
+"at": [
+0.588,
+0.572
+],
+"scene": "Bay_05",
+"share": 0.4
+},
+{
+"at": [
+0.635,
+0.149
+],
+"scene": "Shadow_24",
+"share": 0.353
+},
+{
+"at": [
+0.444,
+0.166
+],
+"scene": "Sprintmaster_Cave",
+"share": 0.278
+},
+{
+"at": [
+0.816,
+0.051
+],
+"scene": "Aqueduct_05",
+"share": 0.227
+},
+{
+"at": [
+-1.0,
+-1.0
+],
+"scene": "Aqueduct_05_festival",
+"share": 0.227
+}
+],
+"sprite": "RB_Generic_redwing",
+"text": "Bay/INV_NAME_RB_REDWING",
+"tier": 0
+},
+{
+"desc": "Bay/INV_DESC_RB_WHITEFLIT",
+"lure": "basic",
+"name": "Reelbug White Flit",
+"region": "Bay/RB_HINT_WHITELAKE",
+"regionName": "White Lake",
+"spots": [
+{
+"at": [
+0.816,
+0.051
+],
+"scene": "Aqueduct_05",
+"share": 0.455
+},
+{
+"at": [
+-1.0,
+-1.0
+],
+"scene": "Aqueduct_05_festival",
+"share": 0.455
+},
+{
+"at": [
+0.588,
+0.572
+],
+"scene": "Bay_05",
+"share": 0.2
+}
+],
+"sprite": "RB_Whitelake_flit",
+"text": "Bay/INV_NAME_RB_WHITEFLIT",
+"tier": 1
+},
+{
+"desc": "Bay/INV_DESC_RB_WISPCROAK",
+"lure": "basic",
+"name": "Reelbug Wispcroak",
+"region": "Bay/RB_HINT_WISP",
+"regionName": "Wisp",
+"spots": [
+{
+"at": [
+0.541,
+0.233
+],
+"scene": "Wisp_02",
+"share": 0.435
+}
+],
+"sprite": "RB_wispcroak",
+"text": "Bay/INV_NAME_RB_WISPCROAK",
+"tier": 2
+}
+],
+"rooms": [
+{
+"area": "Pharloom_Bay",
+"rooms": [
+{
+"scene": "Bay_01",
+"secrets": [
+"Remasker New"
+]
+},
+{
+"scene": "Bay_02",
+"secrets": [
+"Remasker New",
+"Remasker New (1)"
+]
+},
+{
+"scene": "Bay_03"
+},
+{
+"scene": "Bay_04"
+},
+{
+"scene": "Bay_06"
+},
+{
+"scene": "Bay_House"
+},
+{
+"scene": "Bay_Pirate_Intro"
+},
+{
+"scene": "Bay_Ship_Escape"
+},
+{
+"scene": "Bay_Shop"
+}
+]
+},
+{
+"area": "Bay_Fort",
+"rooms": [
+{
+"scene": "Bay_Fort_01"
+},
+{
+"scene": "Bay_Fort_01b"
+},
+{
+"scene": "Bay_Fort_02"
+},
+{
+"scene": "Bay_Fort_03"
+},
+{
+"scene": "Bay_Fort_04",
+"secrets": [
+"Remasker New Sharp Ultra"
+]
+},
+{
+"scene": "Bay_Fort_05"
+},
+{
+"scene": "Bay_Fort_06",
+"secrets": [
+"Remasker New Sharp"
+]
+},
+{
+"scene": "Bay_Fort_07"
+},
+{
+"scene": "Bay_Fort_08"
+},
+{
+"scene": "Bay_Fort_08b"
+},
+{
+"scene": "Bay_Fort_09"
+},
+{
+"scene": "Bay_Fort_10",
+"secrets": [
+"Remasker New"
+]
+},
+{
+"scene": "Bay_Fort_11"
+},
+{
+"scene": "Bay_Fort_12"
+},
+{
+"scene": "Bay_Fort_13"
+},
+{
+"scene": "Bay_Fort_14"
+},
+{
+"scene": "Bay_Fort_15"
+},
+{
+"scene": "Bay_Fort_Sub"
+}
+]
+},
+{
+"area": "Undersea",
+"rooms": [
+{
+"scene": "Bay_Armada"
+},
+{
+"scene": "Bay_Island",
+"secrets": [
+"Inverse Remasker",
+"Inverse Remasker (1)",
+"Remasker New",
+"Remasker New (1)",
+"Remasker New (2)",
+"Remasker New Sharp Ultra"
+]
+},
+{
+"scene": "Bay_Island_Clam",
+"secrets": [
+"Inverse Remasker",
+"Remasker New",
+"Remasker New (1)",
+"Remasker New (2)"
+]
+},
+{
+"scene": "Bay_Island_Lab"
+},
+{
+"scene": "Bay_Island_Pillars"
+},
+{
+"scene": "Bay_Island_Tavern"
+},
+{
+"scene": "Bay_Island_Tavern_Interior"
+},
+{
+"scene": "Bay_Island_Test",
+"secrets": [
+"Remasker New"
+]
+},
+{
+"scene": "Bay_Island_Twins",
+"secrets": [
+"Remasker New Sharp",
+"Remasker New Sharp (1)"
+]
+},
+{
+"scene": "Bay_Mansion",
+"secrets": [
+"Remasker New",
+"Remasker New (1)",
+"Remasker New (2)"
+]
+},
+{
+"scene": "Bay_Mansion_Basement"
+},
+{
+"scene": "Bay_Mansion_Interior",
+"secrets": [
+"Remasker New",
+"Remasker New (1)",
+"Remasker New Sharp Ultra"
+]
+},
+{
+"scene": "Bay_Mansion_Interior_top",
+"secrets": [
+"Remasker New Sharp Ultra",
+"Remasker New Sharp Ultra (1)"
+]
+},
+{
+"scene": "Bay_Open_Sea"
+},
+{
+"scene": "Bay_Raft"
+},
+{
+"scene": "Bay_Submersible"
+},
+{
+"scene": "Bay_Treasure_Island"
+}
+]
+},
+{
+"area": "Kelp_Forest",
+"rooms": [
+{
+"scene": "Bay_Cave_01"
+},
+{
+"scene": "Bay_Cave_02"
+},
+{
+"scene": "Bay_Cave_03"
+},
+{
+"scene": "Bay_Cave_04"
+},
+{
+"scene": "Bay_Cave_05",
+"secrets": [
+"Inverse Remasker",
+"Remasker New Sharp",
+"Remasker New Sharp (1)",
+"Remasker New Sharp Ultra"
+]
+},
+{
+"scene": "Bay_Cave_06"
+},
+{
+"scene": "Bay_Cave_07"
+},
+{
+"scene": "Bay_Cave_08"
+},
+{
+"scene": "Bay_Cave_09"
+},
+{
+"scene": "Bay_Cave_10"
+},
+{
+"scene": "Bay_Cave_11",
+"secrets": [
+"Remasker New Sharp"
+]
+},
+{
+"scene": "Bay_Cave_12",
+"secrets": [
+"Remasker New Sharp"
+]
+},
+{
+"scene": "Bay_Cave_Sub"
+}
+]
+},
+{
+"area": "Galleon",
+"rooms": [
+{
+"scene": "Bay_Ship_01",
+"secrets": [
+"Remasker New",
+"Remasker New Sharp Ultra",
+"Remasker New Sharp Ultra (3)"
+]
+},
+{
+"scene": "Bay_Ship_02",
+"secrets": [
+"Remasker New Sharp",
+"Remasker New Sharp (1)",
+"Remasker New Sharp Ultra",
+"Remasker New Sharp Ultra (1)",
+"Remasker New Sharp Ultra (2)"
+]
+},
+{
+"scene": "Bay_Ship_03"
+},
+{
+"scene": "Bay_Ship_04",
+"secrets": [
+"Remasker New Sharp"
+]
+},
+{
+"scene": "Bay_Ship_05",
+"secrets": [
+"Remasker New Sharp",
+"Remasker New Sharp (2)",
+"Remasker New Sharp Ultra"
+]
+},
+{
+"scene": "Bay_Ship_06"
+},
+{
+"scene": "Bay_Ship_07",
+"secrets": [
+"Inverse Remasker",
+"Inverse Remasker (1)"
+]
+},
+{
+"scene": "Bay_Ship_08",
+"secrets": [
+"Remasker New",
+"Remasker New (1)",
+"Remasker New Sharp",
+"Remasker New Sharp (1)",
+"Remasker New Sharp (2)",
+"Remasker New Sharp Ultra",
+"Remasker New Sharp Ultra (1)"
+]
+},
+{
+"scene": "Bay_Ship_09"
+}
+]
+},
+{
+"area": "BlueIsland",
+"rooms": [
+{
+"scene": "Bay_Island_Basement"
+},
+{
+"scene": "Bay_Island_Basement_03",
+"secrets": [
+"Remasker New",
+"Remasker New (1)"
+]
+},
+{
+"scene": "Bay_Island_Basement_boss"
+}
+]
+}
+],
+"sections": [
+{
+"group": "dlc",
+"id": "sosBosses",
+"items": [
+{
+"act": 0,
+"check": {
+"kind": "journal",
+"name": "Blueblood Whale",
+"required": 1
+},
+"desc": "Journal/DESC_BLUEBLOOD_WHALE",
+"id": "sos-boss-blueblood-whale",
+"label": "Blueblood Whale",
+"sprite": "blueblood whale",
+"text": "Journal/NAME_BLUEBLOOD_WHALE"
+},
+{
+"act": 0,
+"check": {
+"kind": "journal",
+"name": "Blueblood Angel",
+"required": 1
+},
+"desc": "Journal/DESC_BLUEBLOOD_ANGEL",
+"id": "sos-boss-blueblood-angel",
+"label": "Blueblood Angel",
+"sprite": "blueblood angel",
+"text": "Journal/NAME_BLUEBLOOD_ANGEL"
+},
+{
+"act": 0,
+"check": {
+"kind": "journal",
+"name": "Gull Boss",
+"required": 1
+},
+"desc": "Journal/DESC_GULL_BOSS",
+"id": "sos-boss-gull-boss",
+"label": "Gull Boss",
+"sprite": "gull-boss",
+"text": "Journal/NAME_GULL_BOSS"
+},
+{
+"act": 0,
+"check": {
+"kind": "journal",
+"name": "Pirate Boss Kelp",
+"required": 1
+},
+"desc": "Journal/DESC_PIRATE_BOSS_KELP",
+"id": "sos-boss-pirate-boss-kelp",
+"label": "Pirate Boss Kelp",
+"sprite": "pirate-boss-kelp",
+"text": "Journal/NAME_PIRATE_BOSS_KELP"
+},
+{
+"act": 0,
+"check": {
+"kind": "journal",
+"name": "Pirate Boss",
+"required": 1
+},
+"desc": "Journal/DESC_PIRATE_BOSS",
+"id": "sos-boss-pirate-boss",
+"label": "Pirate Boss",
+"sprite": "pirate-boss",
+"text": "Journal/NAME_PIRATE_BOSS"
+}
+],
+"optional": false,
+"title": {
+"en": "Bosses",
+"fr": "Boss"
+}
+},
+{
+"group": "dlc",
+"id": "sosWishes",
+"items": [
+{
+"act": 0,
+"check": {
+"kind": "questChain",
+"names": [
+"Bay Crest",
+"Bay Crest Pt2",
+"Bay Crest Pt3"
+]
+},
+"desc": "Bay/MQ_BAY_CREST_PT3_DESC",
+"id": "sos-wish-bay-crest",
+"label": "Bay Crest",
+"text": "Bay/MQ_BAY_CREST_NAME"
+},
+{
+"act": 0,
+"check": {
+"kind": "questChain",
+"names": [
+"Bay Final Treasure Pre",
+"Bay Final Treasure",
+"Bay Final Treasure 2",
+"Bay Final Treasure Final"
+]
+},
+"desc": "Bay/QUEST_BAY_FINAL_TREASURE_FINALDESC",
+"id": "sos-wish-bay-final-treasure-pre",
+"kindName": "Wayfarer",
+"label": "Bay Final Treasure Pre",
+"loc": "Bay/QUEST_BAY_FINAL_TREASURE_PRE_LOC",
+"sprite": "QI_Wayfarer",
+"text": "Bay/QUEST_BAY_FINAL_TREASURE"
+},
+{
+"act": 0,
+"check": {
+"kind": "questChain",
+"names": [
+"Giant Gull Hunt Pre",
+"Giant Gull Hunt"
+]
+},
+"desc": "Bay/QUEST_GIANT_GULL_DESC",
+"id": "sos-wish-giant-gull-hunt-pre",
+"kindName": "Grand Hunt",
+"label": "Giant Gull Hunt Pre",
+"loc": "Bay/QUEST_BAY_LOC",
+"sprite": "QI_Hunt_Grand",
+"text": "Bay/QUEST_GIANT_GULL_TITLE"
+},
+{
+"act": 0,
+"check": {
+"kind": "questChain",
+"names": [
+"Courier Bay Access Pre",
+"Courier Bay Access",
+"Courier Bay Access Pt2"
+]
+},
+"desc": "Bay/QUEST_COURIER_BAY_ACCESS_READY",
+"id": "sos-wish-courier-bay-access-pre",
+"kindName": "Wayfarer",
+"label": "Courier Bay Access Pre",
+"loc": "Bay/QUEST_COURIER_BAY_ACCESS_LOC",
+"sprite": "QI_Wayfarer",
+"text": "Bay/QUEST_COURIER_BAY_ACCESS_TITLE"
+},
+{
+"act": 0,
+"check": {
+"kind": "quest",
+"name": "Bay Gull Eggs"
+},
+"desc": "Bay/QUEST_GULLEGGS_DESC_WALL",
+"id": "sos-wish-bay-gull-eggs",
+"kindName": "Gather",
+"label": "Bay Gull Eggs",
+"loc": "Bay/QUEST_BAY_LOC",
+"sprite": "QI_gather",
+"text": "Bay/QUEST_GULLEGGS_TITLE"
+},
+{
+"act": 0,
+"check": {
+"kind": "quest",
+"name": "Bay Donation 1"
+},
+"desc": "Bay/QUEST_BAY_DONATE_1_DESC_WALL",
+"id": "sos-wish-bay-donation-1",
+"kindName": "Donate",
+"label": "Bay Donation 1",
+"loc": "Bay/QUEST_BAY_DONATE_LOC",
+"sprite": "QI_donate",
+"text": "Bay/QUEST_BAY_DONATE_1_TITLE"
+},
+{
+"act": 0,
+"check": {
+"kind": "quest",
+"name": "Retrieve Fishing Hooks"
+},
+"desc": "Bay/QUEST_FISHERGEAR_DESC_WALL",
+"id": "sos-wish-retrieve-fishing-hooks",
+"kindName": "Gather",
+"label": "Retrieve Fishing Hooks",
+"loc": "Bay/QUEST_BAY_LOC",
+"sprite": "QI_gather",
+"text": "Bay/QUEST_FISHERGEAR_TITLE"
+},
+{
+"act": 0,
+"check": {
+"kind": "quest",
+"name": "Bay Donation 2"
+},
+"desc": "Bay/QUEST_BAY_DONATE_2_DESC_WALL",
+"id": "sos-wish-bay-donation-2",
+"kindName": "Donate",
+"label": "Bay Donation 2",
+"loc": "Bay/QUEST_BAY_DONATE_LOC",
+"sprite": "QI_donate",
+"text": "Bay/QUEST_BAY_DONATE_2_TITLE"
+},
+{
+"act": 0,
+"check": {
+"kind": "quest",
+"name": "Obtain Lightning Shield"
+},
+"desc": "Bay/QUEST_OBTAIN_LIGHTNING_SHIELD_DESC",
+"id": "sos-wish-obtain-lightning-shield",
+"kindName": "Wayfarer",
+"label": "Obtain Lightning Shield",
+"sprite": "QI_Wayfarer",
+"text": "Bay/QUEST_OBTAIN_LIGHTNING_SHIELD_NAME"
+},
+{
+"act": 0,
+"check": {
+"kind": "quest",
+"name": "Bay Linecaster"
+},
+"desc": "Bay/QUEST_ROD_DESC",
+"id": "sos-wish-bay-linecaster",
+"kindName": "Catch",
+"label": "Bay Linecaster",
+"sprite": "QI_catch",
+"text": "Bay/QUEST_ROD_TITLE"
+},
+{
+"act": 0,
+"check": {
+"kind": "quest",
+"name": "Courier Delivery Bay"
+},
+"desc": "Bay/QUEST_COURIER_BAY_DESC",
+"id": "sos-wish-courier-delivery-bay",
+"kindName": "Courier",
+"label": "Courier Delivery Bay",
+"loc": "Bay/QUEST_COURIER_BAY_LOC",
+"sprite": "QI_courier",
+"text": "Bay/QUEST_COURIER_BAY_NAME"
+}
+],
+"optional": false,
+"title": {
+"en": "Wishes",
+"fr": "Vœux"
+}
+},
+{
+"group": "dlc",
+"id": "sosGear",
+"items": [
+{
+"act": 0,
+"check": {
+"kind": "tool",
+"names": [
+"Treasure Tracker"
+]
+},
+"desc": "Bay/TREASURE_TRACKER_DESC",
+"id": "sos-tool-treasure-tracker",
+"label": "Treasure Tracker",
+"sprite": "T_treasuretracker",
+"text": "Bay/TREASURE_TRACKER_NAME"
+},
+{
+"act": 0,
+"check": {
+"kind": "tool",
+"names": [
+"Salt Satchel"
+]
+},
+"desc": "Bay/SALT_SATCHEL_DESC",
+"id": "sos-tool-salt-satchel",
+"label": "Salt Satchel",
+"sprite": "T_saltsatchel",
+"text": "Bay/SALT_SATCHEL_NAME"
+},
+{
+"act": 0,
+"check": {
+"kind": "tool",
+"names": [
+"Deep Pearl"
+]
+},
+"desc": "Bay/DEEP_PEARL_DESC",
+"id": "sos-tool-deep-pearl",
+"label": "Deep Pearl",
+"scene": "Bay_Cave_10",
+"spot": [
+0.44,
+0.095
+],
+"sprite": "T_deeppearl",
+"text": "Bay/DEEP_PEARL_NAME"
+},
+{
+"act": 0,
+"check": {
+"kind": "tool",
+"names": [
+"Linecaster"
+]
+},
+"desc": "Bay/BAY_LINECASTER_DESC",
+"id": "sos-tool-linecaster",
+"label": "Linecaster",
+"sprite": "T_cast_reel_lure",
+"text": "Bay/BAY_LINECASTER_NAME"
+},
+{
+"act": 0,
+"check": {
+"kind": "tool",
+"names": [
+"Dustpilo"
+]
+},
+"desc": "Bay/BAY_TOOL_SALTPILO_DESC",
+"id": "sos-tool-dustpilo",
+"label": "Dustpilo",
+"scene": "Bay_Fort_11",
+"spot": [
+0.963,
+0.584
+],
+"sprite": "T_saltpilo",
+"text": "Bay/BAY_TOOL_SALTPILO_NAME"
+},
+{
+"act": 0,
+"check": {
+"checks": [
+{
+"keys": [
+"completedMemory_seafarer"
+],
+"kind": "flag"
+},
+{
+"kind": "tool",
+"names": [
+"Seafarer"
+]
+}
+],
+"kind": "any"
+},
+"desc": "Bay/CREST_SEAFARER_DESC",
+"id": "sos-crest-seafarer",
+"label": "Seafarer",
+"sprite": "Crest_Seafarer",
+"text": "Bay/CREST_SEAFARER_NAME"
+},
+{
+"act": 0,
+"check": {
+"checks": [
+{
+"keys": [
+"upgradedSeafarerCrest"
+],
+"kind": "flag"
+},
+{
+"kind": "tool",
+"names": [
+"Seafarer_v2"
+]
+}
+],
+"kind": "any"
+},
+"desc": "Bay/CREST_SEAFARER_V2_DESC",
+"id": "sos-crest-seafarer-v2",
+"label": "Seafarer_v2",
+"sprite": "Crest_Seafarer_lvl2",
+"suffix": "+",
+"text": "Bay/CREST_SEAFARER_V2_NAME"
+}
+],
+"optional": false,
+"title": {
+"en": "Crest and tools",
+"fr": "Emblème et outils"
+}
+},
+{
+"group": "dlc",
+"id": "sosRelics",
+"items": [
+{
+"act": 0,
+"check": {
+"kind": "relic",
+"name": "Seal Chit Bay Mansion Basement"
+},
+"desc": "Bay/RELIC_SEAL_CHIT_MANSION_BASEMENT",
+"id": "sos-relic-seal-chit-bay-mansion-basement",
+"label": "Seal Chit Bay Mansion Basement",
+"scene": "Bay_Mansion_Basement",
+"spot": [
+0.945,
+0.329
+],
+"sprite": "Hornet_icon_0000_R_seal_chit",
+"text": "UI/INV_NAME_R_SEAL_CHIT"
+},
+{
+"act": 0,
+"check": {
+"kind": "relic",
+"name": "Bone Record Bay Fort"
+},
+"desc": "Bay/RELIC_BONE_RECORD_BAY_FORT",
+"id": "sos-relic-bone-record-bay-fort",
+"label": "Bone Record Bay Fort",
+"scene": "Bay_Fort_07",
+"spot": [
+0.174,
+0.789
+],
+"sprite": "Hornet_icon_0002_R_bone_record",
+"text": "UI/INV_NAME_R_BONE_RECORD"
+},
+{
+"act": 0,
+"check": {
+"kind": "relic",
+"name": "Psalm Cylinder Bay Kelp Caves"
+},
+"desc": "Bay/RELIC_PSALM_CYLINDER_BAY",
+"id": "sos-relic-psalm-cylinder-bay-kelp-caves",
+"label": "Psalm Cylinder Bay Kelp Caves",
+"scene": "Bay_Cave_07",
+"spot": [
+-1.0,
+-1.0
+],
+"sprite": "Hornet_icon_0000_R_psalm_cylinder",
+"text": "UI/INV_NAME_R_PSALM_CYL"
+},
+{
+"act": 0,
+"check": {
+"kind": "relic",
+"name": "Sub Hanging Shells"
+},
+"desc": "Bay/INV_DESC_SUB_HANGING_SHELLS",
+"id": "sos-memento-sub-hanging-shells",
+"label": "Sub Hanging Shells",
+"sprite": "I_sub_hang_shells",
+"text": "Bay/INV_NAME_SUB_HANGING_SHELLS"
+},
+{
+"act": 0,
+"check": {
+"kind": "relic",
+"name": "Reelbug Memento"
+},
+"desc": "Bay/INV_DESC_MEMENTO_REELBUG",
+"id": "sos-memento-reelbug-memento",
+"label": "Reelbug Memento",
+"sprite": "reelbug_memento",
+"text": "Bay/INV_NAME_MEMENTO_REELBUG"
+}
+],
+"optional": false,
+"title": {
+"en": "Relics and mementos",
+"fr": "Reliques et souvenirs"
+}
+},
+{
+"group": "dlc",
+"id": "sosMaterium",
+"items": [
+{
+"act": 0,
+"check": {
+"kind": "materium",
+"name": "Bay Gull Egg"
+},
+"desc": "Bay/INV_DESC_GULLEGG",
+"id": "sos-materium-bay-gull-egg",
+"label": "Bay Gull Egg",
+"sprite": "Hornet_icon_bay_egg",
+"text": "Bay/INV_NAME_GULLEGG"
+},
+{
+"act": 0,
+"check": {
+"kind": "materium",
+"name": "Rosary Pearl"
+},
+"desc": "Bay/INV_DESC_COIN_PEARL",
+"id": "sos-materium-rosary-pearl",
+"label": "Rosary Pearl",
+"sprite": "I_rosary_icon_big_pearl",
+"text": "Bay/INV_NAME_COIN_PEARL"
+},
+{
+"act": 0,
+"check": {
+"kind": "materium",
+"name": "Salt"
+},
+"desc": "Bay/INV_DESC_SALT",
+"id": "sos-materium-salt",
+"label": "Salt",
+"sprite": "icon_salt_materium",
+"text": "Bay/INV_NAME_SALT"
+},
+{
+"act": 0,
+"check": {
+"kind": "materium",
+"name": "Groll Plume"
+},
+"desc": "Bay/INV_DESC_GIANT_GULL_REMAINS",
+"id": "sos-materium-groll-plume",
+"label": "Groll Plume",
+"sprite": "Bay_Groll_Plume",
+"text": "Bay/INV_NAME_GIANT_GULL_REMAINS"
+}
+],
+"optional": false,
+"title": {
+"en": "Materium",
+"fr": "Matérium"
+}
+},
+{
+"group": "dlc",
+"id": "sosMaps",
+"items": [
+{
+"act": 0,
+"check": {
+"keys": [
+"HasBayKelpForestMap"
+],
+"kind": "flag"
+},
+"id": "sos-flag-hasbaykelpforestmap",
+"label": "Bay Kelp Cave Map",
+"sprite": "Barnacle_Shop_0001_map_kelp_cave",
+"text": "Bay/KELP_MAP_GET_MSG"
+},
+{
+"act": 0,
+"check": {
+"keys": [
+"HasBayGalleonMap"
+],
+"kind": "flag"
+},
+"id": "sos-flag-hasbaygalleonmap",
+"label": "BayGalleonMap",
+"sprite": "Barnacle_Shop_0001_map_dauntilus",
+"text": "Bay/GALLEON_MAP_GET_MSG"
+},
+{
+"act": 0,
+"check": {
+"keys": [
+"HasBayFortMap"
+],
+"kind": "flag"
+},
+"id": "sos-flag-hasbayfortmap",
+"label": "Bay Fort Map",
+"sprite": "Barnacle_Shop_0001_map_fort",
+"text": "Bay/FORT_MAP_GET_MSG"
+},
+{
+"act": 0,
+"check": {
+"keys": [
+"HasBlueIslandMap"
+],
+"kind": "flag"
+},
+"id": "sos-flag-hasblueislandmap",
+"label": "Blue Island Map",
+"sprite": "Shop_map_icon_bay_island_lab",
+"text": "Bay/BLUE_ISLAND_MAP_GET_MSG"
+},
+{
+"act": 0,
+"check": {
+"keys": [
+"HasBaySeaMap"
+],
+"kind": "flag"
+},
+"desc": "Bay/MAPPER_ITEM_MAP_UNDERSEA_DESC",
+"id": "sos-flag-hasbayseamap",
+"label": "Bay Undersea Map",
+"sprite": "I_quill_and_map",
+"text": "Bay/MAPPER_ITEM_MAP_UNDERSEA_NAME"
+},
+{
+"act": 0,
+"check": {
+"keys": [
+"HasBayTownMap"
+],
+"kind": "flag"
+},
+"desc": "Bay/MAPPER_ITEM_MAP_BAYTOWN_DESC",
+"id": "sos-flag-hasbaytownmap",
+"label": "Bay Town Map",
+"sprite": "I_quill_and_map",
+"text": "Bay/MAPPER_ITEM_MAP_BAYTOWN_NAME"
+}
+],
+"optional": false,
+"title": {
+"en": "Maps",
+"fr": "Cartes"
+}
+},
+{
+"group": "dlc",
+"id": "sosItems",
+"items": [
+{
+"act": 0,
+"check": {
+"keys": [
+"hasLavaLure"
+],
+"kind": "flag"
+},
+"id": "sos-flag-haslavalure",
+"label": "Lava Lure",
+"sprite": "T_cast_reel_lure_lava",
+"text": "Bay/INV_NAME_LAVA_LURE"
+},
+{
+"act": 0,
+"check": {
+"keys": [
+"HasLocketLure"
+],
+"kind": "flag"
+},
+"id": "sos-flag-haslocketlure",
+"label": "Mansion Locket",
+"sprite": "T_cast_reel_lure_locket",
+"text": "Bay/INV_NAME_LOCKET_LURE"
+},
+{
+"act": 0,
+"check": {
+"kind": "collectable",
+"name": "Fishing Hook"
+},
+"desc": "Bay/INV_DESC_LURE",
+"id": "sos-item-fishing-hook",
+"label": "Fishing Hook",
+"sprite": "reelbug_lure",
+"text": "Bay/INV_NAME_LURE"
+},
+{
+"act": 0,
+"check": {
+"kind": "collectable",
+"name": "Bay Tavern Lookout Keepsake"
+},
+"id": "sos-item-bay-tavern-lookout-keepsake",
+"label": "Bay Tavern Lookout Keepsake",
+"sprite": "Hornet_Extractor_Pins",
+"text": null
+},
+{
+"act": 0,
+"check": {
+"kind": "collectable",
+"name": "Bay Island Lab Key"
+},
+"desc": "Bay/INV_DESC_BAY_LAB_KEY",
+"id": "sos-item-bay-island-lab-key",
+"label": "Bay Island Lab Key",
+"scene": "Bay_Island_Lab",
+"spot": [
+0.615,
+0.22
+],
+"sprite": "Bay_Lab_Key",
+"text": "Bay/INV_NAME_BAY_LAB_KEY"
+},
+{
+"act": 0,
+"check": {
+"checks": [
+{
+"kind": "collectable",
+"name": "Giant Gull Remains"
+},
+{
+"keys": [
+"collectedGiantGullRemains"
+],
+"kind": "flag"
+}
+],
+"kind": "any"
+},
+"desc": "Bay/INV_DESC_GIANT_GULL_REMAINS",
+"id": "sos-item-giant-gull-remains",
+"label": "Giant Gull Remains",
+"scene": "Bay_Island_Pillars",
+"spot": [
+0.276,
+0.796
+],
+"sprite": "Bay_Groll_Plume",
+"text": "Bay/INV_NAME_GIANT_GULL_REMAINS"
+},
+{
+"act": 0,
+"check": {
+"checks": [
+{
+"kind": "collectable",
+"name": "Fort Cell Key"
+},
+{
+"keys": [
+"collectedFortCellKey"
+],
+"kind": "flag"
+}
+],
+"kind": "any"
+},
+"desc": "Bay/INV_DESC_FORT_CELL_KEY",
+"id": "sos-item-fort-cell-key",
+"label": "Fort Cell Key",
+"scene": "Bay_Island_Test",
+"spot": [
+0.688,
+0.056
+],
+"sprite": "I_fort_cell_key",
+"text": "Bay/INV_NAME_FORT_CELL_KEY"
+},
+{
+"act": 0,
+"check": {
+"checks": [
+{
+"kind": "collectable",
+"name": "Bay Wayfinder Stone"
+},
+{
+"keys": [
+"collectedPirateLodestone"
+],
+"kind": "flag"
+}
+],
+"kind": "any"
+},
+"desc": "Bay/INV_DESC_BAY_WAYSTONE",
+"id": "sos-item-bay-wayfinder-stone",
+"label": "Bay Wayfinder Stone",
+"scene": "Bay_Cave_11",
+"spot": [
+0.897,
+0.74
+],
+"sprite": "Lodestone_kelptype",
+"text": "Bay/INV_NAME_BAY_WAYSTONE"
+},
+{
+"act": 0,
+"check": {
+"kind": "collectable",
+"name": "Bay Lightning Shield"
+},
+"desc": "Bay/INV_DESC_LIGHTNING_ROD",
+"id": "sos-item-bay-lightning-shield",
+"label": "Bay Lightning Shield",
+"sprite": "Bay_lightning_rod",
+"text": "Bay/INV_NAME_LIGHTNING_ROD"
+},
+{
+"act": 0,
+"check": {
+"kind": "collectable",
+"name": "Mansion Bedroom Key"
+},
+"desc": "Bay/INV_DESC_MANSION_BEDROOM_KEY",
+"id": "sos-item-mansion-bedroom-key",
+"label": "Mansion Bedroom Key",
+"sprite": "Bay_Mansion_Key",
+"text": "Bay/INV_NAME_MANSION_BEDROOM_KEY"
+},
+{
+"act": 0,
+"check": {
+"kind": "collectable",
+"name": "Hornet House Flag"
+},
+"desc": "Bay/INV_DESC_HORNETFLAG",
+"id": "sos-item-hornet-house-flag",
+"label": "Hornet House Flag",
+"sprite": "inventory_hornet_flag",
+"text": "Bay/INV_NAME_HORNETFLAG"
+}
+],
+"optional": false,
+"title": {
+"en": "Items",
+"fr": "Objets"
+}
+},
+{
+"group": "dlc",
+"id": "sosPlaces",
+"items": [
+{
+"act": 0,
+"check": {
+"keys": [
+"visitedBayTown"
+],
+"kind": "flag"
+},
+"id": "sos-place-bay_location_town",
+"label": "Pharloom Bay",
+"text": "Bay/BAY_LOCATION_TOWN"
+},
+{
+"act": 0,
+"check": {
+"keys": [
+"visitedBayTwins"
+],
+"kind": "flag"
+},
+"id": "sos-place-bay_location_twins",
+"label": "Twin Isles",
+"text": "Bay/BAY_LOCATION_TWINS"
+},
+{
+"act": 0,
+"check": {
+"keys": [
+"visitedBayClam"
+],
+"kind": "flag"
+},
+"id": "sos-place-bay_location_clam",
+"label": "Clambite Cove",
+"text": "Bay/BAY_LOCATION_CLAM"
+},
+{
+"act": 0,
+"check": {
+"keys": [
+"visitedBayTavern"
+],
+"kind": "flag"
+},
+"id": "sos-place-bay_location_tavern",
+"label": "The Salty Shell",
+"text": "Bay/BAY_LOCATION_TAVERN"
+},
+{
+"act": 0,
+"check": {
+"keys": [
+"DiscoveredLocation_Reef",
+"visitedBayReef"
+],
+"kind": "flag"
+},
+"id": "sos-place-bay_location_reef",
+"label": "Sharpshoal Reef",
+"text": "Bay/BAY_LOCATION_REEF"
+},
+{
+"act": 0,
+"check": {
+"keys": [
+"DiscoveredLocation_Raft"
+],
+"kind": "flag"
+},
+"id": "sos-place-bay_location_raft",
+"label": "Reelers’ Raft",
+"text": "Bay/BAY_LOCATION_RAFT"
+},
+{
+"act": 0,
+"check": {
+"keys": [
+"DiscoveredLocation_Fort",
+"visitedBayFort"
+],
+"kind": "flag"
+},
+"id": "sos-place-bay_location_fort",
+"label": "Scourer’s Fort",
+"text": "Bay/BAY_LOCATION_FORT"
+},
+{
+"act": 0,
+"check": {
+"keys": [
+"DiscoveredLocation_Blue",
+"visitedBayBlueIsland"
+],
+"kind": "flag"
+},
+"id": "sos-place-bay_location_blueisland",
+"label": "Gamorga",
+"text": "Bay/BAY_LOCATION_BLUEISLAND"
+},
+{
+"act": 0,
+"check": {
+"keys": [
+"DiscoveredLocation_Mansion",
+"visitedBayMansion"
+],
+"kind": "flag"
+},
+"id": "sos-place-bay_location_mansion",
+"label": "Saltbreak Manor",
+"text": "Bay/BAY_LOCATION_MANSION"
+},
+{
+"act": 0,
+"check": {
+"keys": [
+"DiscoveredLocation_Pillars",
+"visitedBayPillar"
+],
+"kind": "flag"
+},
+"id": "sos-place-bay_location_pillars",
+"label": "The Pillars",
+"text": "Bay/BAY_LOCATION_PILLARS"
+},
+{
+"act": 0,
+"check": {
+"keys": [
+"DiscoveredLocation_DeepCave"
+],
+"kind": "flag"
+},
+"id": "sos-place-bay_location_deepcave",
+"label": "Drowned Depths",
+"text": "Bay/BAY_LOCATION_DEEPCAVE"
+},
+{
+"act": 0,
+"check": {
+"keys": [
+"DiscoveredLocation_Armada"
+],
+"kind": "flag"
+},
+"id": "sos-place-bay_location_armada",
+"label": "Hatchery Rock",
+"text": "Bay/BAY_LOCATION_ARMADA"
+}
+],
+"optional": false,
+"title": {
+"en": "Places",
+"fr": "Lieux"
+}
+},
+{
+"group": "dlc",
+"id": "sosBenches",
+"items": [
+{
+"act": 0,
+"check": {
+"kind": "scene",
+"scene": "Bay_01"
+},
+"id": "sos-bench-bay_01-1",
+"label": "Bench: Bay_01",
+"scene": "Bay_01",
+"sprite": "pin_bench"
+},
+{
+"act": 0,
+"check": {
+"kind": "scene",
+"scene": "Bay_Cave_07"
+},
+"id": "sos-bench-bay_cave_07-1",
+"label": "Bench: Bay_Cave_07",
+"scene": "Bay_Cave_07",
+"sprite": "pin_bench"
+},
+{
+"act": 0,
+"check": {
+"kind": "scene",
+"scene": "Bay_Cave_11"
+},
+"id": "sos-bench-bay_cave_11-1",
+"label": "Bench: Bay_Cave_11",
+"scene": "Bay_Cave_11",
+"sprite": "pin_bench"
+},
+{
+"act": 0,
+"check": {
+"kind": "scene",
+"scene": "Bay_Cave_Sub"
+},
+"id": "sos-bench-bay_cave_sub-1",
+"label": "Bench: Bay_Cave_Sub",
+"scene": "Bay_Cave_Sub",
+"sprite": "pin_bench"
+},
+{
+"act": 0,
+"check": {
+"kind": "scene",
+"scene": "Bay_Fort_01"
+},
+"id": "sos-bench-bay_fort_01-1",
+"label": "Bench: Bay_Fort_01",
+"scene": "Bay_Fort_01",
+"sprite": "pin_bench"
+},
+{
+"act": 0,
+"check": {
+"kind": "scene",
+"scene": "Bay_Fort_01b"
+},
+"id": "sos-bench-bay_fort_01b-1",
+"label": "Bench: Bay_Fort_01b",
+"scene": "Bay_Fort_01b",
+"sprite": "pin_bench"
+},
+{
+"act": 0,
+"check": {
+"kind": "scene",
+"scene": "Bay_Fort_12"
+},
+"id": "sos-bench-bay_fort_12-1",
+"label": "Bench: Bay_Fort_12",
+"scene": "Bay_Fort_12",
+"sprite": "pin_bench"
+},
+{
+"act": 0,
+"check": {
+"kind": "scene",
+"scene": "Bay_Fort_14"
+},
+"id": "sos-bench-bay_fort_14-1",
+"label": "Bench: Bay_Fort_14",
+"scene": "Bay_Fort_14",
+"sprite": "pin_bench"
+},
+{
+"act": 0,
+"check": {
+"kind": "scene",
+"scene": "Bay_House"
+},
+"id": "sos-bench-bay_house-1",
+"label": "Bench: Bay_House",
+"scene": "Bay_House",
+"sprite": "pin_bench"
+},
+{
+"act": 0,
+"check": {
+"kind": "scene",
+"scene": "Bay_Island"
+},
+"id": "sos-bench-bay_island-1",
+"label": "Bench: Bay_Island",
+"scene": "Bay_Island",
+"sprite": "pin_bench"
+},
+{
+"act": 0,
+"check": {
+"kind": "scene",
+"scene": "Bay_Island_Basement"
+},
+"id": "sos-bench-bay_island_basement-1",
+"label": "Bench: Bay_Island_Basement",
+"scene": "Bay_Island_Basement",
+"sprite": "pin_bench"
+},
+{
+"act": 0,
+"check": {
+"kind": "scene",
+"scene": "Bay_Island_Clam"
+},
+"id": "sos-bench-bay_island_clam-1",
+"label": "Bench: Bay_Island_Clam",
+"scene": "Bay_Island_Clam",
+"sprite": "pin_bench"
+},
+{
+"act": 0,
+"check": {
+"kind": "scene",
+"scene": "Bay_Island_Pillars"
+},
+"id": "sos-bench-bay_island_pillars-1",
+"label": "Bench: Bay_Island_Pillars",
+"scene": "Bay_Island_Pillars",
+"sprite": "pin_bench"
+},
+{
+"act": 0,
+"check": {
+"kind": "scene",
+"scene": "Bay_Island_Tavern"
+},
+"id": "sos-bench-bay_island_tavern-1",
+"label": "Bench: Bay_Island_Tavern",
+"scene": "Bay_Island_Tavern",
+"sprite": "pin_bench"
+},
+{
+"act": 0,
+"check": {
+"kind": "scene",
+"scene": "Bay_Island_Tavern_Interior"
+},
+"id": "sos-bench-bay_island_tavern_interior-1",
+"label": "Bench: Bay_Island_Tavern_Interior",
+"scene": "Bay_Island_Tavern_Interior",
+"sprite": "pin_bench"
+},
+{
+"act": 0,
+"check": {
+"kind": "scene",
+"scene": "Bay_Island_Test"
+},
+"id": "sos-bench-bay_island_test-1",
+"label": "Bench: Bay_Island_Test",
+"scene": "Bay_Island_Test",
+"sprite": "pin_bench"
+},
+{
+"act": 0,
+"check": {
+"kind": "scene",
+"scene": "Bay_Island_Twins"
+},
+"id": "sos-bench-bay_island_twins-1",
+"label": "Bench: Bay_Island_Twins",
+"scene": "Bay_Island_Twins",
+"sprite": "pin_bench"
+},
+{
+"act": 0,
+"check": {
+"kind": "scene",
+"scene": "Bay_Mansion"
+},
+"id": "sos-bench-bay_mansion-1",
+"label": "Bench: Bay_Mansion",
+"scene": "Bay_Mansion",
+"sprite": "pin_bench"
+},
+{
+"act": 0,
+"check": {
+"kind": "scene",
+"scene": "Bay_Mansion_Interior_top"
+},
+"id": "sos-bench-bay_mansion_interior_top-1",
+"label": "Bench: Bay_Mansion_Interior_top",
+"scene": "Bay_Mansion_Interior_top",
+"sprite": "pin_bench"
+},
+{
+"act": 0,
+"check": {
+"kind": "scene",
+"scene": "Bay_Open_Sea"
+},
+"id": "sos-bench-bay_open_sea-1",
+"label": "Bench: Bay_Open_Sea",
+"scene": "Bay_Open_Sea",
+"sprite": "pin_bench"
+},
+{
+"act": 0,
+"check": {
+"kind": "scene",
+"scene": "Bay_Raft"
+},
+"id": "sos-bench-bay_raft-1",
+"label": "Bench: Bay_Raft",
+"scene": "Bay_Raft",
+"sprite": "pin_bench"
+},
+{
+"act": 0,
+"check": {
+"kind": "scene",
+"scene": "Bay_Ship_01"
+},
+"id": "sos-bench-bay_ship_01-1",
+"label": "Bench: Bay_Ship_01",
+"scene": "Bay_Ship_01",
+"sprite": "pin_bench"
+},
+{
+"act": 0,
+"check": {
+"kind": "scene",
+"scene": "Bay_Ship_09"
+},
+"id": "sos-bench-bay_ship_09-1",
+"label": "Bench: Bay_Ship_09",
+"scene": "Bay_Ship_09",
+"sprite": "pin_bench"
+},
+{
+"act": 0,
+"check": {
+"kind": "scene",
+"scene": "Bay_Submersible"
+},
+"id": "sos-bench-bay_submersible-1",
+"label": "Bench: Bay_Submersible",
+"scene": "Bay_Submersible",
+"sprite": "pin_bench"
+},
+{
+"act": 0,
+"check": {
+"kind": "scene",
+"scene": "Bay_Treasure_Island"
+},
+"id": "sos-bench-bay_treasure_island-1",
+"label": "Bench: Bay_Treasure_Island",
+"scene": "Bay_Treasure_Island",
+"sprite": "pin_bench"
+}
+],
+"optional": false,
+"title": {
+"en": "Benches",
+"fr": "Bancs"
+}
+},
+{
+"group": "dlc",
+"id": "sosWalls",
+"items": [
+{
+"act": 0,
+"check": {
+"id": "Breakable Wall",
+"kind": "sceneFlag",
+"scene": "Bay_02"
+},
+"id": "sos-walls-bay_02-breakable-wall",
+"label": "Breakable Wall",
+"scene": "Bay_02",
+"spot": [
+0.016,
+0.447
+]
+},
+{
+"act": 0,
+"check": {
+"id": "BayReturnOnewayWall",
+"kind": "sceneFlag",
+"scene": "Bay_04"
+},
+"id": "sos-walls-bay_04-bayreturnonewaywall",
+"label": "BayReturnOnewayWall",
+"scene": "Bay_04",
+"spot": [
+0.018,
+0.46
+]
+},
+{
+"act": 0,
+"check": {
+"id": "Breakable Wall",
+"kind": "sceneFlag",
+"scene": "Bay_05"
+},
+"id": "sos-walls-bay_05-breakable-wall",
+"label": "Breakable Wall",
+"scene": "Bay_05",
+"spot": [
+0.502,
+0.202
+]
+},
+{
+"act": 0,
+"check": {
+"id": "Breakable Wall (2)",
+"kind": "sceneFlag",
+"scene": "Bay_05"
+},
+"id": "sos-walls-bay_05-breakable-wall-(2)",
+"label": "Breakable Wall (2)",
+"scene": "Bay_05",
+"spot": [
+0.399,
+0.101
+]
+},
+{
+"act": 0,
+"check": {
+"id": "Breakable Wall (1)",
+"kind": "sceneFlag",
+"scene": "Bay_05"
+},
+"id": "sos-walls-bay_05-breakable-wall-(1)",
+"label": "Breakable Wall (1)",
+"scene": "Bay_05",
+"spot": [
+0.469,
+0.103
+]
+},
+{
+"act": 0,
+"check": {
+"id": "Crust Wall Clam Tall (1)",
+"kind": "sceneFlag",
+"scene": "Bay_Cave_05"
+},
+"id": "sos-walls-bay_cave_05-crust-wall-clam-tall-(1)",
+"label": "Crust Wall Clam Tall (1)",
+"scene": "Bay_Cave_05",
+"spot": [
+0.44,
+0.885
+]
+},
+{
+"act": 0,
+"check": {
+"id": "Crust Wall Clam Tall",
+"kind": "sceneFlag",
+"scene": "Bay_Cave_05"
+},
+"id": "sos-walls-bay_cave_05-crust-wall-clam-tall",
+"label": "Crust Wall Clam Tall",
+"scene": "Bay_Cave_05",
+"spot": [
+0.342,
+0.832
+]
+},
+{
+"act": 0,
+"check": {
+"id": "Crust Wall Clam Tall (2)",
+"kind": "sceneFlag",
+"scene": "Bay_Cave_05"
+},
+"id": "sos-walls-bay_cave_05-crust-wall-clam-tall-(2)",
+"label": "Crust Wall Clam Tall (2)",
+"scene": "Bay_Cave_05",
+"spot": [
+0.545,
+0.635
+]
+},
+{
+"act": 0,
+"check": {
+"id": "Crust Wall Clam Mid (2)",
+"kind": "sceneFlag",
+"scene": "Bay_Cave_05"
+},
+"id": "sos-walls-bay_cave_05-crust-wall-clam-mid-(2)",
+"label": "Crust Wall Clam Mid (2)",
+"scene": "Bay_Cave_05",
+"spot": [
+0.608,
+0.759
+]
+},
+{
+"act": 0,
+"check": {
+"id": "Crust Wall Clam Mid (1)",
+"kind": "sceneFlag",
+"scene": "Bay_Cave_05"
+},
+"id": "sos-walls-bay_cave_05-crust-wall-clam-mid-(1)",
+"label": "Crust Wall Clam Mid (1)",
+"scene": "Bay_Cave_05",
+"spot": [
+0.654,
+0.761
+]
+},
+{
+"act": 0,
+"check": {
+"id": "Crust Wall Clam Mid (3)",
+"kind": "sceneFlag",
+"scene": "Bay_Cave_05"
+},
+"id": "sos-walls-bay_cave_05-crust-wall-clam-mid-(3)",
+"label": "Crust Wall Clam Mid (3)",
+"scene": "Bay_Cave_05",
+"spot": [
+0.448,
+0.746
+]
+},
+{
+"act": 0,
+"check": {
+"id": "Crust Wall Clam Mid",
+"kind": "sceneFlag",
+"scene": "Bay_Cave_05"
+},
+"id": "sos-walls-bay_cave_05-crust-wall-clam-mid",
+"label": "Crust Wall Clam Mid",
+"scene": "Bay_Cave_05",
+"spot": [
+0.499,
+0.89
+]
+},
+{
+"act": 0,
+"check": {
+"id": "Breakable Wall",
+"kind": "sceneFlag",
+"scene": "Bay_Cave_05"
+},
+"id": "sos-walls-bay_cave_05-breakable-wall",
+"label": "Breakable Wall",
+"scene": "Bay_Cave_05",
+"spot": [
+0.708,
+0.353
+]
+},
+{
+"act": 0,
+"check": {
+"id": "BayCave05BreakWall",
+"kind": "sceneFlag",
+"scene": "Bay_Cave_05"
+},
+"id": "sos-walls-bay_cave_05-baycave05breakwall",
+"label": "BayCave05BreakWall",
+"scene": "Bay_Cave_05",
+"spot": [
+0.03,
+0.711
+]
+},
+{
+"act": 0,
+"check": {
+"id": "BayCave05BreakWall",
+"kind": "sceneFlag",
+"scene": "Bay_Cave_06"
+},
+"id": "sos-walls-bay_cave_06-baycave05breakwall",
+"label": "BayCave05BreakWall",
+"scene": "Bay_Cave_06",
+"spot": [
+0.788,
+0.728
+]
+},
+{
+"act": 0,
+"check": {
+"id": "Breakable Wall",
+"kind": "sceneFlag",
+"scene": "Bay_Cave_11"
+},
+"id": "sos-walls-bay_cave_11-breakable-wall",
+"label": "Breakable Wall",
+"scene": "Bay_Cave_11",
+"spot": [
+0.306,
+0.2
+]
+},
+{
+"act": 0,
+"check": {
+"id": "Breakable Wall",
+"kind": "sceneFlag",
+"scene": "Bay_Cave_12"
+},
+"id": "sos-walls-bay_cave_12-breakable-wall",
+"label": "Breakable Wall",
+"scene": "Bay_Cave_12",
+"spot": [
+0.062,
+0.09
+]
+},
+{
+"act": 0,
+"check": {
+"id": "FortStoreroomBreakWall",
+"kind": "sceneFlag",
+"scene": "Bay_Fort_03"
+},
+"id": "sos-walls-bay_fort_03-fortstoreroombreakwall",
+"label": "FortStoreroomBreakWall",
+"scene": "Bay_Fort_03",
+"spot": [
+0.861,
+0.534
+]
+},
+{
+"act": 0,
+"check": {
+"id": "Breakable Wall",
+"kind": "sceneFlag",
+"scene": "Bay_Fort_06"
+},
+"id": "sos-walls-bay_fort_06-breakable-wall",
+"label": "Breakable Wall",
+"scene": "Bay_Fort_06",
+"spot": [
+0.823,
+0.033
+]
+},
+{
+"act": 0,
+"check": {
+"id": "Breakable Wall",
+"kind": "sceneFlag",
+"scene": "Bay_Fort_07"
+},
+"id": "sos-walls-bay_fort_07-breakable-wall",
+"label": "Breakable Wall",
+"scene": "Bay_Fort_07",
+"spot": [
+0.187,
+0.185
+]
+},
+{
+"act": 0,
+"check": {
+"id": "One Way Wall",
+"kind": "sceneFlag",
+"scene": "Bay_Fort_08"
+},
+"id": "sos-walls-bay_fort_08-one-way-wall",
+"label": "One Way Wall",
+"scene": "Bay_Fort_08",
+"spot": [
+0.649,
+0.549
+]
+},
+{
+"act": 0,
+"check": {
+"id": "Breakable Wall",
+"kind": "sceneFlag",
+"scene": "Bay_Island_Basement"
+},
+"id": "sos-walls-bay_island_basement-breakable-wall",
+"label": "Breakable Wall",
+"scene": "Bay_Island_Basement",
+"spot": [
+0.959,
+0.485
+]
+},
+{
+"act": 0,
+"check": {
+"id": "Crust Wall Clam Tall",
+"kind": "sceneFlag",
+"scene": "Bay_Island_Clam"
+},
+"id": "sos-walls-bay_island_clam-crust-wall-clam-tall",
+"label": "Crust Wall Clam Tall",
+"scene": "Bay_Island_Clam",
+"spot": [
+0.561,
+0.303
+]
+},
+{
+"act": 0,
+"check": {
+"id": "Crust Wall Clam Tall (4)",
+"kind": "sceneFlag",
+"scene": "Bay_Island_Clam"
+},
+"id": "sos-walls-bay_island_clam-crust-wall-clam-tall-(4)",
+"label": "Crust Wall Clam Tall (4)",
+"scene": "Bay_Island_Clam",
+"spot": [
+0.649,
+0.044
+]
+},
+{
+"act": 0,
+"check": {
+"id": "Crust Wall Clam Tall (2)",
+"kind": "sceneFlag",
+"scene": "Bay_Island_Clam"
+},
+"id": "sos-walls-bay_island_clam-crust-wall-clam-tall-(2)",
+"label": "Crust Wall Clam Tall (2)",
+"scene": "Bay_Island_Clam",
+"spot": [
+0.634,
+0.516
+]
+},
+{
+"act": 0,
+"check": {
+"id": "Crust Wall Clam Tall (1)",
+"kind": "sceneFlag",
+"scene": "Bay_Island_Clam"
+},
+"id": "sos-walls-bay_island_clam-crust-wall-clam-tall-(1)",
+"label": "Crust Wall Clam Tall (1)",
+"scene": "Bay_Island_Clam",
+"spot": [
+0.547,
+0.301
+]
+},
+{
+"act": 0,
+"check": {
+"id": "Crust Wall Clam Tall (3)",
+"kind": "sceneFlag",
+"scene": "Bay_Island_Clam"
+},
+"id": "sos-walls-bay_island_clam-crust-wall-clam-tall-(3)",
+"label": "Crust Wall Clam Tall (3)",
+"scene": "Bay_Island_Clam",
+"spot": [
+0.649,
+0.513
+]
+},
+{
+"act": 0,
+"check": {
+"id": "Crust Wall Clam Tall (5)",
+"kind": "sceneFlag",
+"scene": "Bay_Island_Clam"
+},
+"id": "sos-walls-bay_island_clam-crust-wall-clam-tall-(5)",
+"label": "Crust Wall Clam Tall (5)",
+"scene": "Bay_Island_Clam",
+"spot": [
+0.7,
+0.103
+]
+},
+{
+"act": 0,
+"check": {
+"id": "Crust Wall Clam Mid",
+"kind": "sceneFlag",
+"scene": "Bay_Island_Clam"
+},
+"id": "sos-walls-bay_island_clam-crust-wall-clam-mid",
+"label": "Crust Wall Clam Mid",
+"scene": "Bay_Island_Clam",
+"spot": [
+0.581,
+0.153
+]
+},
+{
+"act": 0,
+"check": {
+"id": "Crust Wall Clam Mid (1)",
+"kind": "sceneFlag",
+"scene": "Bay_Island_Clam"
+},
+"id": "sos-walls-bay_island_clam-crust-wall-clam-mid-(1)",
+"label": "Crust Wall Clam Mid (1)",
+"scene": "Bay_Island_Clam",
+"spot": [
+0.577,
+0.152
+]
+},
+{
+"act": 0,
+"check": {
+"id": "Breakable Wall",
+"kind": "sceneFlag",
+"scene": "Bay_Island_Twins"
+},
+"id": "sos-walls-bay_island_twins-breakable-wall",
+"label": "Breakable Wall",
+"scene": "Bay_Island_Twins",
+"spot": [
+0.347,
+0.177
+]
+},
+{
+"act": 0,
+"check": {
+"id": "One Way Wall",
+"kind": "sceneFlag",
+"scene": "Bay_Mansion"
+},
+"id": "sos-walls-bay_mansion-one-way-wall",
+"label": "One Way Wall",
+"scene": "Bay_Mansion",
+"spot": [
+0.651,
+0.181
+]
+},
+{
+"act": 0,
+"check": {
+"id": "ReelbugRoomOneWay",
+"kind": "sceneFlag",
+"scene": "Bay_Mansion"
+},
+"id": "sos-walls-bay_mansion-reelbugroomoneway",
+"label": "ReelbugRoomOneWay",
+"scene": "Bay_Mansion",
+"spot": [
+0.542,
+0.283
+]
+},
+{
+"act": 0,
+"check": {
+"id": "ReelbugRoomOneWay",
+"kind": "sceneFlag",
+"scene": "Bay_Mansion_Interior"
+},
+"id": "sos-walls-bay_mansion_interior-reelbugroomoneway",
+"label": "ReelbugRoomOneWay",
+"scene": "Bay_Mansion_Interior",
+"spot": [
+0.804,
+0.643
+]
+},
+{
+"act": 0,
+"check": {
+"id": "Breakable Wall",
+"kind": "sceneFlag",
+"scene": "Bay_Mansion_Interior"
+},
+"id": "sos-walls-bay_mansion_interior-breakable-wall",
+"label": "Breakable Wall",
+"scene": "Bay_Mansion_Interior",
+"spot": [
+0.929,
+0.209
+]
+},
+{
+"act": 0,
+"check": {
+"id": "One Way Wall (3)",
+"kind": "sceneFlag",
+"scene": "Bay_Ship_01"
+},
+"id": "sos-walls-bay_ship_01-one-way-wall-(3)",
+"label": "One Way Wall (3)",
+"scene": "Bay_Ship_01",
+"spot": [
+0.846,
+0.823
+]
+},
+{
+"act": 0,
+"check": {
+"id": "One Way Wall (1)",
+"kind": "sceneFlag",
+"scene": "Bay_Ship_02"
+},
+"id": "sos-walls-bay_ship_02-one-way-wall-(1)",
+"label": "One Way Wall (1)",
+"scene": "Bay_Ship_02",
+"spot": [
+0.767,
+0.624
+]
+},
+{
+"act": 0,
+"check": {
+"id": "One Way Wall (2)",
+"kind": "sceneFlag",
+"scene": "Bay_Ship_05"
+},
+"id": "sos-walls-bay_ship_05-one-way-wall-(2)",
+"label": "One Way Wall (2)",
+"scene": "Bay_Ship_05",
+"spot": [
+0.836,
+0.76
+]
+},
+{
+"act": 0,
+"check": {
+"id": "One Way Wall (4)",
+"kind": "sceneFlag",
+"scene": "Bay_Ship_08"
+},
+"id": "sos-walls-bay_ship_08-one-way-wall-(4)",
+"label": "One Way Wall (4)",
+"scene": "Bay_Ship_08",
+"spot": [
+0.414,
+0.742
+]
+},
+{
+"act": 0,
+"check": {
+"id": "One Way Wall (1)",
+"kind": "sceneFlag",
+"scene": "Bay_Ship_08"
+},
+"id": "sos-walls-bay_ship_08-one-way-wall-(1)",
+"label": "One Way Wall (1)",
+"scene": "Bay_Ship_08",
+"spot": [
+0.99,
+0.766
+]
+},
+{
+"act": 0,
+"check": {
+"id": "Breakable Wall A",
+"kind": "sceneFlag",
+"scene": "Bay_Ship_08"
+},
+"id": "sos-walls-bay_ship_08-breakable-wall-a",
+"label": "Breakable Wall A",
+"scene": "Bay_Ship_08",
+"spot": [
+0.275,
+0.852
+]
+},
+{
+"act": 0,
+"check": {
+"id": "Breakable Wall B",
+"kind": "sceneFlag",
+"scene": "Bay_Ship_08"
+},
+"id": "sos-walls-bay_ship_08-breakable-wall-b",
+"label": "Breakable Wall B",
+"scene": "Bay_Ship_08",
+"spot": [
+0.708,
+0.659
+]
+}
+],
+"optional": true,
+"title": {
+"en": "Breakable walls",
+"fr": "Murs cassables"
+}
+},
+{
+"group": "dlc",
+"id": "sosArenas",
+"items": [
+{
+"act": 0,
+"check": {
+"id": "Battle Scene",
+"kind": "sceneFlag",
+"scene": "Bay_Cave_11"
+},
+"id": "sos-arenas-bay_cave_11-battle-scene",
+"label": "Battle Scene",
+"scene": "Bay_Cave_11",
+"spot": [
+0.0,
+0.0
+]
+},
+{
+"act": 0,
+"check": {
+"id": "Battle Scene",
+"kind": "sceneFlag",
+"scene": "Bay_Fort_04"
+},
+"id": "sos-arenas-bay_fort_04-battle-scene",
+"label": "Battle Scene",
+"scene": "Bay_Fort_04",
+"spot": [
+0.0,
+0.0
+]
+},
+{
+"act": 0,
+"check": {
+"id": "Battle Scene",
+"kind": "sceneFlag",
+"scene": "Bay_Fort_08"
+},
+"id": "sos-arenas-bay_fort_08-battle-scene",
+"label": "Battle Scene",
+"scene": "Bay_Fort_08",
+"spot": [
+0.0,
+0.0
+]
+},
+{
+"act": 0,
+"check": {
+"id": "Battle Scene",
+"kind": "sceneFlag",
+"scene": "Bay_Island_Test"
+},
+"id": "sos-arenas-bay_island_test-battle-scene",
+"label": "Battle Scene",
+"scene": "Bay_Island_Test",
+"spot": [
+0.0,
+0.0
+]
+},
+{
+"act": 0,
+"check": {
+"id": "Battle Scene",
+"kind": "sceneFlag",
+"scene": "Bay_Raft"
+},
+"id": "sos-arenas-bay_raft-battle-scene",
+"label": "Battle Scene",
+"scene": "Bay_Raft",
+"spot": [
+0.0,
+0.0
+]
+},
+{
+"act": 0,
+"check": {
+"id": "Battle Scene",
+"kind": "sceneFlag",
+"scene": "Bay_Ship_06"
+},
+"id": "sos-arenas-bay_ship_06-battle-scene",
+"label": "Battle Scene",
+"scene": "Bay_Ship_06",
+"spot": [
+0.0,
+0.0
+]
+},
+{
+"act": 0,
+"check": {
+"id": "Battle Scene",
+"kind": "sceneFlag",
+"scene": "Bay_Ship_08"
+},
+"id": "sos-arenas-bay_ship_08-battle-scene",
+"label": "Battle Scene",
+"scene": "Bay_Ship_08",
+"spot": [
+0.0,
+0.0
+]
+}
+],
+"optional": false,
+"title": {
+"en": "Arenas",
+"fr": "Arènes"
+}
+},
+{
+"group": "dlc",
+"id": "sosLevers",
+"items": [
+{
+"act": 0,
+"check": {
+"id": "Bay Pirate Lever",
+"kind": "sceneFlag",
+"scene": "Bay_Cave_Sub"
+},
+"id": "sos-levers-bay_cave_sub-bay-pirate-lever",
+"label": "Bay Pirate Lever",
+"scene": "Bay_Cave_Sub",
+"spot": [
+0.34,
+0.823
+]
+},
+{
+"act": 0,
+"check": {
+"id": "Bay Pirate Lever (1)",
+"kind": "sceneFlag",
+"scene": "Bay_Cave_Sub"
+},
+"id": "sos-levers-bay_cave_sub-bay-pirate-lever-(1)",
+"label": "Bay Pirate Lever (1)",
+"scene": "Bay_Cave_Sub",
+"spot": [
+0.326,
+0.492
+]
+},
+{
+"act": 0,
+"check": {
+"id": "Bay Pirate Lever",
+"kind": "sceneFlag",
+"scene": "Bay_Fort_06"
+},
+"id": "sos-levers-bay_fort_06-bay-pirate-lever",
+"label": "Bay Pirate Lever",
+"scene": "Bay_Fort_06",
+"spot": [
+0.807,
+0.112
+]
+},
+{
+"act": 0,
+"check": {
+"id": "Bay Pirate Lever",
+"kind": "sceneFlag",
+"scene": "Bay_Fort_10"
+},
+"id": "sos-levers-bay_fort_10-bay-pirate-lever",
+"label": "Bay Pirate Lever",
+"scene": "Bay_Fort_10",
+"spot": [
+0.144,
+0.779
+]
+},
+{
+"act": 0,
+"check": {
+"id": "cog_lever_1",
+"kind": "sceneFlag",
+"scene": "Bay_Island"
+},
+"id": "sos-levers-bay_island-cog_lever_1",
+"label": "cog_lever_1",
+"scene": "Bay_Island",
+"spot": [
+0.56,
+0.345
+]
+},
+{
+"act": 0,
+"check": {
+"id": "cog_lever_2",
+"kind": "sceneFlag",
+"scene": "Bay_Island"
+},
+"id": "sos-levers-bay_island-cog_lever_2",
+"label": "cog_lever_2",
+"scene": "Bay_Island",
+"spot": [
+0.786,
+0.094
+]
+},
+{
+"act": 0,
+"check": {
+"id": "cog_lever_3",
+"kind": "sceneFlag",
+"scene": "Bay_Island"
+},
+"id": "sos-levers-bay_island-cog_lever_3",
+"label": "cog_lever_3",
+"scene": "Bay_Island",
+"spot": [
+0.413,
+0.447
+]
+}
+],
+"optional": true,
+"title": {
+"en": "Levers",
+"fr": "Leviers"
+}
+},
+{
+"group": "dlc",
+"id": "sosCocoons",
+"items": [
+{
+"act": 0,
+"check": {
+"id": "Silk Grub Large Cocoon",
+"kind": "sceneFlag",
+"scene": "Bay_Fort_04"
+},
+"id": "sos-cocoons-bay_fort_04-silk-grub-large-cocoon",
+"label": "Silk Grub Large Cocoon",
+"scene": "Bay_Fort_04",
+"spot": [
+0.954,
+0.615
+]
+},
+{
+"act": 0,
+"check": {
+"id": "Silk Grub Small Cocoon 1",
+"kind": "sceneFlag",
+"scene": "Bay_Fort_04"
+},
+"id": "sos-cocoons-bay_fort_04-silk-grub-small-cocoon-1",
+"label": "Silk Grub Small Cocoon 1",
+"scene": "Bay_Fort_04",
+"spot": [
+0.945,
+0.739
+]
+},
+{
+"act": 0,
+"check": {
+"id": "Silk Grub Small Cocoon 1 (1)",
+"kind": "sceneFlag",
+"scene": "Bay_Fort_04"
+},
+"id": "sos-cocoons-bay_fort_04-silk-grub-small-cocoon-1-(1)",
+"label": "Silk Grub Small Cocoon 1 (1)",
+"scene": "Bay_Fort_04",
+"spot": [
+0.932,
+0.722
+]
+}
+],
+"optional": false,
+"title": {
+"en": "Silk grub cocoons",
+"fr": "Cocons de larves de soie"
+}
+},
+{
+"group": "dlc",
+"id": "sosChests",
+"items": [
+{
+"act": 0,
+"check": {
+"id": "Bay Chest",
+"kind": "sceneFlag",
+"scene": "Bay_Fort_14"
+},
+"id": "sos-chests-bay_fort_14-bay-chest",
+"label": "Bay Chest",
+"scene": "Bay_Fort_14",
+"spot": [
+0.148,
+0.334
+]
+},
+{
+"act": 0,
+"check": {
+"id": "Bay Chest Variant",
+"kind": "sceneFlag",
+"scene": "Bay_Ship_02"
+},
+"id": "sos-chests-bay_ship_02-bay-chest-variant",
+"label": "Bay Chest Variant",
+"scene": "Bay_Ship_02",
+"spot": [
+0.799,
+0.477
+]
+}
+],
+"optional": false,
+"title": {
+"en": "Chests",
+"fr": "Coffres"
+}
+}
+],
+"source": "the installed game's data assets and scenes, read by tools/dlc.py",
+"wares": [
+{
+"flag": "HasBayTownMap",
+"geo": 80,
+"gives": "",
+"merchant": "Bay Shopkeeper Stock",
+"scene": "Bay_Shop",
+"sprite": "Barnacle_Shop_0001_map_bay",
+"text": "Bay/MAPPER_ITEM_MAP_BAYTOWN_NAME",
+"tool": false,
+"x": 0.46,
+"y": 0.284
+},
+{
+"flag": "HasBaySeaMap",
+"geo": 120,
+"gives": "",
+"merchant": "Bay Shopkeeper Stock",
+"scene": "Bay_Shop",
+"sprite": "Barnacle_Shop_0002_map_sea",
+"text": "Bay/MAPPER_ITEM_MAP_UNDERSEA_NAME",
+"tool": false,
+"x": 0.46,
+"y": 0.284
+},
+{
+"flag": "PurchasedBayTreasureTracker",
+"geo": 350,
+"gives": "Treasure Tracker",
+"merchant": "Bay Shopkeeper Stock",
+"scene": "Bay_Shop",
+"sprite": "T_treasuretracker_shop",
+"text": "Bay/TREASURE_TRACKER_NAME",
+"tool": true,
+"x": 0.46,
+"y": 0.284
+},
+{
+"flag": "PurchasedBayMemoryLocket",
+"geo": 320,
+"gives": "Crest Socket Unlocker",
+"merchant": "Bay Shopkeeper Stock",
+"scene": "Bay_Shop",
+"sprite": "Barnacle_Shop_0003_memory_locket",
+"text": "UI/INV_NAME_CREST_SOCKET",
+"tool": false,
+"x": 0.46,
+"y": 0.284
+},
+{
+"flag": "PurchasedBaySimpleKey",
+"geo": 660,
+"gives": "Simple Key",
+"merchant": "Bay Shopkeeper Stock",
+"scene": "Bay_Shop",
+"sprite": "Barnacle_Shop_0000_simple_key",
+"text": "UI/INV_NAME_TOKEN_FAITH",
+"tool": false,
+"x": 0.46,
+"y": 0.284
+},
+{
+"flag": "",
+"geo": 100,
+"gives": "Shard Pouch",
+"merchant": "Bay Shopkeeper Stock",
+"scene": "Bay_Shop",
+"sprite": "Barnacle_Shop_0003_shard_pouch",
+"text": "UI/INV_NAME_SHARD_POUCH",
+"tool": false,
+"x": 0.46,
+"y": 0.284
+},
+{
+"flag": "",
+"geo": 50,
+"gives": "Rosary_Set_Medium",
+"merchant": "Bay Shopkeeper Stock",
+"scene": "Bay_Shop",
+"sprite": "I_rosary_necklace_0000_3",
+"text": "UI/INV_NAME_COIN_SET_M",
+"tool": false,
+"x": 0.46,
+"y": 0.284
+}
+]
+}

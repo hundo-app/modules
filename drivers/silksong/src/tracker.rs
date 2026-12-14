@@ -20,6 +20,7 @@ pub struct Tracker {
     sections: Vec<SectionDef>,
     rooms: Vec<AreaDef>,
     /// The act of each entry of the 100 % list, by its id.
+    #[serde(default)]
     pub acts: HashMap<String, u8>,
     /// Where the tracker pins each entry of the 100 % list, by its id.
     #[serde(default)]
@@ -45,6 +46,7 @@ struct Title {
 struct Entry {
     id: String,
     label: String,
+    /// 0 for a content pack's, which no act holds.
     act: u8,
     check: Check,
     /// The game's name for it, `Sheet/KEY`.
@@ -67,6 +69,9 @@ struct Entry {
     number: Option<u32>,
     /// What tells it from the others of its kind: where it is, who sells it.
     suffix: Option<String>,
+    /// Its spot in its room, from the game's scene: fractions from the left
+    /// and from the bottom, negative when the scene does not say.
+    spot: Option<(f32, f32)>,
 }
 
 #[derive(Deserialize)]
@@ -97,6 +102,8 @@ enum Check {
     Tool { names: Vec<String> },
     Collectable { name: String },
     Quest { name: String },
+    /// A wish of several steps: begun with its first, done with its last.
+    QuestChain { names: Vec<String> },
     Journal { name: String, required: u32 },
     Relic { name: String },
     Materium { name: String },
@@ -109,6 +116,35 @@ pub fn load() -> Tracker {
 }
 
 impl Tracker {
+    /// Every room the list has, area by area.
+    pub fn rooms_scenes(&self) -> impl Iterator<Item = &str> {
+        self.rooms.iter().flat_map(|a| a.rooms.iter().map(|r| r.scene.as_str()))
+    }
+
+    /// The area of one of the list's rooms, by the map's id for it.
+    pub fn area_of_room(&self, scene: &str) -> Option<&str> {
+        self.rooms.iter().find(|a| a.rooms.iter().any(|r| r.scene.eq_ignore_ascii_case(scene))).map(|a| a.area.as_str())
+    }
+
+    /// A scene the list names, as the list spells it: borrowed from the list.
+    pub fn scene(&self, scene: &str) -> Option<&str> {
+        self.rooms_scenes().chain(self.sections.iter().flat_map(|s| &s.items).filter_map(|e| e.scene.as_deref())).find(|s| *s == scene)
+    }
+
+    /// The wishes of several steps: each one's id and its steps, in order.
+    #[cfg(test)]
+    pub fn chains(&self) -> impl Iterator<Item = (&str, &[String])> {
+        self.sections.iter().flat_map(|s| &s.items).filter_map(|e| match &e.check {
+            Check::QuestChain { names } => Some((e.id.as_str(), names.as_slice())),
+            _ => None,
+        })
+    }
+
+    /// The game's picture of a thing the list names, by the game's name.
+    pub fn sprite_of(&self, name: &str) -> Option<&str> {
+        self.sections.iter().flat_map(|s| &s.items).find(|e| e.label == name).and_then(|e| e.sprite.as_deref())
+    }
+
     /// Whether the list has this collectable as a memento: one of a kind,
     /// wherever it was got.
     pub fn is_memento(&self, name: &str) -> bool {
@@ -207,6 +243,11 @@ impl<'a> Save<'a> {
         self.visited.contains(scene)
     }
 
+    /// Whether a tool is unlocked.
+    pub fn has_tool(&self, name: &str) -> bool {
+        self.tools.contains(&name.to_lowercase())
+    }
+
     /// Whether the inventory holds some of a collectable.
     pub fn holds(&self, name: &str) -> bool {
         self.collectables.get(name).is_some_and(|n| *n > 0)
@@ -235,13 +276,20 @@ impl<'a> Save<'a> {
             Check::Tool { names } => done(names.iter().any(|n| self.tools.contains(&n.to_lowercase()))),
             Check::Collectable { name } => done(self.holds(name)),
             Check::Quest { name } => two(self.quests.get(&name.to_lowercase()).copied().unwrap_or_default()),
+            Check::QuestChain { names } => {
+                let step = |n: &String| self.quests.get(&n.to_lowercase()).copied().unwrap_or_default();
+                let done = names.last().is_some_and(|n| step(n).1);
+                two((names.iter().any(|n| step(n).0 || step(n).1), done))
+            }
             Check::Journal { name, required } => {
                 let k = self.kills.get(name.as_str()).copied().unwrap_or(0);
                 two((k > 0, k >= *required))
             }
             // A memento in hand is a collectable until it is put on the shelf:
-            // having it is what counts. Relics never are collectables.
-            Check::Relic { name } if self.holds(name) => Status::Done,
+            // having it is what counts, or the save's flag for having got it
+            // (a heart handed over is neither held nor shelved). Relics never
+            // are collectables.
+            Check::Relic { name } if self.holds(name) || crate::pickups::key_flag(name).is_some_and(|f| self.flag(f)) => Status::Done,
             Check::Relic { name } => two(self.relics.get(name.as_str()).copied().unwrap_or_default()),
             Check::Materium { name } => two(self.materium.get(name.as_str()).copied().unwrap_or_default()),
             Check::Device { scene, id, related } => two((self.scene_flag(scene, id) == Some(true), self.flag(related))),
@@ -275,6 +323,13 @@ impl<'a> Save<'a> {
     }
 }
 
+/// A content pack's sections: its id, as `[[dlc]]` declares it, and how
+/// its things show to a reader who has not reached it.
+pub struct Pack<'a> {
+    pub id: &'a str,
+    pub spoiler: Spoiler,
+}
+
 /// What the sections are drawn with.
 pub struct Ctx<'a> {
     pub words: &'a Words,
@@ -286,6 +341,8 @@ pub struct Ctx<'a> {
     pub steel: bool,
     /// A scene's area, by the game's name, from the installed game's map.
     pub area_of_scene: &'a dyn Fn(&str) -> Option<String>,
+    /// Set when the sections are a content pack's rather than the game's.
+    pub pack: Option<Pack<'a>>,
 }
 
 /// Where an item is: its room when the tracker knows it, else the tracker's
@@ -294,6 +351,8 @@ pub struct Placed {
     pub id: String,
     pub scene: Option<String>,
     pub at: Option<(f32, f32)>,
+    /// Its spot in its room, from the game's scene.
+    pub spot: Option<(f32, f32)>,
 }
 
 /// The act of an entry, as the game's own numbers for it.
@@ -326,6 +385,14 @@ fn kind_name(section: &str, label: &str, fr: bool) -> Option<&'static str> {
         "voidMasses" => t("Masse du Vide", "Void Mass"),
         "bellways" => t("Clochevoie", "Bellway"),
         "ventricas" => t("Ventrica", "Ventrica"),
+        // A content pack's, named by what the game's scene calls the object.
+        "sosBenches" => t("Banc", "Bench"),
+        "sosArenas" => t("Arène", "Arena"),
+        "sosChests" => t("Coffre", "Chest"),
+        "sosCocoons" => t("Cocon", "Cocoon"),
+        "sosWalls" if label.to_lowercase().replace(' ', "").contains("oneway") => t("Mur à sens unique", "One-way wall"),
+        "sosWalls" => t("Mur cassable", "Breakable wall"),
+        "sosLevers" => t("Levier", "Lever"),
         _ => None,
     }
 }
@@ -371,14 +438,21 @@ pub fn sections(t: &Tracker, save: &Save, cx: &Ctx) -> (Vec<(String, Section)>, 
                 game_name.clone().unwrap_or_else(|| e.label.clone())
             };
             let mut item = Item::new(e.id.clone(), title, save.status(&e.check));
-            let mut hint = vec![act_name(e.act, cx.fr)];
+            // A content pack's things belong to no act.
+            let mut hint = if e.act == 0 { Vec::new() } else { vec![act_name(e.act, cx.fr)] };
             if let Some(l) = e.loc.as_deref().and_then(|k| words.get(&key(k))) {
                 hint.push(l);
             }
             if e.missable {
                 hint.push((if cx.fr { "⚠ peut être manqué" } else { "⚠ can be missed" }).to_string());
             }
-            item = item.hint(hint.join(" · ")).spoiler(act_spoiler(e.act, cx.act_now));
+            if !hint.is_empty() {
+                item = item.hint(hint.join(" · "));
+            }
+            item = match &cx.pack {
+                Some(p) => item.spoiler(p.spoiler).dlc(p.id),
+                None => item.spoiler(act_spoiler(e.act, cx.act_now)),
+            };
             let mut details = Vec::new();
             if let Some(d) = e.desc.as_deref().and_then(|k| words.get(&key(k))) {
                 details.push(d);
@@ -400,7 +474,7 @@ pub fn sections(t: &Tracker, save: &Save, cx: &Ctx) -> (Vec<(String, Section)>, 
             if let Some(w) = &e.wiki {
                 item = item.link(w.clone());
             }
-            placed.push(Placed { id: e.id.clone(), scene: e.scene.clone(), at: e.at });
+            placed.push(Placed { id: e.id.clone(), scene: e.scene.clone(), at: e.at, spot: e.spot });
             items.push(item);
         }
         if items.is_empty() {
@@ -438,6 +512,9 @@ pub fn sections(t: &Tracker, save: &Save, cx: &Ctx) -> (Vec<(String, Section)>, 
             };
             let id = format!("room-{}", r.scene);
             let mut item = Item::new(id.clone(), format!("{zone} · {}", r.scene), status).areas([zone.clone()]);
+            if let Some(p) = &cx.pack {
+                item = item.spoiler(p.spoiler).dlc(p.id);
+            }
             if !r.secrets.is_empty() {
                 item = item.hint(if cx.fr {
                     format!("Passages secrets : {found} / {}", r.secrets.len())
@@ -445,7 +522,7 @@ pub fn sections(t: &Tracker, save: &Save, cx: &Ctx) -> (Vec<(String, Section)>, 
                     format!("Secret passages: {found} / {}", r.secrets.len())
                 });
             }
-            placed.push(Placed { id, scene: Some(r.scene.clone()), at: None });
+            placed.push(Placed { id, scene: Some(r.scene.clone()), at: None, spot: None });
             rooms.push(item);
         }
         let total = a.rooms.len() as u32;
@@ -460,11 +537,18 @@ pub fn sections(t: &Tracker, save: &Save, cx: &Ctx) -> (Vec<(String, Section)>, 
                 item.status = Status::InProgress;
             }
         }
+        if let Some(p) = &cx.pack {
+            item = item.spoiler(p.spoiler).dlc(p.id);
+        }
         areas.push(item);
     }
     let fr = cx.fr;
-    out.push(("exploration".into(), Section::new("rooms", if fr { "Salles visitées" } else { "Rooms visited" }, areas)));
-    out.push(("exploration".into(), Section::new("roomsAll", if fr { "Salles, une par une" } else { "Every room" }, rooms).optional()));
+    // A content pack's rooms are its own sections, in its own tab.
+    let (group, ids) = if cx.pack.is_some() { ("dlc", ["sosRooms", "sosRoomsAll"]) } else { ("exploration", ["rooms", "roomsAll"]) };
+    if !areas.is_empty() {
+        out.push((group.into(), Section::new(ids[0], if fr { "Salles visitées" } else { "Rooms visited" }, areas)));
+        out.push((group.into(), Section::new(ids[1], if fr { "Salles, une par une" } else { "Every room" }, rooms).optional()));
+    }
     (out, placed)
 }
 
@@ -475,5 +559,19 @@ mod tests {
         let t = super::load();
         assert!(t.sections.len() > 20);
         assert!(t.rooms.iter().map(|a| a.rooms.len()).sum::<usize>() > 500);
+    }
+
+    /// A heart handed over for The Old Hearts leaves the inventory and is
+    /// never put on the shelf: the save's own flag still says it was got.
+    #[test]
+    fn a_heart_handed_over_stays_got() {
+        use super::*;
+        let pd = serde_json::json!({
+            "CollectedHeartFlower": true,
+            "Collectables": { "savedData": [{ "Name": "Flower Heart", "Data": { "Amount": 0 } }] },
+        });
+        let save = Save::new(pd.as_object().unwrap(), None);
+        assert_eq!(save.status(&Check::Relic { name: "Flower Heart".into() }), Status::Done);
+        assert_eq!(save.status(&Check::Relic { name: "Coral Heart".into() }), Status::Todo);
     }
 }
